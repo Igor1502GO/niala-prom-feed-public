@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-20 00:04">
+<yml_catalog date="2026-12-20 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -61300,51 +61300,6 @@ X-MESH – це новий поліестер, який виглядає як б
         <param name="Колір">жовтий, синій</param>
         <param name="Розмір">6</param>
       </offer>
-      <offer id="887768839567" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=47453</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч для американського футболу Wilson MINI NFL TEAM PEEWEE FB TEAM JX</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-    &amp;lt;h1&amp;gt;М'яч для американського футболу Wilson MINI NFL TEAM PEEWEE FB TEAM JX&amp;lt;/h1&amp;gt;
-    &amp;lt;p&amp;gt;М'яч для американського футболу &amp;lt;strong&amp;gt;Wilson MINI NFL TEAM PEEWEE FB TEAM JX&amp;lt;/strong&amp;gt; створений для шанувальників команди Jacksonville Jaguars. Цей мініатюрний м'яч ідеально підходить для рекреаційних ігор та колекціонування, дозволяючи вам відчути себе частиною улюбленої команди.&amp;lt;/p&amp;gt;
-
-    &amp;lt;h2&amp;gt;Технічні характеристики:&amp;lt;/h2&amp;gt;
-    &amp;lt;ul&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Розмір:&amp;lt;/strong&amp;gt; Pee Wee (міні)&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріал покриття:&amp;lt;/strong&amp;gt; м'яка композитна шкіра&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; рекреаційні ігри та колекціонування&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Колір:&amp;lt;/strong&amp;gt; чорний з логотипом команди Jacksonville Jaguars&amp;lt;/li&amp;gt;
-    &amp;lt;/ul&amp;gt;
-
-    &amp;lt;h2&amp;gt;Особливості:&amp;lt;/h2&amp;gt;
-    &amp;lt;ul&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Офіційний дизайн:&amp;lt;/strong&amp;gt; м'яч прикрашений логотипом команди Jacksonville Jaguars, що підкреслює вашу підтримку улюбленої команди.&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;М'яке покриття:&amp;lt;/strong&amp;gt; композитна шкіра забезпечує приємні тактильні відчуття та покращене зчеплення.&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Подвійні шнурки:&amp;lt;/strong&amp;gt; додають додаткового зчеплення та довговічності м'ячу.&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Безпечність для дітей:&amp;lt;/strong&amp;gt; м'яке покриття робить м'яч безпечним для гри молодших дітей.&amp;lt;/li&amp;gt;
-    &amp;lt;/ul&amp;gt;
-
-    &amp;lt;h2&amp;gt;Рекомендації:&amp;lt;/h2&amp;gt;
-    &amp;lt;ul&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; підходить для рекреаційних ігор на відкритих майданчиках та колекціонування.&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Догляд:&amp;lt;/strong&amp;gt; після використання очищуйте м'яч від бруду та зберігайте в сухому місці.&amp;lt;/li&amp;gt;
-        &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Зберігання:&amp;lt;/strong&amp;gt; уникайте тривалого впливу прямих сонячних променів та високих температур.&amp;lt;/li&amp;gt;
-    &amp;lt;/ul&amp;gt;
-
-    &amp;lt;p&amp;gt;Обираючи &amp;lt;strong&amp;gt;Wilson MINI NFL TEAM PEEWEE FB TEAM JX&amp;lt;/strong&amp;gt;, ви отримуєте якісний м'яч з офіційним дизайном команди Jacksonville Jaguars, який стане чудовим доповненням до вашої колекції або засобом для активного відпочинку.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>1399</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WTF1523XBJX.jpg</picture>
-        <vendor>Wilson</vendor>
-        <vendorCode>WTF1523XBJX</vendorCode>
-        <barcode>887768839567</barcode>
-        <param name="Колір">синій, помаранчевий</param>
-        <param name="Розмір">7</param>
-        <param name="Футбол">М'яч футбольний</param>
-      </offer>
       <offer id="883813846535" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=47454</url>
         <currencyId>UAH</currencyId>
@@ -66572,48 +66527,6 @@ X-MESH – це новий поліестер, який виглядає як б
         <barcode>887791415950</barcode>
         <param name="Баскетбол">М'яч баскетбольний</param>
         <param name="Колір">Чорний</param>
-        <param name="Розмір">7</param>
-      </offer>
-      <offer id="887791415899" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=50091</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч баскетбольний Nike EVERYDAY PLAYGROUND 8P NEXT NATURE DEFLATED</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-&amp;lt;h1&amp;gt;М'яч баскетбольний Nike EVERYDAY PLAYGROUND 8P NEXT NATURE DEFLATED&amp;lt;/h1&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Nike EVERYDAY PLAYGROUND 8P NEXT NATURE&amp;lt;/strong&amp;gt; &amp;amp;mdash; це баскетбольний м'яч, який поєднує сучасний дизайн, екологічну відповідальність і високу функціональність. Завдяки використанню перероблених матеріалів, цей м'яч є чудовим вибором для тих, хто цінує якість гри та дбає про навколишнє середовище.&amp;lt;/p&amp;gt;
-
-&amp;lt;h2&amp;gt;Основні характеристики:&amp;lt;/h2&amp;gt;
-
-&amp;lt;ul&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріал покриття:&amp;lt;/strong&amp;gt; виготовлений із переробленої гуми, що забезпечує довговічність і високу зносостійкість.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Конструкція:&amp;lt;/strong&amp;gt; 8-панельний дизайн для чудового контролю та стабільності м'яча під час гри.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Розмір:&amp;lt;/strong&amp;gt; 7 (офіційний розмір для чоловічого баскетболу).&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Екологічність:&amp;lt;/strong&amp;gt; м'яч виготовлений із дотриманням принципів стійкого виробництва, використовуючи екологічні матеріали.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Стан:&amp;lt;/strong&amp;gt; постачається у спущеному стані для зручного транспортування.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;h2&amp;gt;Переваги:&amp;lt;/h2&amp;gt;
-
-&amp;lt;ul&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Екологічна відповідальність:&amp;lt;/strong&amp;gt; вибираючи цей м'яч, ви підтримуєте ініціативу зі збереження довкілля.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Міцність:&amp;lt;/strong&amp;gt; матеріали витримують інтенсивне використання на різних поверхнях, зокрема асфальті та бетоні.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Контроль:&amp;lt;/strong&amp;gt; текстурована поверхня забезпечує чудове зчеплення та впевненість під час гри.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Універсальність:&amp;lt;/strong&amp;gt; підходить для тренувань та ігор на відкритих майданчиках.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Баскетбольний м'яч &amp;lt;strong&amp;gt;Nike EVERYDAY PLAYGROUND 8P NEXT NATURE&amp;lt;/strong&amp;gt; &amp;amp;mdash; це поєднання інноваційного підходу, екологічності та якості, що робить його ідеальним вибором для сучасних гравців.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>1179</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/vaa/nike/N.100.7037.987.06.jpg</picture>
-        <vendor>Nike</vendor>
-        <vendorCode>N.100.7037.987.07</vendorCode>
-        <barcode>887791415899</barcode>
-        <param name="Баскетбол">М'яч баскетбольний</param>
-        <param name="Колір">коричневий</param>
         <param name="Розмір">7</param>
       </offer>
       <offer id="887791401793" available="true">
@@ -102529,24 +102442,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Взуття">Кросівки</param>
         <param name="Колір">синій</param>
         <param name="Розмір">47</param>
-      </offer>
-      <offer id="4571633377143" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86683</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Кросівки для сквошу чоловічі Asics Upcourt 6</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Волейбольні кросівки Asics UPCOURT 6 - це легка конструкція, яка забезпечує гнучкість та зручну посадку. Він має широку частину сітчастої панелі, яка допомагає створити більш м'яку та адаптивну посадку.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>3599</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/asics/1071A104-105.jpg</picture>
-        <vendor>Asics</vendor>
-        <vendorCode>1071A104-105-40,5</vendorCode>
-        <barcode>4571633377143</barcode>
-        <param name="Взуття">Кросівки</param>
-        <param name="Колір">синій</param>
-        <param name="Розмір">40,5</param>
       </offer>
       <offer id="4571633377211" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86688</url>
@@ -211687,7 +211582,7 @@ Hood Keeper
 </description>
         <price>559</price>
         <oldprice>699</oldprice>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/goggles_masks/034-03.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>034-03</vendorCode>
@@ -219635,7 +219530,7 @@ Hood Keeper
 </description>
         <price>449</price>
         <oldprice>529</oldprice>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>51</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/113-45.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>113-45</vendorCode>
@@ -336057,7 +335952,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Кружка Terra Incognita S-Mug 500&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Кружка туристична зі зручними складаними ручками, виготовлена з харчової 100% нержавіючої сталі 18/8 товщиною 0,5мм.&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-top: 15px; margin-bottom: 15px;&amp;quot;&amp;gt;Технічні характеристики:&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Вага: 125 г&amp;lt;br /&amp;gt; Матеріал: Харчова 100% нержавіюча сталь 18/8 товщиною 0,5 мм&amp;lt;br /&amp;gt; Об'єм: 500 мл&amp;lt;br /&amp;gt; Розмір: ∅90 × 83 мм&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt;</description>
         <price>579</price>
         <oldprice>724</oldprice>
-        <quantity_in_stock>76</quantity_in_stock>
+        <quantity_in_stock>77</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378-2.jpg</picture>
         <vendor>Terra Incognita</vendor>
