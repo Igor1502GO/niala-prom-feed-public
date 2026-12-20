@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-19 18:44">
+<yml_catalog date="2026-12-20 00:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -13793,37 +13793,6 @@
         <param name="Розмір">4 кг</param>
         <param name="Силові">Гирі</param>
       </offer>
-      <offer id="885652028950" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=89517</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>30</categoryId>
-        <name>Накладка на штангу Adidas Barbell Pad</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Накладка на штангу Adidas Barbell Pad Накладка на штангу Adidas Barbell Pad – це виріб, який підтримує високоінтенсивні тренування, такі як присідання, випади та тяга стегнами. Високощільний NBR товщиною 4 см забезпечує амортизацію та зменшує подразнення та дискомфорт від штанги. Зовнішній чохол виготовлений з високощільної тканини Оксфорд, яка є міцною, еластичною та зручною. Легко чиститься, протирається вологим рушником. Якщо ви турбуєтеся про бруд, розведіть миючий засіб та протріть водою.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Забезпечує комфорт і стабільність під час важких присідань і тяг стегнами.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Високощільна подушка зменшує навантаження на плечі та поперек, зменшуючи біль та дискомфорт.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Нековзка конструкція запобігає ковзанню, дозволяючи вам спокійно зосередитися на тренуванні.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Розмір: 40 (Д) x 9,5 (Ш) x 9 (В) см&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вага: 300 г&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Матеріал: Поліестер, NBR&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1359</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADST-13100BK.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADST-13100BK_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADST-13100BK_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADST-13100BK_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADST-13100BK_5.jpg</picture>
-        <vendor>Adidas</vendor>
-        <vendorCode>ADST-13100BK</vendorCode>
-        <barcode>885652028950</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">40 x 9,5 x 9 см</param>
-        <param name="Силові">Грифи/аксесуари</param>
-      </offer>
       <offer id="885652016315" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=89518</url>
         <currencyId>UAH</currencyId>
@@ -17712,7 +17681,7 @@
 </description>
         <price>1579</price>
         <oldprice>2106</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/mikasa/vx20.jpg</picture>
         <vendor>Mikasa</vendor>
         <vendorCode>VX20</vendorCode>
@@ -57888,7 +57857,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>249</price>
         <oldprice>293</oldprice>
-        <quantity_in_stock>746</quantity_in_stock>
+        <quantity_in_stock>747</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/608510.png</picture>
         <vendor>Donic</vendor>
         <vendorCode>608510</vendorCode>
@@ -58857,7 +58826,7 @@ X-MESH – це новий поліестер, який виглядає як б
 &lt;/ul&gt;</description>
         <price>3209</price>
         <oldprice>4585</oldprice>
-        <quantity_in_stock>41</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/758220.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/758220-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/758220-3.jpg</picture>
@@ -58884,7 +58853,7 @@ X-MESH – це новий поліестер, який виглядає як б
 &lt;/ul&gt;</description>
         <price>2509</price>
         <oldprice>3585</oldprice>
-        <quantity_in_stock>148</quantity_in_stock>
+        <quantity_in_stock>136</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/758219.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/758219-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/758219-3.jpg</picture>
@@ -61276,7 +61245,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>5019</price>
         <oldprice>7170</oldprice>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WTB0516.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WTB0516</vendorCode>
@@ -65822,7 +65791,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>539</price>
         <oldprice>674</oldprice>
-        <quantity_in_stock>74</quantity_in_stock>
+        <quantity_in_stock>73</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/828524.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/828524-2.jpg</picture>
         <vendor>Donic</vendor>
@@ -66175,7 +66144,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>909</price>
         <oldprice>1137</oldprice>
-        <quantity_in_stock>216</quantity_in_stock>
+        <quantity_in_stock>215</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/babolat/502080-113y_2.jpg</picture>
         <vendor>Babolat</vendor>
         <vendorCode>502080-113y</vendorCode>
@@ -76946,7 +76915,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>1589</price>
         <oldprice>2119</oldprice>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/wth4615xdef.png</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WTH4615XDEF</vendorCode>
@@ -77575,7 +77544,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>489</price>
         <oldprice>576</oldprice>
-        <quantity_in_stock>79</quantity_in_stock>
+        <quantity_in_stock>78</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/head/570703.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>570-703</vendorCode>
@@ -78427,7 +78396,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>479</price>
         <oldprice>564</oldprice>
-        <quantity_in_stock>102</quantity_in_stock>
+        <quantity_in_stock>103</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/818508.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/818508-2.jpg</picture>
         <vendor>Donic</vendor>
@@ -89189,7 +89158,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>759</price>
         <oldprice>949</oldprice>
-        <quantity_in_stock>34</quantity_in_stock>
+        <quantity_in_stock>33</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/babolat/502035-113.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/babolat/502035-113_2.jpg</picture>
         <vendor>Babolat</vendor>
@@ -91559,7 +91528,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>Баскетбольний м&amp;amp;#39;яч Wilson NBA Forge Pro Midnight для гри в приміщенні/на вулиці Технологія подвійної глибини: оновлений канал створює глибшу кишеню для покращення зчеплення та відчуття гри.</description>
         <price>3699</price>
         <oldprice>5285</oldprice>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WZ2015101XB7.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WZ2015101XB7</vendorCode>
@@ -91781,7 +91750,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обмотка Head Xtreme Track Overwrap — це впевнене тримання, чудове відчуття ракетки та комфорт у кожному русі. Ідеальний вибір для гравців будь-якого рівня!&amp;lt;/p&amp;gt;</description>
         <price>409</price>
         <oldprice>482</oldprice>
-        <quantity_in_stock>77</quantity_in_stock>
+        <quantity_in_stock>76</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/285-621 yw.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>285-104white</vendorCode>
@@ -95237,7 +95206,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>Лінійка високоякісних основ, що ідеально підходять для універсальної гри. У всіх моделях використовується технологія AVS. Ракетка Donic Top Teams 800 дозволяє вам зі збільшенням швидкості отримати додаткову стабільність, ефективна під час прийому жорстких, агресивних ударів. Ручка з технологією гасіння вібрації. 5-ти шарова основа, накладка Prestige 1.8 мм.</description>
         <price>999</price>
         <oldprice>1249</oldprice>
-        <quantity_in_stock>105</quantity_in_stock>
+        <quantity_in_stock>106</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754198.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754198-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754198-3.jpg</picture>
@@ -96971,24 +96940,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">5</param>
         <param name="Футбол">М'яч футбольний</param>
       </offer>
-      <offer id="4067984274427" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84144</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч футбольний Puma CAGE</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;М&amp;amp;#39;яч футбольний Puma CAGE ball Розкрийте свого внутрішнього чемпіона з цим футбольним м&amp;amp;#39;ячем, прошитим машинною строчкою. Він має 32 панелі та блискуче покриття з ТПУ, що робить його ідеальним для активного відпочинку. Приготуйтеся оволодіти полем і зробити кожну гру незабутньою з PUMA.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1299</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/084586-01.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>084586-01</vendorCode>
-        <barcode>4067984274427</barcode>
-        <param name="Колір">сірий, чорний</param>
-        <param name="Розмір">5</param>
-        <param name="Футбол">М'яч футбольний</param>
-      </offer>
       <offer id="4069157805742" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84147</url>
         <currencyId>UAH</currencyId>
@@ -97018,7 +96969,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">4</param>
         <param name="Футбол">М'яч футбольний</param>
       </offer>
-      <offer id="4069157805759" available="false">
+      <offer id="4069157805759" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84148</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -97037,7 +96988,8 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 
 &amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Puma Neymar JR Graphic Ball&amp;lt;/strong&amp;gt; — і тренуйтеся з упевненістю у своєму інвентарі!&amp;lt;/p&amp;gt;</description>
         <price>1299</price>
-        <quantity_in_stock>0</quantity_in_stock>
+        <oldprice>1732</oldprice>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/puma/084882-01.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/puma/084882-01_2.jpg</picture>
         <vendor>Puma</vendor>
@@ -98470,7 +98422,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">one size</param>
         <param name="Теніс">інше</param>
       </offer>
-      <offer id="3324922287514" available="true">
+      <offer id="3324922287514" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84575</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -98491,8 +98443,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 
 &amp;lt;p&amp;gt;Обирайте Babolat Pure Strike 98 GEN4 — і відчуйте різницю у кожному ударі!&amp;lt;/p&amp;gt;</description>
         <price>13099</price>
-        <oldprice>18713</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/babolat/101577-3018.jpg</picture>
         <vendor>Babolat</vendor>
         <vendorCode>101577-3018</vendorCode>
@@ -104935,7 +104886,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Оберіть &amp;lt;strong&amp;gt;Babolat SUPER TAPE X5&amp;lt;/strong&amp;gt; — простий і ефективний захист для вашої ракетки на кожен матч.&amp;lt;/p&amp;gt;</description>
         <price>419</price>
         <oldprice>493</oldprice>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/babolat/710227-105.jpg</picture>
         <vendor>Babolat</vendor>
         <vendorCode>710227-105</vendorCode>
@@ -105696,7 +105647,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обираючи &amp;lt;strong&amp;gt;Donic Legends 800 FSC&amp;lt;/strong&amp;gt;, ви отримуєте надійний та збалансований набір, який поєднує професійну якість і зручність у використанні.&amp;lt;/p&amp;gt;</description>
         <price>1599</price>
         <oldprice>2132</oldprice>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/788488.jpg</picture>
         <vendor>Donic</vendor>
         <vendorCode>788488</vendorCode>
@@ -112409,7 +112360,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Head Vibe&amp;lt;/strong&amp;gt; — і отримуйте задоволення від кожної гри!&amp;lt;/p&amp;gt;</description>
         <price>6339</price>
         <oldprice>9056</oldprice>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/226116.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>226116</vendorCode>
@@ -112850,7 +112801,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обмотка Head Xtreme Track Overwrap — це впевнене тримання, чудове відчуття ракетки та комфорт у кожному русі. Ідеальний вибір для гравців будь-якого рівня!&amp;lt;/p&amp;gt;</description>
         <price>409</price>
         <oldprice>482</oldprice>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/285-104 pink.png</picture>
         <vendor>Head</vendor>
         <vendorCode>285-104pink</vendorCode>
@@ -113543,7 +113494,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Head Base Racquet Bag M NV&amp;lt;/strong&amp;gt; — оптимальне поєднання функціональності, надійності та стильного дизайну для ваших тенісних тренувань і змагань.&amp;lt;/p&amp;gt;</description>
         <price>2769</price>
         <oldprice>3956</oldprice>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/261315.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>261315</vendorCode>
@@ -115890,7 +115841,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обмотка &amp;lt;strong&amp;gt;Head Leather Tour&amp;lt;/strong&amp;gt; — це поєднання класичної якості шкіри та сучасних вимог до контролю. Відчуйте різницю, яку дає натуральний матеріал під час кожного удару!&amp;lt;/p&amp;gt;</description>
         <price>1249</price>
         <oldprice>1666</oldprice>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/perevirka/282010_1784026341.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>282010</vendorCode>
@@ -137032,46 +136983,6 @@ All Ages</description>
         <param name="Розмір">55x40x28 см</param>
         <param name="Сумки">Сумка</param>
       </offer>
-      <offer id="196886286055" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=45159</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Сумка UA Triumph Backpack Duffle 48L</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сумка-рюкзак UA Triumph Backpack Duffle 48L &amp;amp;mdash; це універсальний аксесуар, який можна використовувати як рюкзак або спортивну сумку. Завдяки високій функціональності та надійному дизайну, вона ідеально підходить для тренувань, подорожей та повсякденного використання.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Об&amp;amp;#39;єм: 48 літрів для зберігання всіх необхідних речей.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Технології:&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;UA Storm&amp;lt;/strong&amp;gt;&amp;amp;reg;: водонепроникна технологія, яка забезпечує захист ваших речей від дощу та вологи.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Конструкція:&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Можливість використання як рюкзака або спортивної сумки завдяки регульованим плечовим ременям та ручкам.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Система ременів LEVELED&amp;amp;trade; забезпечує рівномірний розподіл ваги для зручного носіння.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;М&amp;amp;#39;яке на дотик верхнє покриття для додаткової міцності.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Основне відділення можна розширити для додаткового простору, включає кишеню для взуття.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Чохол для ноутбука з м&amp;amp;#39;якою підкладкою, який вміщує пристрої з діагоналлю до 15 дюймів.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Кишені на блискавці та з клапаном спереду для цінних речей.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Точки кріплення строп Molle для додаткових аксесуарів.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Матеріал: 62% поліестер, 38% поліуретан для міцності та зносостійкості.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Дизайн: Чорний колір із фірмовим логотипом UA для стильного вигляду.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Сумка UA Triumph Backpack Duffle 48L стане вашим надійним помічником, забезпечуючи комфорт, стиль та функціональність у будь-якій ситуації.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>8229</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1384664-390.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1384664-390_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1384664-390_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1384664-390_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1384664-390_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1384664-390_6.jpg</picture>
-        <vendor>Under Armour</vendor>
-        <vendorCode>1384664-390</vendorCode>
-        <barcode>196886286055</barcode>
-        <param name="Колір">оливковий</param>
-        <param name="Розмір">33x24x53 см</param>
-        <param name="Сумки">Сумка</param>
-      </offer>
       <offer id="195252750534" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=45163</url>
         <currencyId>UAH</currencyId>
@@ -137293,7 +137204,7 @@ All Ages</description>
 &amp;lt;/div&amp;gt;</description>
         <price>2379</price>
         <oldprice>3399</oldprice>
-        <quantity_in_stock>21</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1369221-001.jpg</picture>
         <vendor>Under Armour</vendor>
         <vendorCode>1369221-001</vendorCode>
@@ -143608,35 +143519,6 @@ All Ages</description>
         <param name="Розмір">25 x 30 x 15 см</param>
         <param name="Рюкзаки">Рюкзак</param>
       </offer>
-      <offer id="197860511859" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=81907</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Рюкзак Nike Y NK BRSLA JDI MINI BKPK 11L</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Рюкзак Nike Y NK BRSLA JDI MINI BKPK Маленький, але потужний&amp;amp;nbsp;рюкзак Nike Brasilia JDI &amp;amp;mdash; це рюкзак, який ви знайдете в будь-якому місці. Цей&amp;amp;nbsp;рюкзак ідеально підходить для відпочинку з друзями чи подорожей містом.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Він має просторе основне відділення на подвійній блискавці для найнеобхідніших речей і меншу передню кишеню для дрібниць, які потрібно швидко схопити.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2209</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489_7.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DR6091-489_8.jpg</picture>
-        <vendor>Nike</vendor>
-        <vendorCode>DR6091-489</vendorCode>
-        <barcode>197860511859</barcode>
-        <param name="Колір">синій</param>
-        <param name="Розмір">33 х 25 х 13 см</param>
-        <param name="Рюкзаки">Рюкзак</param>
-      </offer>
       <offer id="197862701234" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=81909</url>
         <currencyId>UAH</currencyId>
@@ -145831,42 +145713,6 @@ All Ages</description>
         <param name="Колір">рожевий</param>
         <param name="Розмір">38 х 28 х 13 см</param>
         <param name="Рюкзаки">Рюкзак</param>
-      </offer>
-      <offer id="196923020017" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84964</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Сумка Nike VELOCITY DUFFLE 69L</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сумка Jordan JAM VELOCITY DUFFLE Відомий баскетболіст Майкл Джордан і легендарна компанія Nike створили всесвітньо відомий бренд Jordan, який досі користується небувалою популярністю. Вироби бренду асоціюються з успіхом та перемогами.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Сумка Jordan Jam Velocity Duffle призначена для перенесення всього необхідного спортивного спорядження на тренування.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вона виготовлена з якісних матеріалів, які є досить легкими у догляді, оскільки забруднення достатньо протерти вологою тканиною.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Сумка має містке основне відділення, внутрішню та передню кишеню, що допоможе впорядкувати вміст.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Також є окреме відділення для взуття, яке вбереже ваші речі від забруднень.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Подвійні ручки поєднуються липучкою для максимальної зручності, а знімний плечовий ремінь пропонує альтернативний варіант перенесення.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Сумка декорована великим логотипом.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Розміри сумки: 31х32х81 см (69 л).&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Характеристики товару Кому: Унісекс Артикул: LM0920-023 Сезон: Осінь-Зима 2024/25.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Всесезон Матеріали: 100% поліестер Виробник: Камбоджа Категорія: Сумка Бренд: Jordan Колір: чорний Особливості товару фірмовий логотип вказує на брендову приналежність та є справжньою прикрасою виробу в основному відділенні розташована маленька кишенька плечовий ремінь, що регулюється, доповнений м'якою, пересувною накладкою для додаткового комфорту додаткове відділення для взуття регульований плечовий ремінь дозволяє вибрати комфортну довжину містке основне відділення знімний плечовий ремінь, що кріпиться до сумки за допомогою міцного карабіна відмінно підходить для походу в спортзал, невелику подорож або відрядження бокова кишеня на блискавці вміщує всі необхідні дрібниці додаткова кишеня на блискавці спереду необхідна для речей, які завжди повинні бути під рукою синтетичний матеріал забезпечує зносостійкість, легкість у догляді, стабільність форми та тривалий термін експлуатації відмінно підходить для ваших тренувань подвійні ручки поєднуються та фіксуються липучкою відмінний варіант для транспортування змінного взуття на: секції, гуртки, басейн або спортзал&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>4299</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/bags/LM0920-023.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/bags/LM0920-023_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/bags/LM0920-023_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/bags/LM0920-023_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/bags/LM0920-023_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/bags/LM0920-023_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/bags/LM0920-023_7.jpg</picture>
-        <vendor>Nike</vendor>
-        <vendorCode>LM0920-023</vendorCode>
-        <barcode>196923020017</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">31х32х81 см</param>
-        <param name="Сумки">Сумка</param>
       </offer>
       <offer id="196154135924" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84965</url>
@@ -152087,43 +151933,6 @@ All Ages</description>
         <param name="Колір">оливковий</param>
         <param name="Розмір">47,5 х 28 х 20</param>
       </offer>
-      <offer id="4070032553788" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108475</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Рюкзак Puma Buzz Backpack 28L</name>
-        <description>&amp;lt;p&amp;gt;Рюкзак &amp;lt;strong&amp;gt;Puma Buzz Backpack 28L&amp;lt;/strong&amp;gt; — це стильне та практичне рішення для щоденного використання, тренувань чи навчання. Лаконічний дизайн з тисненим логотипом Puma у вигляді пуми на передній кишені додає рюкзаку впізнаваного спортивного характеру, а поєднання текстильного матеріалу з контрастною зміцненою нижньою частиною забезпечує додаткову стійкість до забруднень та зношування.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Внутрішній простір продуманий для зручного зберігання речей: основне відділення закривається на блискавку та має спеціальну &amp;lt;strong&amp;gt;підкладену кишеню для ноутбука&amp;lt;/strong&amp;gt;, яка захищає техніку під час перенесення. Передня кишеня на блискавці підходить для дрібних предметів, документів чи аксесуарів, до яких потрібен швидкий доступ.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Особливу увагу приділено комфорту носіння — &amp;lt;strong&amp;gt;м'які регульовані лямки&amp;lt;/strong&amp;gt; з сітчастою вентильованою вставкою рівномірно розподіляють навантаження на плечі, а м'яка сітчаста спинка забезпечує додаткову вентиляцію під час активного руху. Зручна ручка зверху дозволяє легко переносити рюкзак у руці, коли це необхідно.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Об'єм 28 літрів&amp;lt;/strong&amp;gt; — достатньо місця для повсякденних речей, книг чи спортивного інвентарю&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Бокові &amp;lt;strong&amp;gt;сітчасті кишені&amp;lt;/strong&amp;gt; для пляшки з водою або дрібних аксесуарів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Спеціальне &amp;lt;strong&amp;gt;відділення для ноутбука&amp;lt;/strong&amp;gt; з м'якою підкладкою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Передня кишеня на блискавці для швидкого доступу до речей&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Регульовані м'які лямки з вентильованою сітчастою вставкою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Вентильована спинка для комфорту при тривалому носінні&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Зміцнена нижня частина з якісного матеріалу для довговічності&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Верхня ручка для зручного перенесення в руці&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Фірмовий тиснений логотип Puma на передній панелі&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Рюкзак Puma Buzz Backpack — чудовий вибір для тих, хто цінує &amp;lt;strong&amp;gt;функціональність, комфорт та стильний спортивний дизайн&amp;lt;/strong&amp;gt; в одному аксесуарі.&amp;lt;/p&amp;gt;</description>
-        <price>1959</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091153-22.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091153-22_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091153-22_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091153-22_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091153-22_5.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>091153-22</vendorCode>
-        <barcode>4070032553788</barcode>
-        <param name="Колір">світло-рожев</param>
-        <param name="Розмір">47,5 х 28 х 20</param>
-      </offer>
       <offer id="4070032018447" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108476</url>
         <currencyId>UAH</currencyId>
@@ -156010,7 +155819,7 @@ AEROREADY
 &lt;/ul&gt;</description>
         <price>1409</price>
         <oldprice>1879</oldprice>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/ditek/10364031.jpg</picture>
         <vendor>Dunlop</vendor>
         <vendorCode>10364031</vendorCode>
@@ -181278,7 +181087,7 @@ Hood Keeper
         <param name="Колір">синій</param>
         <param name="Розмір">90x220см</param>
       </offer>
-      <offer id="5908217638243" available="false">
+      <offer id="5908217638243" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=34747</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -181302,7 +181111,8 @@ Hood Keeper
 &amp;lt;/div&amp;gt;
 </description>
         <price>369</price>
-        <quantity_in_stock>0</quantity_in_stock>
+        <oldprice>435</oldprice>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/134.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/madon/134.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -188386,45 +188196,6 @@ Hood Keeper
         <param name="Взуття для плавання">Шльопанці</param>
         <param name="Колір">темно-синій</param>
         <param name="Розмір">44</param>
-      </offer>
-      <offer id="5908217659972" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=35021</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Шльопанці Aqua Speed ALABAMA</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-&amp;lt;h1&amp;gt;Шльопанці Aqua Speed ALABAMA&amp;lt;/h1&amp;gt;
-
-&amp;lt;p&amp;gt;Шльопанці ​​ALABAMA відмінно підходять для того, щоб одягнути їх після тренувань з плавання, або на пляжі. Їхня рифлена внутрішня і зовнішня підошва забезпечує комфорт і зчеплення, а також розроблена таким чином, щоб ви не втратили рівновагу. Високоякісний матеріал EVA робить взуття для басейну надзвичайно легким та міцним. Дренажні отвори в підошві дозволяють воді витікати з взуття щоб вашим ногам було комфортно.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Легкі, стильні та практичні шльопанці, що поєднують сучасний дизайн і функціональність для водних активностей.&amp;lt;/p&amp;gt;
-
-&amp;lt;h2&amp;gt;Основні переваги:&amp;lt;/h2&amp;gt;
-
-&amp;lt;ul&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Нековзка підошва&amp;lt;/strong&amp;gt; &amp;amp;ndash; надійне зчеплення на мокрих поверхнях біля басейну та на пляжі.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Комфортна посадка&amp;lt;/strong&amp;gt; &amp;amp;ndash; анатомічна форма підошви підтримує стопу під час носіння.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Легкі та швидкосохнучі&amp;lt;/strong&amp;gt; &amp;amp;ndash; не обтяжують ноги, швидко висихають після контакту з водою.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Міцні матеріали&amp;lt;/strong&amp;gt; &amp;amp;ndash; стійкі до впливу хлорованої та солоної води.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Універсальність&amp;lt;/strong&amp;gt; &amp;amp;ndash; підходять для басейну, пляжу, сауни, спа та повсякденного використання.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>919</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/507-07.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/507-07_1.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/507-07_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/507-07_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/507-07_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/507-07_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/507-07_6.jpg</picture>
-        <vendor>Aqua Speed</vendor>
-        <vendorCode>507-07-45</vendorCode>
-        <barcode>5908217659972</barcode>
-        <param name="Взуття для плавання">Шльопанці</param>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">45</param>
       </offer>
       <offer id="5908217659989" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=35022</url>
@@ -211916,7 +211687,7 @@ Hood Keeper
 </description>
         <price>559</price>
         <oldprice>699</oldprice>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/goggles_masks/034-03.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>034-03</vendorCode>
@@ -219864,7 +219635,7 @@ Hood Keeper
 </description>
         <price>449</price>
         <oldprice>529</oldprice>
-        <quantity_in_stock>51</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/113-45.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>113-45</vendorCode>
@@ -242190,32 +241961,6 @@ Hood Keeper
         <param name="Колір">білий, зелений, бірюзовий</param>
         <param name="Одяг для плавання">Плавки-сліпи для хлопців</param>
         <param name="Розмір">128 см</param>
-      </offer>
-      <offer id="3468337407263" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=46383</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Плавки-сліпи для хлопців Arena FOAM SWIM BRIEFS</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Плавки дитячі FOAM SWIM BRIEFS Ці надзвичайно міцні, стійкі до хлору та стильні плавки з логотипом для хлопчиків з лінії Arena Performance ідеально підходять як для професійних, так і для звичайних плавців, які часто плавають у басейні. Тканина &amp;lt;strong&amp;gt;MaxLife Eco&amp;lt;/strong&amp;gt; з високою стійкістю до хлору та вбудованим захистом від ультрафіолету &amp;lt;strong&amp;gt;UPF 50+&amp;lt;/strong&amp;gt; надзвичайно швидко сохне та довговічна. Ця екологічно чиста версія тканини &amp;lt;strong&amp;gt;MaxLife&amp;lt;/strong&amp;gt; містить щонайменше 50% переробленого поліестеру. Зручна передня підкладка та регульований внутрішній шнурок гарантують ідеальну посадку.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1369</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_7.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_8.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008174-880_9.jpg</picture>
-        <vendor>Arena</vendor>
-        <vendorCode>008174-880-152</vendorCode>
-        <barcode>3468337407263</barcode>
-        <param name="Колір">білий, зелений, бірюзовий</param>
-        <param name="Одяг для плавання">Плавки-сліпи для хлопців</param>
-        <param name="Розмір">152 см</param>
       </offer>
       <offer id="3468337391494" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=46388</url>
@@ -275101,24 +274846,6 @@ Hood Keeper
         <param name="Колір">зелений, чорний</param>
         <param name="Розмір">22,5х14см</param>
       </offer>
-      <offer id="3468333569835" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=74781</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Колобашка для плавання Arena FREEFLOW PULLBUOY</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Колобашка Arena Freeflow Pullbuoy виготовлена ​​з легкого спіненого матеріалу і має гідродинамічний контур, який оптимізує водний потік, забезпечуючи правильне прилягання та зниження тертя об поверхню стегон. Необхідний рівень плавучості дозволяє вам зосередитися на роботі над вашим гребком та тренувати верхні м&amp;amp;#39;язи (руки та спину).&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>959</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/vaa/Arena/95056-051.jpeg</picture>
-        <vendor>Arena</vendor>
-        <vendorCode>95056-051</vendorCode>
-        <barcode>3468333569835</barcode>
-        <param name="Аксесуари для плавання">Колобашка</param>
-        <param name="Колір">чорний, сірий</param>
-        <param name="Розмір">22,5х14см</param>
-      </offer>
       <offer id="3468336479100" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=74782</url>
         <currencyId>UAH</currencyId>
@@ -297529,32 +297256,6 @@ Liquidskin
         <param name="Одяг для плавання">Плавки-сліпи для чоловіків</param>
         <param name="Розмір">85</param>
       </offer>
-      <offer id="3468337731269" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=85280</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Плавки Arena TEAM SWIM BRIEFS SOLID синій, помаранчевий Чол 100</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Плавки Arena TEAM SWIM BRIEFS SOLID Team Briefs - це надійні та зручні плавки, створені для свободи рухів і комфорту у воді. Їхній ергономічний крій забезпечує гнучкість і легкість під час плавання. Виконані з екологічного матеріалу, стійкого до хлору, ці плавки прослужать вам довго, навіть за інтенсивних тренувань. Модель представлена в класичних кольорах і доповнена лаконічним логотипом на поясі. Матеріал &amp;lt;strong&amp;gt;MaxLife Eco&amp;lt;/strong&amp;gt; - інноваційна тканина зі 100% стійкістю до хлору, створена для довговічного використання. Складається щонайменше на 50% з переробленого поліестеру, зберігає ідеальну посадку і форму навіть у разі частого носіння. Забезпечує захист від ультрафіолету (UV 50+) і швидко сохне.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1359</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_7.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_8.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/arena/004773-803_9.jpg</picture>
-        <vendor>Arena</vendor>
-        <vendorCode>004773-803-100</vendorCode>
-        <barcode>3468337731269</barcode>
-        <param name="Колір">синій, помаранчевий</param>
-        <param name="Одяг для плавання">Плавки-сліпи для хлопців</param>
-        <param name="Розмір">100</param>
-      </offer>
       <offer id="3468337731375" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=85281</url>
         <currencyId>UAH</currencyId>
@@ -315270,7 +314971,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
         <param name="Колір">чорний, біли</param>
         <param name="Розмір">128 см</param>
       </offer>
-      <offer id="3468336638262" available="false">
+      <offer id="3468336638262" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=105464</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -315290,7 +314991,8 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 &amp;lt;li&amp;gt;Легкий, швидковисихаючий матеріал для тренувань та змагань&amp;lt;/li&amp;gt;
 &amp;lt;/ul&amp;gt;</description>
         <price>1619</price>
-        <quantity_in_stock>0</quantity_in_stock>
+        <oldprice>2159</oldprice>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/arena/004772-550.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/arena/004772-550_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/arena/004772-550_3.jpg</picture>
@@ -336355,7 +336057,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Кружка Terra Incognita S-Mug 500&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Кружка туристична зі зручними складаними ручками, виготовлена з харчової 100% нержавіючої сталі 18/8 товщиною 0,5мм.&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-top: 15px; margin-bottom: 15px;&amp;quot;&amp;gt;Технічні характеристики:&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Вага: 125 г&amp;lt;br /&amp;gt; Матеріал: Харчова 100% нержавіюча сталь 18/8 товщиною 0,5 мм&amp;lt;br /&amp;gt; Об'єм: 500 мл&amp;lt;br /&amp;gt; Розмір: ∅90 × 83 мм&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt;</description>
         <price>579</price>
         <oldprice>724</oldprice>
-        <quantity_in_stock>77</quantity_in_stock>
+        <quantity_in_stock>76</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378-2.jpg</picture>
         <vendor>Terra Incognita</vendor>
@@ -339327,7 +339029,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Намет Terra Incognita Ksena 3 Alu&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; Простора і комфортна модель тримісного намету, використовуваного протягом всього року.&amp;lt;br /&amp;gt; Конструкція намету дозволяє встановлювати тент без спального приміщення, а також забезпечує прості і швидкі збірку і розбирання всього намету. Великий і зручний передній тамбур для спорядження. Два входи дають можливість прямого доступу в спальне приміщення і забезпечують ідеальну вентиляцію.&amp;lt;br /&amp;gt; Компресійна конструкція пакування.&amp;lt;br /&amp;gt;&amp;lt;br /&amp;gt; &amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-top: 15px; margin-bottom: 15px;&amp;quot;&amp;gt;Технічні характеристики:&amp;lt;/div&amp;gt; &amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;li&amp;gt;Кількість осіб: 3 – 4&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Зовнішній тент: 185T Polyester Rip Stop 4000 мм&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Внутрішній намет: 210T Polyester Rip Stop&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Підлога: 190T Nylon 8000 мм&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Кількість дуг: 3&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Розмір упаковки, см: ∅22 × 45 см&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Каркас: Каркаси Alu&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Вага, кг (без кілочків і упаковки): 3,85 кг&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Вага, кг (повний комплект): 4,4 кг&amp;lt;/li&amp;gt; &amp;lt;/ul&amp;gt;</description>
         <price>18279</price>
         <oldprice>26113</oldprice>
-        <quantity_in_stock>35</quantity_in_stock>
+        <quantity_in_stock>36</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-244.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/Ksena3-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/Ksena3-3.jpg</picture>
