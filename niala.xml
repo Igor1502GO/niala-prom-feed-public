@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-20 18:44">
+<yml_catalog date="2026-12-21 00:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -19402,46 +19402,6 @@
         <param name="Розмір">38</param>
         <param name="Футбол">Сороконіжки дитячі</param>
       </offer>
-      <offer id="8445954953361" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=42534</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки Joma AGUILA</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Футбольні сороконіжки Joma AGUILA&amp;lt;/strong&amp;gt; — універсальна модель класичного дизайну, створена для гри на штучному газоні з синтетичним покриттям. Ідеальний вибір для початківців: із цими бутсами молоді футболісти зможуть удосконалити свою організованість гри та влучність ударів.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Особливості моделі:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Верх із міцного синтетичного матеріалу&amp;lt;/strong&amp;gt; Фібратек, що поєднує довговічність і легкість.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Задник EXO COUNTER&amp;lt;/strong&amp;gt; забезпечує додаткову стійкість під час різкої зміни напрямку руху.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Гумова підошва DURABILITY&amp;lt;/strong&amp;gt; з високою стійкістю до стирання та надійним зчепленням із поверхнею.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Багатошпилькова структура підошви&amp;lt;/strong&amp;gt; зменшує тиск на стопу та забезпечує належну підтримку під час гри.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Характеристики:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; футбол, футзал&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Верхній матеріал:&amp;lt;/strong&amp;gt; Фібратек&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Тип покриття:&amp;lt;/strong&amp;gt; синтетичне покриття&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Стать:&amp;lt;/strong&amp;gt; чоловіча&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Колекція:&amp;lt;/strong&amp;gt; AGUILA&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Сороконіжки Joma AGUILA — надійний і практичний вибір для впевненої гри та комфорту на полі.&amp;lt;/p&amp;gt;</description>
-        <price>2429</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/AGUW2401TF.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/AGUW2401TF_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/AGUW2401TF_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/AGUW2401TF_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/AGUW2401TF_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/AGUW2401TF_6.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>AGUW2401TF-44</vendorCode>
-        <barcode>8445954953361</barcode>
-        <param name="Колір">чорний, сірий</param>
-        <param name="Розмір">44</param>
-        <param name="Футбол">Сороконіжки</param>
-      </offer>
       <offer id="8445954812743" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=42546</url>
         <currencyId>UAH</currencyId>
@@ -23655,7 +23615,7 @@
 </description>
         <price>459</price>
         <oldprice>540</oldprice>
-        <quantity_in_stock>38</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/joma/400194.100.jpg</picture>
         <vendor>Joma</vendor>
         <vendorCode>400194.100-28-33</vendorCode>
@@ -58933,7 +58893,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>1219</price>
         <oldprice>1626</oldprice>
-        <quantity_in_stock>261</quantity_in_stock>
+        <quantity_in_stock>259</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754882.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754882-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754882-3.jpg</picture>
@@ -59195,7 +59155,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>359</price>
         <oldprice>423</oldprice>
-        <quantity_in_stock>482</quantity_in_stock>
+        <quantity_in_stock>481</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/babolat/501084-113y.jpg</picture>
         <vendor>Babolat</vendor>
         <vendorCode>501084-113y</vendorCode>
@@ -66059,7 +66019,7 @@ X-MESH – це новий поліестер, який виглядає як б
 &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Кросівки Asics Upcourt 6&amp;lt;/strong&amp;gt; — це поєднання перевіреної якості бренду Asics та сучасних технологій, які роблять кожне тренування ефективнішим і приємнішим.&amp;lt;/p&amp;gt;</description>
         <price>3599</price>
         <oldprice>5142</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/asics/1071A104-001-1000x1000.jpg</picture>
         <vendor>Asics</vendor>
         <vendorCode>1071A104-001-44,5</vendorCode>
@@ -71696,7 +71656,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>249</price>
         <oldprice>293</oldprice>
-        <quantity_in_stock>172</quantity_in_stock>
+        <quantity_in_stock>171</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/donic/608518.png</picture>
         <vendor>Donic</vendor>
         <vendorCode>608518</vendorCode>
@@ -71728,7 +71688,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>439</price>
         <oldprice>517</oldprice>
-        <quantity_in_stock>327</quantity_in_stock>
+        <quantity_in_stock>326</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/donic/608530.jpg</picture>
         <vendor>Donic</vendor>
         <vendorCode>608530</vendorCode>
@@ -71877,7 +71837,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>389</price>
         <oldprice>458</oldprice>
-        <quantity_in_stock>644</quantity_in_stock>
+        <quantity_in_stock>645</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/donic/608540.jpg</picture>
         <vendor>Donic</vendor>
         <vendorCode>608540</vendorCode>
@@ -74145,34 +74105,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">чорний</param>
         <param name="Розмір">32,5</param>
       </offer>
-      <offer id="4550456781825" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=58619</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Борцівки дитячі для боротьби Asics Matflex 7 GS</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Борцівки Asics MATFLEX 7 GS&amp;lt;/strong&amp;gt; &amp;amp;mdash; легке і зручне взуття, спеціально розроблене для молодших спортсменів. Ця модель поєднує комфорт, підтримку і захист, адаптовані під особливості дитячої стопи, що забезпечує безпеку і впевненість під час тренувань і змагань.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Взуття має дихаючі сітчасті підкладки та підтримуючі накладки, що допомагають стабілізувати стопу під час різних рухів. Амортизаційна &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;-стелька знижує навантаження на ноги, а підошва забезпечує надійне зчеплення з поверхнею для максимальної стійкості.&amp;lt;/p&amp;gt; &amp;lt;p style=&amp;quot;margin-bottom: 0px;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Особливості моделі:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;ul&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;адаптована конструкція для дитячої стопи&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;дихаючі сітчасті підкладки для покращеної вентиляції&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;підтримуючі накладки для стабілізації стопи&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;амортизаційна &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;-стелька, що знижує навантаження&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;підошва з відмінним зчепленням для впевненості під час рухів&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;/ul&amp;gt;&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>3599</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/asics/1084A011-001.jpg</picture>
-        <vendor>Asics</vendor>
-        <vendorCode>1084A011-001-33</vendorCode>
-        <barcode>4550456781825</barcode>
-        <param name="Взуття">Борцівки</param>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">33</param>
-      </offer>
       <offer id="4550456781887" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=58621</url>
         <currencyId>UAH</currencyId>
@@ -74270,7 +74202,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>269</price>
         <oldprice>317</oldprice>
-        <quantity_in_stock>29</quantity_in_stock>
+        <quantity_in_stock>28</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/babolat/soft-foam.jpg</picture>
         <vendor>Babolat</vendor>
         <vendorCode>softfoam(1sht)</vendorCode>
@@ -75501,39 +75433,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">білий</param>
         <param name="Розмір">9</param>
         <param name="Футбол">Рукавички воротарські</param>
-      </offer>
-      <offer id="4065452959272" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=63449</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Щитки Puma King Ankle</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Щитки Puma King Ankle&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Вирушайте на поле, захищені щитками для гомілки King Ankle Football. Завдяки анатомічно сформованому силуету, виготовленому з гнучкої конструкції з твердої оболонки, м’якою шкарпеткою до щиколотки та регульованим верхнім ремінцем, вони гладкі, амортизують і створені для високої ударостійкості. Незалежно від того, збираєтеся ви на тренування чи на поле на матч, ви будете готові до дій.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Регульований верхній ремінь з м’якою шкарпеткою для надійної фіксації&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Анатомічно попередньо сформована гнучка поліетиленова тверда конструкція оболонки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Амортизація та висока ударостійкість&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Розроблено відповідно до EN 13061&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Інформація про матеріал&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Амортизація: 100% етиленвінілацетат&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Шкарпетки до щиколотки: 100% поліестер&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Інструкція по догляду&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Не сушіть на джерелі тепла&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ексклюзивне оздоблення&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>859</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/accessories/030848-02.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/accessories/030848-02_2.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>030848-02-155-175</vendorCode>
-        <barcode>4065452959272</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">155-175 см</param>
-        <param name="Футбол">Щитки</param>
       </offer>
       <offer id="4067981499502" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=63453</url>
@@ -80082,7 +79981,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>Гетри Zeus CALZA ENERGY &amp;amp;ndash; це професійні футбольні шкарпетки. Ви зможете знайти гетри &amp;amp;quot;на смак та колір&amp;amp;quot; під будь-яку форму. Завдяки своєму складу гетри Zeus відрізняються зносостійкістю, якісною гумкою, а також міцною, але легкою фіксацією щитків. Гетри Zeus у сумісності з правильно підібраними щитками забезпечать комфорт та захист гомілки навіть за найактивнішої гри.</description>
         <price>439</price>
         <oldprice>517</oldprice>
-        <quantity_in_stock>29</quantity_in_stock>
+        <quantity_in_stock>30</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/zeus/Z00045.jpg</picture>
         <vendor>Zeus</vendor>
         <vendorCode>Z00045-34-39</vendorCode>
@@ -80401,7 +80300,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 мяч для грунтового покриття</description>
         <price>589</price>
         <oldprice>737</oldprice>
-        <quantity_in_stock>564</quantity_in_stock>
+        <quantity_in_stock>561</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WRT125000.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WRT125000</vendorCode>
@@ -83450,31 +83349,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">33</param>
         <param name="Футбол">Бутси</param>
       </offer>
-      <offer id="8447150449884" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=69569</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Бутси Joma PROPULSION </name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Бутси футбольні для твердої землі (FG). Модель Propulsion ідеально підходить для найшвидших футболістів. Ця модель, розроблена для майбутніх зірок, забезпечує додатковий приріст продуктивності для гравців, яким потрібна швидкість на полі. Верх з легкої синтетичної шкіри високої міцності. Виготовлений з цільного шматка (технологія &amp;lt;strong&amp;gt;ONE PIECE&amp;lt;/strong&amp;gt;), що забезпечує відмінне відчуття комфорту завдяки відсутності швів. Вбудована система &amp;lt;strong&amp;gt;SOCK SYSTEM&amp;lt;/strong&amp;gt; у комір п’яти покращує гнучкість і адаптацію до стопи. Задній &amp;lt;strong&amp;gt;EXO COUNTER&amp;lt;/strong&amp;gt; забезпечує стійкість у зміні напрямку. Підошва виготовлена з синтетичного волокна, що правильно адаптується до типу місцевості, покращуючи контроль руху на твердій неабразивній поверхні.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Призначення: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Верхній матеріал: Фібратек&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип покриття: Натуральне поле&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Колекція: &amp;lt;strong&amp;gt;PROPULSION&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1859</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/PRJS2506HG.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>PRJS2506HG-35</vendorCode>
-        <barcode>8447150449884</barcode>
-        <param name="Колір">червоний</param>
-        <param name="Розмір">35</param>
-        <param name="Футбол">Бутси</param>
-      </offer>
       <offer id="8447150464245" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=69570</url>
         <currencyId>UAH</currencyId>
@@ -84701,37 +84575,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>8447150445824</barcode>
         <param name="Колір">синій</param>
         <param name="Розмір">31</param>
-        <param name="Футбол">Футзалки</param>
-      </offer>
-      <offer id="8447150159660" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=69815</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки Joma DRIBLING </name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Взуття для футзалу. Універсальна модель, розроблена для домінування на майданчику: спритність, точність і стиль у кожному кроці. Ідеально підходить для футболістів, які хочуть вдосконалити свою техніку гри. Верх із синтетичної шкіри, в контактних зонах, і дихаючої сітки. Обидва матеріали мають технологію вентиляції VTS, яка допомагає позбутися поту, зберігаючи постійну температуру стопи. PROTECTION посилення на носку. Гумова підошва DURABILITY з високою стійкістю до стирання та якістю. Ідеально адаптується до закритих кортів, не залишаючи слідів. З лініями FLEXO і структурою ROTATION для поворотів і різноспрямованих рухів.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Характеристики&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Призначення: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Верхній матеріал: Фібратек&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип покриття: Паркет або гумове покриття&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Стать: Чоловіча&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Колекція: &amp;lt;strong&amp;gt;DRIBLING&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2699</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/DRIS2505IN.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/DRIS2505IN_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/DRIS2505IN_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/DRIS2505IN_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/DRIS2505IN_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>DRIS2505IN-43</vendorCode>
-        <barcode>8447150159660</barcode>
-        <param name="Колір">синій</param>
-        <param name="Розмір">43</param>
         <param name="Футбол">Футзалки</param>
       </offer>
       <offer id="8447150159684" available="true">
@@ -94423,41 +94266,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">35.5 (3UK) 22 см</param>
         <param name="Футбол">Сороконіжки дитячі</param>
       </offer>
-      <offer id="4069156633247" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80376</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Puma ATTACANTO II TT Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сороконіжки Puma ATTACANTO II TT Jr&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Футбольні бутси ATTACANTO II створені для гравців, які цінують швидкість та точність. Завдяки м'якому синтетичному верху зі сміливим, динамічним графічним малюнком вони створені для того, щоб ти міг швидко пересуватися і контролювати кожен рух. Вступай у гру з впевненістю та стилем, ти вже готовий домінувати на майданчику.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ширина: стандартна&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип шкарпетки: закруглений&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Застібка: шнурки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Низькопрофільна гумова підошва з численними шипами та проміжна підошва з &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;.Тип підбору: плоский&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підкладка: Текстиль&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Покриття: трав'яне покриття&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;PUMA Youth: Рекомендовано для дітей старшого віку від 8 до 16 років&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Зміст перероблених матеріалів: верх виготовлено з переробленого матеріалу не менше ніж на 20% і втілює крок вперед, на краще майбутньому.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2159</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_5.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>108497-03-38</vendorCode>
-        <barcode>4069156633247</barcode>
-        <param name="Колір">чорний, синій</param>
-        <param name="Розмір">38 (5UK) 24 см</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
       <offer id="4069156844957" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80378</url>
         <currencyId>UAH</currencyId>
@@ -96851,35 +96659,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>4067984273703</barcode>
         <param name="Колір">білий, рожевий</param>
         <param name="Розмір">5</param>
-        <param name="Футбол">М'яч футбольний</param>
-      </offer>
-      <offer id="4069157805742" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84147</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч футбольний Puma NEYMAR JR Graphic ball</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;М'яч футбольний Puma Neymar JR Graphic Ball&amp;lt;/strong&amp;gt; — стильний і надійний вибір для тренувань, який принесе енергію Неймара-молодшого на кожне заняття.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Машинна прошивка поверхні та металева голограма забезпечують чіткий контакт із м'ячем і роблять ваш стиль помітним, де б ви не грали — на полі чи в парку.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні характеристики:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Вид спорту:&amp;lt;/strong&amp;gt; футбол&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Конструкція:&amp;lt;/strong&amp;gt; 32-панельна&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Тип з'єднання:&amp;lt;/strong&amp;gt; машинна прошивка&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Покриття:&amp;lt;/strong&amp;gt; у стилі металік із голограмою&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Puma Neymar JR Graphic Ball&amp;lt;/strong&amp;gt; — і тренуйтеся з упевненістю у своєму інвентарі!&amp;lt;/p&amp;gt;</description>
-        <price>1299</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/084882-01.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/084882-01_2.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>084882-01-4</vendorCode>
-        <barcode>4069157805742</barcode>
-        <param name="Колір">червоний, синій</param>
-        <param name="Розмір">4</param>
         <param name="Футбол">М'яч футбольний</param>
       </offer>
       <offer id="4069157805759" available="true">
@@ -100033,38 +99812,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>4069161237140</barcode>
         <param name="Колір">жовтий, чорний</param>
         <param name="Розмір">34 (1,5UK) 20,5 см</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
-      <offer id="4069161237102" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=85001</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Puma CLASSICO TT Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сороконіжки дитячі Puma CLASSICO TT Jr&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Дитячі футбольні бутси CLASSICO TT Jr — це класичний дизайн у поєднанні з сучасними технологіями. М'який синтетичний верх забезпечує комфорт та контроль м'яча, а міцна гумова підошва з численними шипами гарантує чудове зчеплення на штучних покриттях. Ідеальний вибір для юних гравців, які роблять перші кроки у футболі.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ширина: стандартна&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип шкарпетки: закруглений&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Застібка: шнурки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Гумова підошва TT з численними шипами для штучних покриттів&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2159</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_6.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>108844-06-34,5</vendorCode>
-        <barcode>4069161237102</barcode>
-        <param name="Колір">жовтий, чорний</param>
-        <param name="Розмір">34,5 (2UK) 21 см</param>
         <param name="Футбол">Сороконіжки дитячі</param>
       </offer>
       <offer id="4069161237157" available="false">
@@ -106133,7 +105880,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Donic Trend Cover&amp;lt;/strong&amp;gt; — компактний і функціональний чохол, що поєднує захист, зручність і привабливий вигляд.&amp;lt;/p&amp;gt;</description>
         <price>349</price>
         <oldprice>411</oldprice>
-        <quantity_in_stock>67</quantity_in_stock>
+        <quantity_in_stock>65</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/818507-green.jpg</picture>
         <vendor>Donic</vendor>
         <vendorCode>818507-navy-red</vendorCode>
@@ -108254,41 +108001,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">35</param>
         <param name="Футбол">Футзалки дитячі</param>
       </offer>
-      <offer id="8447368106104" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=90836</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки дитячі Joma TOLEDO</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Футзалки дитячі Joma TOLEDO&amp;lt;/strong&amp;gt; — надійне взуття для критого футболу, створене для хлопчиків та дівчаток. Ця модель вирізняється універсальністю та відмінною міцністю, що робить її ідеальним вибором як для початківців у футзалі, так і для тих, хто прагне покращити свої результати на майданчику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Верх виготовлений із високоякісного синтетичного матеріалу, який забезпечує чудовий контакт із м'ячем для більшої точності з кожним дотиком. Продуманий дизайн гарантує максимальну продуктивність і комфорт упродовж усієї гри.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Гумова підошва &amp;lt;strong&amp;gt;DURABILITY&amp;lt;/strong&amp;gt; відзначається високою стійкістю до стирання та бездоганною якістю. Вона забезпечує надійне зчеплення з покриттям у приміщенні та не залишає слідів на майданчику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Призначення: гра у футзал (критий футбол) у приміщенні&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Для хлопчиків та дівчаток&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Верх із високоякісного синтетичного матеріалу&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Відмінний контакт із м'ячем та точність ударів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Гумова підошва DURABILITY з високою стійкістю до стирання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Надійне зчеплення з покриттям, не залишає слідів на майданчику&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальність, міцність і комфорт під час гри&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>1749</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>TOJW2503IN-35,5</vendorCode>
-        <barcode>8447368106104</barcode>
-        <param name="Колір">темно-синій</param>
-        <param name="Розмір">35,5</param>
-        <param name="Футбол">Футзалки дитячі</param>
-      </offer>
       <offer id="194979029206" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=90841</url>
         <currencyId>UAH</currencyId>
@@ -109130,7 +108842,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Wilson CC Envision BSKT&amp;lt;/strong&amp;gt; — надійний партнер для активних тренувань та захопливих ігор на відкритих майданчиках!&amp;lt;/p&amp;gt;</description>
         <price>1869</price>
         <oldprice>2492</oldprice>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/wilson/WZ3022401XB6.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WZ3022401XB6</vendorCode>
@@ -112612,7 +112324,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обмотка Head Xtreme Track Overwrap — це впевнене тримання, чудове відчуття ракетки та комфорт у кожному русі. Ідеальний вибір для гравців будь-якого рівня!&amp;lt;/p&amp;gt;</description>
         <price>409</price>
         <oldprice>482</oldprice>
-        <quantity_in_stock>33</quantity_in_stock>
+        <quantity_in_stock>32</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/perevirka/285-124-mx_1784026991.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>285-124mx</vendorCode>
@@ -112640,7 +112352,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обмотка Head Xtreme Track Overwrap — це впевнене тримання, чудове відчуття ракетки та комфорт у кожному русі. Ідеальний вибір для гравців будь-якого рівня!&amp;lt;/p&amp;gt;</description>
         <price>409</price>
         <oldprice>482</oldprice>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/285-124 wh.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>285-124wh</vendorCode>
@@ -113925,7 +113637,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;М'ячі &amp;lt;strong&amp;gt;Adidas Speed RX&amp;lt;/strong&amp;gt; ідеально підійдуть як для тренувань, так і для змагань. Обирайте перевірену якість від відомого бренду та насолоджуйтеся динамічною грою на кожному матчі!&amp;lt;/p&amp;gt;</description>
         <price>599</price>
         <oldprice>749</oldprice>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/perevirka/BL1XA3_1784040603.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/BL1XA3_1784040612.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/BL1XA3_1784040621.jpg</picture>
@@ -117629,37 +117341,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">3 balls</param>
         <param name="Теніс">Падл-теніс</param>
       </offer>
-      <offer id="4065429215738" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100167</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч баскетбольний Adidas All Court 3.0</name>
-        <description>&amp;lt;p&amp;gt;Показуй свої найкращі фінти будь-де — у залі чи на вулиці! Баскетбольний м'яч &amp;lt;strong&amp;gt;Adidas All Court 3.0&amp;lt;/strong&amp;gt; створений для тих, хто не зупиняється незалежно від умов та місця тренувань.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Універсальний дизайн дозволяє впевнено грати як на паркеті спортивного залу, так і на майданчику під відкритим небом. Зносостійкий зовнішній шар витримує інтенсивні навантаження, забезпечуючи довговічність та стабільну гру.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Універсальне призначення — для гри в залі та на вулиці&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Зносостійкий зовнішній шар для тривалого використання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Якісне захоплення та надійний контроль м'яча&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Відмінне відчуття м'яча під час гри&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;М'яч &amp;lt;strong&amp;gt;Adidas All Court 3.0&amp;lt;/strong&amp;gt; — надійний партнер для тренувань і матчів, який допоможе впоратися з будь-яким завданням на майданчику.&amp;lt;/p&amp;gt;</description>
-        <price>1739</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HM4975.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HM4975_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HM4975_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HM4975_4.jpg</picture>
-        <vendor>Adidas</vendor>
-        <vendorCode>HM4975</vendorCode>
-        <barcode>4065429215738</barcode>
-        <param name="Баскетбол">М'яч баскетбольний</param>
-        <param name="Колір">помаранчевий</param>
-        <param name="Розмір">7</param>
-      </offer>
       <offer id="4068811947668" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100169</url>
         <currencyId>UAH</currencyId>
@@ -119542,47 +119223,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">помаранчевий</param>
         <param name="Розмір">41 (8US) 26 см</param>
       </offer>
-      <offer id="198960229835" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100947</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Боксерки Nike Hyperko 3 SE</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Боксерки Nike Hyperko 3 SE&amp;lt;/strong&amp;gt; — це професійне взуття для боксу, створене для спортсменів, які шукають надійну підтримку під час тренувань і змагань на рингу. Легка та функціональна конструкція ідеально пристосовується до стопи, забезпечуючи комфорт навіть під час найінтенсивніших навантажень.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Дихаючий та довговічний верх.&amp;lt;/strong&amp;gt; Верхня частина боксерок виготовлена із поєднання сітки та синтетичних матеріалів, що гарантує виняткову вентиляцію стопи й високу зносостійкість взуття.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Технологія Flywire для стабілізації.&amp;lt;/strong&amp;gt; Волокна Flywire стратегічно розташовані для посилення бічної підтримки та стабілізації стопи під час динамічних рухів. Ця передова технологія також зменшує вагу взуття, підвищуючи швидкість і спритність спортсмена.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Міцна гумова підошва.&amp;lt;/strong&amp;gt; Зовнішня підошва виготовлена з гуми, що забезпечує відмінне зчеплення на різних поверхнях. Стійкість до стирання та еластичність матеріалу підвищують довговічність, а спеціально розроблений протектор гарантує впевненість рухів і стабільність під час бою.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Комфортна устілка.&amp;lt;/strong&amp;gt; Внутрішня устілка пристосовується до форми стопи, знижуючи втому та підвищуючи зручність. Вона підтримує природне положення стопи, що важливо для правильної постави й досконалої боксерської техніки.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; тренування та боксерські змагання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріал верху:&amp;lt;/strong&amp;gt; сітка та синтетичні матеріали&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Підошва:&amp;lt;/strong&amp;gt; гума з протектором, стійка до стирання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Технологія:&amp;lt;/strong&amp;gt; Flywire для підтримки та стабілізації&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Устілка:&amp;lt;/strong&amp;gt; матеріал, що адаптується до форми стопи&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Обирайте боксерки &amp;lt;strong&amp;gt;Nike Hyperko 3 SE&amp;lt;/strong&amp;gt; — легкість, стабільність і надійне зчеплення для перемог на рингу!&amp;lt;/p&amp;gt;</description>
-        <price>14079</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600_7.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3471-600_8.jpg</picture>
-        <vendor>Nike</vendor>
-        <vendorCode>IQ3471-600-44.5</vendorCode>
-        <barcode>198960229835</barcode>
-        <param name="Види спорту">Бокс</param>
-        <param name="Колір">помаранчевий</param>
-        <param name="Розмір">44.5 (10.5US) 28.5 см</param>
-      </offer>
       <offer id="198960386675" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100948</url>
         <currencyId>UAH</currencyId>
@@ -119969,47 +119609,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Види спорту">Бокс</param>
         <param name="Колір">чорний, рожевий</param>
         <param name="Розмір">42 (8.5US) 26.5 см</param>
-      </offer>
-      <offer id="198726050932" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100970</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Боксерки Nike Hyperko 3</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Боксерки Nike Hyperko 3&amp;lt;/strong&amp;gt; — це професійне взуття для боксу, створене для спортсменів, які шукають надійну опору під час тренувань та змагань. Продумана конструкція ідеально прилягає до стопи й забезпечує комфорт навіть за найінтенсивніших навантажень на рингу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Дихаюча та довговічна конструкція.&amp;lt;/strong&amp;gt; Верх боксерок виготовлено із сітки та синтетичних матеріалів, що гарантує виняткову вентиляцію стопи та підвищену зносостійкість. Легкий і водночас міцний матеріал зберігає форму взуття протягом усього терміну експлуатації.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Технологія Flywire для стабілізації.&amp;lt;/strong&amp;gt; Волокна Flywire стратегічно розташовані для посилення бічної підтримки, що особливо важливо під час динамічних рухів на рингу. Ця технологія також зменшує вагу взуття, позитивно впливаючи на швидкість і спритність спортсмена.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Міцна гумова підошва.&amp;lt;/strong&amp;gt; Зовнішня підошва виготовлена з гуми, що забезпечує відмінне зчеплення на різних поверхнях. Стійкість до стирання та еластичність матеріалу підвищують довговічність, а спеціально розроблений протектор гарантує впевненість рухів і стабільність під час бою.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Комфортна устілка.&amp;lt;/strong&amp;gt; Матеріальна устілка адаптується до форми стопи, знижуючи втому та підвищуючи зручність носіння. Вона підтримує природне положення стопи, що важливо для правильної постави й досконалої боксерської техніки.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;верх із сітки та синтетичних матеріалів — дихаючість і довговічність;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;технологія Flywire — бічна підтримка та зменшена вага;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;гумова підошва з протектором — надійне зчеплення й стабільність;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;анатомічна устілка — комфорт і природне положення стопи;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;універсальність — підходить для тренувань і боксерських змагань.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Боксерки Nike Hyperko 3 — оптимальний вибір для тих, хто цінує легкість, стабільність і максимальну ефективність у кожному русі на рингу.&amp;lt;/p&amp;gt;</description>
-        <price>13429</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_7.jpg</picture>
-        <vendor>Nike</vendor>
-        <vendorCode>HV6696-002-43</vendorCode>
-        <barcode>198726050932</barcode>
-        <param name="Види спорту">Бокс</param>
-        <param name="Колір">чорний, рожевий</param>
-        <param name="Розмір">43 (9.5US) 27.5 см</param>
       </offer>
       <offer id="198726037865" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100971</url>
@@ -122018,7 +121617,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 зі струною</description>
         <price>6629</price>
         <oldprice>9470</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/236054.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>236054-26diuimiv-2</vendorCode>
@@ -124205,7 +123804,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;/ul&amp;gt;</description>
         <price>589</price>
         <oldprice>737</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/wilson/WTBA5000NBA.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WTBA5000NBA</vendorCode>
@@ -126423,7 +126022,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;/ul&amp;gt;</description>
         <price>939</price>
         <oldprice>1174</oldprice>
-        <quantity_in_stock>26</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.100.7681.010.OS.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.100.7681.010.OS_2.jpg</picture>
         <vendor>Nike</vendor>
@@ -136088,42 +135687,6 @@ All Ages</description>
         <vendorCode>1364180-012</vendorCode>
         <barcode>195250923282</barcode>
         <param name="Колір">сірий</param>
-        <param name="Розмір">30,5x18x46 см</param>
-        <param name="Рюкзаки">Рюкзак</param>
-      </offer>
-      <offer id="195250926115" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=45109</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Рюкзак UA Hustle Lite Backpack 24L</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Рюкзак &amp;lt;strong&amp;gt;Under Armour&amp;lt;/strong&amp;gt; Hustle Lite Backpack створений для активного способу життя, поєднує функціональність, комфорт та сучасний стиль. Завдяки використанню інноваційних матеріалів і продуманого дизайну, він стане ідеальним вибором для роботи, навчання чи подорожей.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Об&amp;amp;#39;єм: 24 літри, забезпечує достатньо місця для всіх ваших речей.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Технології:&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;UA Storm&amp;lt;/strong&amp;gt;: водостійке та брудовідштовхувальне покриття для захисту від негоди.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Конструкція:&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;М&amp;amp;#39;яка задня панель та ергономічні ремені для комфортного перенесення.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Чохол для ноутбука з м&amp;amp;#39;якою підкладкою, що вміщує пристрої до 15 дюймів (наприклад, MacBook Pro&amp;amp;reg;).&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Передня кишеня на блискавці для цінних речей.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Бічна кишеня для пляшки з водою.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Паски Molle для додаткових точок кріплення.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Міцна нижня панель з поліуретановим покриттям для додаткової довговічності.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Дизайн: Сучасний вигляд із акцентом на практичність та надійність.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Рюкзак UA Hustle Lite Backpack 24L &amp;amp;mdash; це чудовий вибір для тих, хто цінує комфорт, захист та організацію у своєму повсякденному житті.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2159</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1364180-001.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1364180-001_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1364180-001_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/under_armour/1364180-001_4.jpg</picture>
-        <vendor>Under Armour</vendor>
-        <vendorCode>1364180-001</vendorCode>
-        <barcode>195250926115</barcode>
-        <param name="Колір">чорний</param>
         <param name="Розмір">30,5x18x46 см</param>
         <param name="Рюкзаки">Рюкзак</param>
       </offer>
@@ -150932,7 +150495,7 @@ All Ages</description>
 &amp;lt;p&amp;gt;Сумка Nike ONE DUFFEL 35L — це поєднання місткості, надійності та стильного дизайну для тих, хто веде активний спосіб життя.&amp;lt;/p&amp;gt;</description>
         <price>7679</price>
         <oldprice>10970</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/perevirka/HV1197-010_1786080021.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/HV1197-010_1786080031.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/HV1197-010_1786080038.jpg</picture>
@@ -151653,42 +151216,6 @@ All Ages</description>
         <param name="Колір">темно-синій</param>
         <param name="Розмір">30 x 15 x 45 с</param>
       </offer>
-      <offer id="4070032552545" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108470</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Рюкзак Puma Academy Aop Backpack 29L</name>
-        <description>&amp;lt;p&amp;gt;Рюкзак &amp;lt;strong&amp;gt;Puma Academy Aop Backpack 29L&amp;lt;/strong&amp;gt; — стильна та практична модель для щоденного використання, навчання чи спортивних тренувань. Абстрактний графічний принт у вигляді хаотичних ліній надає рюкзаку сучасного динамічного вигляду, а фірмова нашивка з логотипом &amp;lt;strong&amp;gt;Puma&amp;lt;/strong&amp;gt; на передній панелі підкреслює приналежність до бренду.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Рюкзак має &amp;lt;strong&amp;gt;два великі основні відділення&amp;lt;/strong&amp;gt; на блискавці, одне з яких обладнане спеціальною м'якою кишенею для ноутбука — зручно для навчання чи роботи. Додаткова кишеня на блискавці спереду підійде для дрібних речей, документів чи аксесуарів, до яких потрібен швидкий доступ. Збоку розташована &amp;lt;strong&amp;gt;сітчаста кишеня&amp;lt;/strong&amp;gt; — ідеальна для пляшки з водою чи парасольки.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Спинка та лямки виконані з &amp;lt;strong&amp;gt;дихаючої сітчастої тканини&amp;lt;/strong&amp;gt; з м'якою вставкою, що забезпечує комфорт навіть при тривалому носінні. Широкі регульовані плечові лямки з ущільненням розподіляють навантаження та підлаштовуються під будь-яку статуру. Зручна ручка зверху дозволяє легко переносити рюкзак у руці або підвішувати на гачок.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Об'єм &amp;lt;strong&amp;gt;29 літрів&amp;lt;/strong&amp;gt; — достатньо для навчальних матеріалів, спортивного одягу чи речей на день&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Спеціальне &amp;lt;strong&amp;gt;відділення для ноутбука&amp;lt;/strong&amp;gt; з м'якою підкладкою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Бокова &amp;lt;strong&amp;gt;сітчаста кишеня&amp;lt;/strong&amp;gt; для пляшки з водою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Додаткова передня кишеня на блискавці для дрібних речей&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Дихаюча &amp;lt;strong&amp;gt;сітчаста спинка&amp;lt;/strong&amp;gt; та лямки з м'яким наповнювачем&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Регульовані плечові лямки для індивідуального підлаштування&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Зміцнене дно для довговічності та захисту вмісту&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Фірмова нашивка &amp;lt;strong&amp;gt;Puma&amp;lt;/strong&amp;gt; на передній панелі&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Універсальний дизайн та функціональні елементи роблять цей рюкзак чудовим вибором як для навчання, так і для активного способу життя.&amp;lt;/p&amp;gt;</description>
-        <price>2379</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091150-26.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091150-26_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091150-26_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091150-26_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091150-26_5.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>091150-26</vendorCode>
-        <barcode>4070032552545</barcode>
-        <param name="Колір">темно-сірий</param>
-        <param name="Розмір">47 х 29 х 19 с</param>
-      </offer>
       <offer id="4070032552514" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108471</url>
         <currencyId>UAH</currencyId>
@@ -152068,41 +151595,6 @@ All Ages</description>
         <vendorCode>091166-11</vendorCode>
         <barcode>4070032512242</barcode>
         <param name="Колір">білий</param>
-        <param name="Розмір">44 х 30 х 14 с</param>
-      </offer>
-      <offer id="4070032512358" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108494</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Рюкзак Puma Phase Backpack II 22L</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Puma Phase Backpack II 22L&amp;lt;/strong&amp;gt; — універсальний рюкзак для щоденного використання, навчання, тренувань чи коротких подорожей. Лаконічний дизайн з фірмовим тисненим логотипом Puma та написом &amp;quot;ORIGINAL&amp;quot; на бічній стрічці й &amp;quot;SPORTSTYLE&amp;quot; всередині додає стильної спортивної естетики, а місткий об'єм 22 літри дозволяє розмістити всі необхідні речі на день.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Головне відділення закривається на зручну блискавку із контрастним бігунком та обладнане спеціальною внутрішньою кишенею для ноутбука, захищеною додатковим клапаном. Це робить рюкзак практичним вибором для навчання чи офісу. Ззовні розташована фронтальна кишеня на блискавці для дрібних речей, які мають бути завжди під рукою.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Ергономічні лямки з м'яким наповнювачем та регулюванням довжини забезпечують комфортне носіння навіть при тривалому використанні, а зручна ручка зверху дозволяє легко переносити рюкзак у руці. Збоку передбачена сітчаста кишеня, ідеальна для пляшки з водою чи парасольки.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Об'єм &amp;lt;strong&amp;gt;22 літри&amp;lt;/strong&amp;gt; — оптимально для щоденних потреб&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Внутрішня кишеня з &amp;lt;strong&amp;gt;захисним клапаном для ноутбука&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Зовнішня фронтальна кишеня на блискавці&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Бічна &amp;lt;strong&amp;gt;сітчаста кишеня&amp;lt;/strong&amp;gt; для пляшки з водою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;М'які регульовані лямки для комфортного носіння&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Верхня ручка для перенесення в руці&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Фірмове тиснене лого Puma та стильні написи бренду&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Розміри: &amp;lt;strong&amp;gt;44 х 30 х 14 см&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Рюкзак Puma Phase Backpack II — це поєднання функціональності, комфорту та впізнаваного спортивного стилю від світового бренду, який стане надійним супутником на кожен день.&amp;lt;/p&amp;gt;</description>
-        <price>1509</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091166-40.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091166-40_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091166-40_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091166-40_4.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>091166-40</vendorCode>
-        <barcode>4070032512358</barcode>
-        <param name="Колір">рожевий</param>
         <param name="Розмір">44 х 30 х 14 с</param>
       </offer>
       <offer id="4070032512181" available="false">
@@ -154002,43 +153494,6 @@ All Ages</description>
         <barcode>198487787627</barcode>
         <param name="Колір">фіолетовий</param>
         <param name="Розмір">30 х 18 х 10 см</param>
-      </offer>
-      <offer id="198487793086" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=111697</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Сумка Nike W NK GYM CLUB - RETRO 24L</name>
-        <description>&amp;lt;p&amp;gt;Сумка &amp;lt;strong&amp;gt;Nike W NK Gym Club - Retro 24L&amp;lt;/strong&amp;gt; — це стильне переосмислення культового спортивного дафлу в ретро-естетиці. Округла форма, контрастний кант та вишита в'язана емблема Nike з фірмовим підписом надають сумці впізнаваного вінтажного характеру, а щільний матеріал верху забезпечує надійний захист вмісту та легкий догляд.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Головне відділення відкривається на всю довжину через &amp;lt;strong&amp;gt;потужну блискавку з двома бігунками&amp;lt;/strong&amp;gt;, що дозволяє зручно завантажувати речі навіть великого об'єму. Спереду розташована додаткова &amp;lt;strong&amp;gt;зовнішня кишеня на блискавці&amp;lt;/strong&amp;gt; — зручне місце для дрібних речей, ключів чи телефону, до яких потрібен швидкий доступ.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Сумка оснащена &amp;lt;strong&amp;gt;подвійними тканинними ручками зі контрастною смугою&amp;lt;/strong&amp;gt; для перенесення в руці, а також &amp;lt;strong&amp;gt;знімним/регульованим плечовим ременем&amp;lt;/strong&amp;gt; з м'якою прогумованою вставкою — для комфортного носіння через плече на довшій відстані. Продумана конструкція та якісна фурнітура роблять цю сумку надійним супутником для спортзалу, тренувань чи коротких поїздок.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Містке головне відділення на двобігунковій блискавці&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Зовнішня передня кишеня на блискавці для дрібних речей&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Подвійні ручки для перенесення в руці&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Регульований плечовий ремінь для носіння через плече&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Вишита фірмова емблема Nike&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Контрастне оздоблення країв та лямок&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Щільний, стійкий до забруднень матеріал&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>3839</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_7.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_8.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/DH6863-030_9.jpg</picture>
-        <vendor>Nike</vendor>
-        <vendorCode>DH6863-030</vendorCode>
-        <barcode>198487793086</barcode>
-        <param name="Колір">білий</param>
-        <param name="Розмір">33 × 51 × 23 см</param>
       </offer>
       <offer id="198487809640" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=111698</url>
@@ -181551,7 +181006,7 @@ Hood Keeper
         <param name="Колір">чорний</param>
         <param name="Розмір">43</param>
       </offer>
-      <offer id="5908217676283" available="true">
+      <offer id="5908217676283" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=34768</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -181575,8 +181030,7 @@ Hood Keeper
 &amp;lt;/div&amp;gt;
 </description>
         <price>809</price>
-        <oldprice>1012</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/642-27D.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/642-27D_1.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/642-27D_2.jpg</picture>
@@ -225848,7 +225302,7 @@ Hood Keeper
 &amp;lt;/div&amp;gt;</description>
         <price>819</price>
         <oldprice>1024</oldprice>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/glasses/004310-200.jpg</picture>
         <vendor>Arena</vendor>
         <vendorCode>004310-200</vendorCode>
@@ -232072,7 +231526,7 @@ Hood Keeper
 </description>
         <price>549</price>
         <oldprice>687</oldprice>
-        <quantity_in_stock>24</quantity_in_stock>
+        <quantity_in_stock>25</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-26.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-26_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -314078,7 +313532,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 &amp;lt;p&amp;gt;Ці плавальні шорти стануть чудовим вибором для тих, хто цінує &amp;lt;strong&amp;gt;практичність, комфорт і стриманий спортивний стиль&amp;lt;/strong&amp;gt; у поєднанні з якістю від відомого бренду Arena.&amp;lt;/p&amp;gt;</description>
         <price>1729</price>
         <oldprice>2306</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/004776-550.jpg</picture>
         <vendor>Arena</vendor>
         <vendorCode>004776-550-95</vendorCode>
@@ -335952,7 +335406,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Кружка Terra Incognita S-Mug 500&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Кружка туристична зі зручними складаними ручками, виготовлена з харчової 100% нержавіючої сталі 18/8 товщиною 0,5мм.&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-top: 15px; margin-bottom: 15px;&amp;quot;&amp;gt;Технічні характеристики:&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Вага: 125 г&amp;lt;br /&amp;gt; Матеріал: Харчова 100% нержавіюча сталь 18/8 товщиною 0,5 мм&amp;lt;br /&amp;gt; Об'єм: 500 мл&amp;lt;br /&amp;gt; Розмір: ∅90 × 83 мм&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt;</description>
         <price>579</price>
         <oldprice>724</oldprice>
-        <quantity_in_stock>77</quantity_in_stock>
+        <quantity_in_stock>78</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378-2.jpg</picture>
         <vendor>Terra Incognita</vendor>
@@ -342484,7 +341938,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
 </description>
         <price>8609</price>
         <oldprice>12299</oldprice>
-        <quantity_in_stock>36</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-1557.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-1557-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-1557-3.jpg</picture>
