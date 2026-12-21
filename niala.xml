@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-21 00:04">
+<yml_catalog date="2026-12-21 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -525,7 +525,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>2439</price>
         <oldprice>3485</oldprice>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADTB-10711.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/photo_for_rozetka/ADTB-10711.jpg</picture>
         <vendor>Adidas</vendor>
@@ -23615,7 +23615,7 @@
 </description>
         <price>459</price>
         <oldprice>540</oldprice>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/joma/400194.100.jpg</picture>
         <vendor>Joma</vendor>
         <vendorCode>400194.100-28-33</vendorCode>
@@ -61251,7 +61251,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>2989</price>
         <oldprice>4270</oldprice>
-        <quantity_in_stock>333</quantity_in_stock>
+        <quantity_in_stock>332</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WTB0533XB.png</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WTB0533XB</vendorCode>
@@ -101589,30 +101589,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">Блакитний</param>
         <param name="Розмір">40,5</param>
       </offer>
-      <offer id="4571633380419" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86571</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Кросівки сквош жін. Asics Rocket 12</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Жіночі кросівки Asics Gel-Rocket 12&amp;lt;/strong&amp;gt; — це ідеальний вибір для сквошу та інших видів спорту в приміщенні. Технологія &amp;lt;strong&amp;gt;GEL™&amp;lt;/strong&amp;gt; у п'ятці амортизує удари при різких рухах, а сітчастий верх з синтетичними накладками забезпечує надійну фіксацію та вентиляцію.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Амортизація &amp;lt;strong&amp;gt;GEL™&amp;lt;/strong&amp;gt; у п'ятковій зоні для комфорту при приземленнях&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Проміжна підошва з &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt; для ефективного поглинання ударів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Сітчастий верх з синтетичними накладками для стійкості та дихання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Покращена конструкція для надійної фіксації ноги&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальні для волейболу, бадмінтону, гандболу та сквошу&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>4159</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/ditek/1072A119-700.jpg</picture>
-        <vendor>Asics</vendor>
-        <vendorCode>1072A119-700-40</vendorCode>
-        <barcode>4571633380419</barcode>
-        <param name="Взуття">Кросівки</param>
-        <param name="Колір">Блакитний</param>
-        <param name="Розмір">40</param>
-      </offer>
       <offer id="4571633371202" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86587</url>
         <currencyId>UAH</currencyId>
@@ -123954,34 +123930,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>7264235220340</barcode>
         <param name="Колір">різнокольоро</param>
         <param name="Розмір">one size</param>
-      </offer>
-      <offer id="7247946396894" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108406</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Кошик для м'ячів  HEAD Ball Trolley</name>
-        <description>&amp;lt;p&amp;gt;Кошик для м'ячів &amp;lt;strong&amp;gt;HEAD Ball Trolley&amp;lt;/strong&amp;gt; — практичне рішення для зберігання та транспортування тенісних м'ячів на тренуваннях та змаганнях. Конструкція виконана у вигляді складного каркасу на колесах з текстильним кошиком зверху, що поєднує міцність та мобільність.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Каркас візка виготовлений з &amp;lt;strong&amp;gt;алюмінієвих трубок&amp;lt;/strong&amp;gt;, з'єднаних діагональними розпірками для стійкості конструкції. Тканинний кошик чорного кольору має контрастну оранжеву окантовку по периметру та фірмове лого &amp;lt;strong&amp;gt;HEAD&amp;lt;/strong&amp;gt; спереду. Зверху розташовані дві широкі ручки для зручного перенесення або транспортування навіть при заповненому кошику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Візок пересувається на &amp;lt;strong&amp;gt;чотирьох поворотних колесах&amp;lt;/strong&amp;gt;, що забезпечують легке маневрування кошиком по кортах та підсобних приміщеннях. Складна конструкція каркасу дозволяє компактно зберігати аксесуар, коли він не використовується.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Місткий тканинний кошик для зберігання великої кількості м'ячів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Легкий та міцний алюмінієвий каркас&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Чотири поворотні колеса для зручного пересування&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Дві ручки для перенесення&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Складна конструкція для компактного зберігання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Фірмове лого HEAD на кошику&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>5739</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/head/287262.jpg</picture>
-        <vendor>Head</vendor>
-        <vendorCode>287262-50X50X30</vendorCode>
-        <barcode>7247946396894</barcode>
-        <param name="Колір">Чорний</param>
-        <param name="Розмір">50 х 50 х 30</param>
       </offer>
       <offer id="7248940303000" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108408</url>
@@ -155746,7 +155694,7 @@ AEROREADY
 Тримайте все потрібне під рукою в сумці через плече Nike Heritage 2.0 Color-Block. Об'єм сумки становить 4 літри; вона оснащена просторим основним відділенням та безпечною кишенею для аксесуарів, щоб ваші повсякденні речі були впорядковані. Регульований ремінь дозволяє перемикатися між носінням через плече та груди для комфортної посадки, а вишитий логотип Nike додає преміальний штрих. Завдяки сучасному дизайну з кольоровими блоками та міцною конструкцією з поліестеру, це універсальний вибір для поїздок на роботу, подорожей та повсякденних пригод.</description>
         <price>1989</price>
         <oldprice>2652</oldprice>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3292-133.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3292-133_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IQ3292-133_3.jpg</picture>
@@ -181006,7 +180954,7 @@ Hood Keeper
         <param name="Колір">чорний</param>
         <param name="Розмір">43</param>
       </offer>
-      <offer id="5908217676283" available="false">
+      <offer id="5908217676283" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=34768</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -181030,7 +180978,8 @@ Hood Keeper
 &amp;lt;/div&amp;gt;
 </description>
         <price>809</price>
-        <quantity_in_stock>0</quantity_in_stock>
+        <oldprice>1012</oldprice>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/642-27D.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/642-27D_1.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/642-27D_2.jpg</picture>
@@ -335406,7 +335355,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Кружка Terra Incognita S-Mug 500&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Кружка туристична зі зручними складаними ручками, виготовлена з харчової 100% нержавіючої сталі 18/8 товщиною 0,5мм.&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-top: 15px; margin-bottom: 15px;&amp;quot;&amp;gt;Технічні характеристики:&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Вага: 125 г&amp;lt;br /&amp;gt; Матеріал: Харчова 100% нержавіюча сталь 18/8 товщиною 0,5 мм&amp;lt;br /&amp;gt; Об'єм: 500 мл&amp;lt;br /&amp;gt; Розмір: ∅90 × 83 мм&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt;</description>
         <price>579</price>
         <oldprice>724</oldprice>
-        <quantity_in_stock>78</quantity_in_stock>
+        <quantity_in_stock>77</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-378-2.jpg</picture>
         <vendor>Terra Incognita</vendor>
