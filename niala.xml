@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-22 00:04">
+<yml_catalog date="2026-12-22 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -102861,33 +102861,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">one size</param>
         <param name="Теніс">Падл-теніс</param>
       </offer>
-      <offer id="3324922283110" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=88905</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Ракетка для падел тенісу Babolat TECHNICAL VIPER 3.0</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Babolat TECHNICAL VIPER 3.0&amp;lt;/strong&amp;gt; — професійна ракетка для падел-тенісу, створена для гравців, які прагнуть максимального контролю та потужності на корті. Ця модель поєднує передові технології та преміальні матеріали, забезпечуючи впевнену гру на найвищому рівні.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Ракетка розроблена для досвідчених спортсменів, які цінують точність ударів і швидкий відгук. Завдяки продуманій конструкції ви отримаєте ідеальний баланс між силою та керованістю кожного удару.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-  &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; професійна гра в падел-теніс&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Рівень гравця:&amp;lt;/strong&amp;gt; досвідчені та професійні спортсмени&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Бренд:&amp;lt;/strong&amp;gt; Babolat — світовий лідер у виробництві тенісного спорядження&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Особливості:&amp;lt;/strong&amp;gt; оптимальне поєднання контролю та потужності&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Babolat TECHNICAL VIPER 3.0&amp;lt;/strong&amp;gt; — надійного партнера для впевнених перемог на падел-корті!&amp;lt;/p&amp;gt;</description>
-        <price>20699</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/babolat/150175-100.jpg</picture>
-        <vendor>Babolat</vendor>
-        <vendorCode>150175-100</vendorCode>
-        <barcode>3324922283110</barcode>
-        <param name="Колір">червоний</param>
-        <param name="Розмір">one size</param>
-        <param name="Теніс">Падл-теніс</param>
-      </offer>
       <offer id="3324922283189" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=88906</url>
         <currencyId>UAH</currencyId>
@@ -148936,8 +148909,8 @@ All Ages</description>
 &amp;lt;/ul&amp;gt;
 
 &amp;lt;p&amp;gt;Рюкзак Nike NK BRSLA M BKPK — X поєднує функціональність, комфорт і фірмовий стиль Nike, щоб ви завжди залишалися організованими та впевненими у кожній ситуації.&amp;lt;/p&amp;gt;</description>
-        <price>3549</price>
-        <oldprice>5070</oldprice>
+        <price>3559</price>
+        <oldprice>5085</oldprice>
         <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IB4408-072.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IB4408-072_10.jpg</picture>
@@ -148974,8 +148947,8 @@ All Ages</description>
 &amp;lt;/ul&amp;gt;
 
 &amp;lt;p&amp;gt;Рюкзак Nike BRSLA M BKPK - X — це поєднання функціональності, комфорту та впізнаваного стилю Nike, яке стане ідеальним вибором на кожен день.&amp;lt;/p&amp;gt;</description>
-        <price>3549</price>
-        <oldprice>5070</oldprice>
+        <price>3559</price>
+        <oldprice>5085</oldprice>
         <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IB4408-503.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IB4408-503_2.jpg</picture>
@@ -224526,7 +224499,7 @@ Hood Keeper
 &amp;lt;/div&amp;gt;</description>
         <price>819</price>
         <oldprice>1024</oldprice>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/glasses/004310-203.jpg</picture>
         <vendor>Arena</vendor>
         <vendorCode>004310-203</vendorCode>
@@ -340097,25 +340070,6 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <param name="Розмір">one size</param>
         <param name="Спальні мішки">Спальний мішок ковдра з капюшоном</param>
       </offer>
-      <offer id="4823081502319" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=21536</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>227</categoryId>
-        <name>Спальний мішок Terra Incognita Asleep WIDE 400 Left</name>
-        <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Спальний мішок Terra Incognita Asleep WIDE 400&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Високоякісна серія універсальних спальних мішків конструкції типу &amp;quot;ковдра&amp;quot; з капюшоном, збільшена по ширині до 100 см!!!.&amp;lt;br /&amp;gt; Завдяки розширеній нижній частині, ви завжди зможете ночувати зручно і комфортно. При необхідності розкладається в ковдру.&amp;lt;br /&amp;gt; Система, що перешкоджає затисканню блискавки, вдосконалена додатковим пластиковим елементом.&amp;lt;br /&amp;gt; Удосконалено систему з'єднання спальників (L + R) за рахунок додаткової блискавки.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Приємні дрібниці:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;li&amp;gt;блискавка з двома двосторонніми замками&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;фосфоруючий елемент на замку блискавки &amp;quot;GLOW ZIP PULL&amp;quot;&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;анатомічний капюшон&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;утеплювальний комір&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;утеплювальна планка під блискавкою із захистом від защемлення&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;внутрішня кишеня для документів&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;клапан для захисту блискавки від розстібання&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;компресійна упаковка&amp;lt;/li&amp;gt; &amp;lt;/ul&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Технічні характеристики:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;li&amp;gt;Розмір: 190+30×100 см&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Зовнішній матеріал: 210T Polyester Rip Stop, CIRE&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Внутрішній матеріал: T/C (Trevira/Cotton) Fleece&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Наповнювач: Наповнювач HollowCore&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Температура, min comfort max °C: -15 -9 +17&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Наповнювач: 2 × 200 г/м2&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Вага (min/max): 2,70 – 2,9 кг&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Упаковка: ∅26 × 48 см&amp;lt;/li&amp;gt; &amp;lt;/ul&amp;gt; &amp;lt;/div&amp;gt;</description>
-        <price>5139</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-1501.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/WIDE-2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/WIDE-3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/WIDE-4.jpg</picture>
-        <vendor>Terra Incognita</vendor>
-        <vendorCode>ti-1501</vendorCode>
-        <barcode>4823081502319</barcode>
-        <param name="Колір">зелений</param>
-        <param name="Розмір">one size</param>
-        <param name="Спальні мішки">Спальний мішок ковдра з капюшоном</param>
-      </offer>
       <offer id="4823081502326" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=21537</url>
         <currencyId>UAH</currencyId>
@@ -341635,22 +341589,6 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <param name="Накидки">Накидка</param>
         <param name="Розмір">L/XL</param>
       </offer>
-      <offer id="2000000001104" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=24121</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>227</categoryId>
-        <name>Накидка Terra Incognita CapeBag</name>
-        <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Накидка Terra Incognita CapeBag&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Універсальна конструкція розрахована для експлуатації як простої накидки, так і спеціально для носіння поверх великого рюкзака. Довга роз'ємна блискавка дозволяє без проблем одягати накидку самому, не знімаючи рюкзак.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Приємні дрібниці:&amp;lt;/p&amp;gt; &amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;li&amp;gt;анатомічний капюшон&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Н2О 3000 мм&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;проклеєні шви&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;компактна упаковка&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;довга роз'ємна блискавка&amp;lt;/li&amp;gt; &amp;lt;/ul&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Технічні характеристики:&amp;lt;/strong&amp;gt;&amp;lt;br /&amp;gt;Матеріал: 190T Polyester, 3000 мм H2O&amp;lt;br /&amp;gt;Вага: 0,46 кг&amp;lt;br /&amp;gt;Розмір упаковки: ∅11 × 20 см&amp;lt;/p&amp;gt; &amp;lt;/div&amp;gt;</description>
-        <price>3529</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-189.jpg</picture>
-        <vendor>Terra Incognita</vendor>
-        <vendorCode>2000000001104</vendorCode>
-        <barcode>2000000001104</barcode>
-        <param name="Колір">синiй</param>
-        <param name="Накидки">Накидка</param>
-        <param name="Розмір">XXL/XXXL</param>
-      </offer>
       <offer id="4823081502753" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=24123</url>
         <currencyId>UAH</currencyId>
@@ -343078,58 +343016,6 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <vendorCode>4823081501589</vendorCode>
         <barcode>4823081501589</barcode>
         <param name="Колір">помаранчевий/сірий</param>
-        <param name="Розмір">one size</param>
-        <param name="Спальні мішки">Спальний мішок кокон</param>
-      </offer>
-      <offer id="4823081501558" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=33565</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>227</categoryId>
-        <name>Спальний мішок Terra Incognita Siesta Long 200 Right</name>
-        <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Спальний мішок Terra Incognita Siesta Long 200&amp;lt;/div&amp;gt;
-
-&amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt;Ультрасучасна серія спальних мішків анатомічної конструкції типу “кокон” для вимогливих користувачів, яким потрібні при мінімальній вазі і об'ємі хороші термоізоляційні властивості. Система, що перешкоджає затисканню блискавки, вдосконалена додатковим пластиковим елементом. Довжина спального мішка розрахована для користувачів зростом до 195см.&amp;lt;br /&amp;gt;
- 
-&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-top: 15px; margin-bottom: 15px;&amp;quot;&amp;gt;Приємні дрібниці&amp;lt;/div&amp;gt;
-
-&amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt;
-	&amp;lt;li&amp;gt;2-х шарна конструкція наповнювача&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;блискавка з двома двосторонніми замками&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;фосфоруючий елемент на замку блискавки “GLOW ZIP PULL”&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;анатомічний капюшон з утеплювальною планкою&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;утеплювальний комір (окрім Siesta Long 100)&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;утеплювальна планка під блискавкою з захистом від защемлення&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;внутрішня кишеня для документів&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;клапан для захисту блискавки від розстібання&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;петлі для підвішування&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;компресійна упаковка&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
- 
-
-&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-top: 15px; margin-bottom: 15px;&amp;quot;&amp;gt;Технічні характеристики&amp;lt;/div&amp;gt;
-
-&amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt;
-	&amp;lt;li&amp;gt;Температура, °C, min comfort max: –10 0 +21&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;Наповнювач, г/м²: 2 × 100&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;Вага (min/max), кг: 1,26 – 1,36 кг&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;Упаковка, см: ∅21 × 34 см&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;Розмір, см: 230×80/50 см&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;Зовнішній матеріал: 210T Polyester Diamond Rip Stop&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;Внутрішній матеріал: 280T Micro Polyester&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;Наповнювач: HollowCore 7&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>5169</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-1541.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/SiestaLONG-2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/SiestaLONG-3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/turizm/SiestaLONG-4.jpg</picture>
-        <vendor>Terra Incognita</vendor>
-        <vendorCode>4823081501558</vendorCode>
-        <barcode>4823081501558</barcode>
-        <param name="Колір">зелений/сірий</param>
         <param name="Розмір">one size</param>
         <param name="Спальні мішки">Спальний мішок кокон</param>
       </offer>
