@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-22 08:04">
+<yml_catalog date="2026-12-22 16:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -24359,7 +24359,7 @@
 </description>
         <price>559</price>
         <oldprice>699</oldprice>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/joma/400753.331.jpg</picture>
         <vendor>Joma</vendor>
         <vendorCode>400753.331-43-46</vendorCode>
@@ -46354,7 +46354,7 @@
 </description>
         <price>529</price>
         <oldprice>662</oldprice>
-        <quantity_in_stock>38</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/bags/400001.300.jpg</picture>
         <vendor>Joma</vendor>
         <vendorCode>400001.300</vendorCode>
@@ -78198,7 +78198,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>2779</price>
         <oldprice>3970</oldprice>
-        <quantity_in_stock>39</quantity_in_stock>
+        <quantity_in_stock>30</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/mikasa/v345w.png</picture>
         <vendor>Mikasa</vendor>
         <vendorCode>V345W</vendorCode>
@@ -90907,7 +90907,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>DRV Pro, але зробіть його екологічно чистим. Баскетбольний м&amp;amp;#39;яч Wilson NBA DRV Pro має чохол Tackskin з частково переробленого матеріалу, який пропонує ті ж переваги, що й стандартний Tackskin, водночас піклуючись про планету. Використовуйте його для ігор на винос або будь-якої гри на відкритих кортах.</description>
         <price>2099</price>
         <oldprice>2999</oldprice>
-        <quantity_in_stock>29</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WZ3016002XB6.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WZ3016002XB6</vendorCode>
@@ -94640,7 +94640,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>На м&amp;amp;#39;ячі відображається силует, ім&amp;amp;#39;я вашого улюбленого гравця, номер футболки і&amp;amp;nbsp;колір команди. Завдяки якісному матеріалу м&amp;amp;#39;яч має відмінне зчеплення для покращення контролю, а багатошарова конструкція забезпечує міцність м&amp;amp;#39;яча. Якісний клапан блокування повітря зберігає форму м&amp;amp;#39;яча.</description>
         <price>1729</price>
         <oldprice>2306</oldprice>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WZ4027601XB7.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WZ4027601XB7</vendorCode>
@@ -119176,7 +119176,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Боксерки Nike Hyperko 3 — оптимальний вибір для тих, хто цінує легкість, стабільність і максимальну ефективність у кожному русі на рингу.&amp;lt;/p&amp;gt;</description>
         <price>13429</price>
         <oldprice>19185</oldprice>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-002_3.jpg</picture>
@@ -135765,7 +135765,7 @@ All Ages</description>
 &amp;lt;/div&amp;gt;</description>
         <price>3459</price>
         <oldprice>4942</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1369224-001.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1369224-001_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1369224-001_3.jpg</picture>
@@ -139976,7 +139976,7 @@ All Ages</description>
         <param name="Розмір">11x25x35 см</param>
         <param name="Рюкзаки">Рюкзак</param>
       </offer>
-      <offer id="4066746559284" available="true">
+      <offer id="4066746559284" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=69320</url>
         <currencyId>UAH</currencyId>
         <categoryId>50</categoryId>
@@ -139985,8 +139985,7 @@ All Ages</description>
   &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Спортивна сумка Tiro 23 League Duffel Large. Містка сумка, частково виготовлена ​​із перероблених матеріалів. Твій тиждень для прання комплектів? У цій сумці adidas Tiro 23 League більш ніж достатньо місця для футболок, шортів і шкарпеток твоїх товаришів по команді. U-подібна застібка-блискавка забезпечує легкий доступ до просторого основного відділення, тож ти зможеш сховати свої речі і пошукати закопані футбольні м'ячі та насоси. Є навіть спеціальна сітчаста кишеня для ваших вологих бутс. Модель щонайменше на 40% складається з перероблених матеріалів і представляє одне з наших рішень зі скорочення пластикових відходів. Об'єм: 62 л.&amp;lt;/p&amp;gt;
 &amp;lt;/div&amp;gt;</description>
         <price>2169</price>
-        <oldprice>3099</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HS9754.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HS9754_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HS9754_3.jpg</picture>
@@ -143052,7 +143051,7 @@ All Ages</description>
 &amp;lt;/div&amp;gt;</description>
         <price>3899</price>
         <oldprice>5570</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/DJ9796-060.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/DJ9796-060_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/DJ9796-060_3.jpg</picture>
@@ -145349,7 +145348,7 @@ All Ages</description>
 &amp;lt;/div&amp;gt;</description>
         <price>1739</price>
         <oldprice>2319</oldprice>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HS9752.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HS9752_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/HS9752_3.jpg</picture>
@@ -153613,7 +153612,7 @@ AEROREADY
 &amp;lt;/ul&amp;gt;</description>
         <price>3569</price>
         <oldprice>5099</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1388918-001.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1388918-001_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1388918-001_3.jpg</picture>
@@ -176509,7 +176508,7 @@ Hood Keeper
 </description>
         <price>469</price>
         <oldprice>552</oldprice>
-        <quantity_in_stock>62</quantity_in_stock>
+        <quantity_in_stock>61</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/578-03.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>578-03</vendorCode>
@@ -188320,7 +188319,7 @@ Hood Keeper
 </description>
         <price>919</price>
         <oldprice>1149</oldprice>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/464-10.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/464-10_1.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/464-10_2.jpg</picture>
@@ -191525,7 +191524,7 @@ Hood Keeper
 </description>
         <price>2029</price>
         <oldprice>2899</oldprice>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/137-11.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>137-11-43-44</vendorCode>
@@ -194465,7 +194464,7 @@ Hood Keeper
 </description>
         <price>1299</price>
         <oldprice>1732</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/clothes/367-42.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothes/367-42_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -220172,7 +220171,7 @@ Hood Keeper
 </description>
         <price>359</price>
         <oldprice>423</oldprice>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/289-22.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>289-22</vendorCode>
@@ -281187,7 +281186,7 @@ Liquidskin
 &amp;lt;/div&amp;gt;</description>
         <price>1729</price>
         <oldprice>2306</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010241-100.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010241-100_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010241-100_3.jpg</picture>
@@ -291094,7 +291093,7 @@ Liquidskin
 </description>
         <price>929</price>
         <oldprice>1162</oldprice>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/679-07.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/679-07_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/footwear/679-07_3.jpg</picture>
@@ -292321,7 +292320,7 @@ Liquidskin
         <param name="Одяг для плавання">Купальник дитячий</param>
         <param name="Розмір">122см</param>
       </offer>
-      <offer id="5905718629688" available="true">
+      <offer id="5905718629688" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84262</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -292336,8 +292335,7 @@ Liquidskin
 &amp;lt;li&amp;gt;Фірмове лого Aqua Speed&amp;lt;/li&amp;gt;
 &amp;lt;/ul&amp;gt;&amp;lt;/p&amp;gt;</description>
         <price>1299</price>
-        <oldprice>1732</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/541-336.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/541-336_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -296493,7 +296491,7 @@ Liquidskin
 </description>
         <price>1099</price>
         <oldprice>1466</oldprice>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/750-11.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/750-11_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -334759,7 +334757,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
 </description>
         <price>369</price>
         <oldprice>435</oldprice>
-        <quantity_in_stock>27</quantity_in_stock>
+        <quantity_in_stock>26</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-343.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-343-2.jpg</picture>
         <vendor>Terra Incognita</vendor>
