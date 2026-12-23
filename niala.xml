@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-23 08:04">
+<yml_catalog date="2026-12-23 16:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -4378,7 +4378,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>1089</price>
         <oldprice>1452</oldprice>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADGB-15063.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADGB-15063_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADGB-15063_3.jpg</picture>
@@ -4929,7 +4929,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>2439</price>
         <oldprice>3485</oldprice>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADMT-11015OR.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADMT-11015OR_2.JPG</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADMT-11015OR_3.JPG</picture>
@@ -14592,7 +14592,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>659</price>
         <oldprice>824</oldprice>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADAC-16400WH.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADAC-16400WH_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADAC-16400WH_3.jpg</picture>
@@ -16379,7 +16379,7 @@
 &amp;lt;/ul&amp;gt;</description>
         <price>789</price>
         <oldprice>987</oldprice>
-        <quantity_in_stock>124</quantity_in_stock>
+        <quantity_in_stock>123</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.101.2406.010.OS.jpg</picture>
         <vendor>Nike</vendor>
         <vendorCode>N.101.2406.010.OS</vendorCode>
@@ -40867,7 +40867,7 @@
 </description>
         <price>749</price>
         <oldprice>937</oldprice>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/100053.100.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothes/100053.100.jpg</picture>
         <vendor>Joma</vendor>
@@ -60887,7 +60887,7 @@ X-MESH – це новий поліестер, який виглядає як б
         <param name="Колір">помаранчевий</param>
         <param name="Розмір">5</param>
       </offer>
-      <offer id="887768789343" available="true">
+      <offer id="887768789343" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=47449</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -60922,8 +60922,7 @@ X-MESH – це новий поліестер, який виглядає як б
 &amp;lt;/div&amp;gt;
 </description>
         <price>5019</price>
-        <oldprice>7170</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WTB0516.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WTB0516</vendorCode>
@@ -65155,7 +65154,7 @@ X-MESH – це новий поліестер, який виглядає як б
 &amp;lt;/ul&amp;gt;</description>
         <price>2009</price>
         <oldprice>2870</oldprice>
-        <quantity_in_stock>39</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754893.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754893-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/754893-3.jpg</picture>
@@ -66972,7 +66971,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>519</price>
         <oldprice>649</oldprice>
-        <quantity_in_stock>90</quantity_in_stock>
+        <quantity_in_stock>88</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/MS3001.png</picture>
         <vendor>Wilson</vendor>
         <vendorCode>MS3001</vendorCode>
@@ -73616,7 +73615,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;/div&amp;gt;</description>
         <price>1089</price>
         <oldprice>1452</oldprice>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.100.4498.044.05.png</picture>
         <vendor>Nike</vendor>
         <vendorCode>N.100.4498.044.05</vendorCode>
@@ -78053,7 +78052,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>2779</price>
         <oldprice>3970</oldprice>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>23</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/mikasa/v345w.png</picture>
         <vendor>Mikasa</vendor>
         <vendorCode>V345W</vendorCode>
@@ -81525,7 +81524,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>Мікрофлісова шапка виготовлена ​​з високоякісного флісу. М'яка структура зовнішнього шару для максимального комфорту при носінні. Стійка до вітру та води. Збоку розташований логотип JAKO.</description>
         <price>529</price>
         <oldprice>662</oldprice>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/jako/1224-08.jpg</picture>
         <vendor>Jako</vendor>
         <vendorCode>1224-08-54-56</vendorCode>
@@ -97588,7 +97587,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;М'ячі для тенісу Dunlop CLUB all court 3B — оптимальне поєднання якості, надійності та комфорту гри!&amp;lt;/p&amp;gt;</description>
         <price>439</price>
         <oldprice>517</oldprice>
-        <quantity_in_stock>119</quantity_in_stock>
+        <quantity_in_stock>118</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/dunlop/601629.jpg</picture>
         <vendor>Dunlop</vendor>
         <vendorCode>601629</vendorCode>
@@ -107338,7 +107337,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Wilson Soft Play&amp;lt;/strong&amp;gt; — це поєднання довговічності, приємного дотику та ефектного вигляду. Ідеальний варіант для тих, хто цінує якість і хоче отримувати задоволення від кожної гри.&amp;lt;/p&amp;gt;</description>
         <price>1469</price>
         <oldprice>1959</oldprice>
-        <quantity_in_stock>23</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/wilson/WV4008802XBOF.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WV4008802XBOF</vendorCode>
@@ -110866,7 +110865,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Із набором &amp;lt;strong&amp;gt;Magic Night Set&amp;lt;/strong&amp;gt; ви отримаєте нові яскраві емоції та зможете насолоджуватися грою в бадмінтон у будь-який час доби!&amp;lt;/p&amp;gt;</description>
         <price>929</price>
         <oldprice>1162</oldprice>
-        <quantity_in_stock>299</quantity_in_stock>
+        <quantity_in_stock>298</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/perevirka/449405_1784381345.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/449405_1784381356.jpg</picture>
         <vendor>Talbot</vendor>
@@ -114988,7 +114987,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Adidas UCL LGE&amp;lt;/strong&amp;gt; — і відчуйте атмосферу Ліги чемпіонів на власному полі!&amp;lt;/p&amp;gt;</description>
         <price>2259</price>
         <oldprice>3228</oldprice>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE9765.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE9765_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE9765_3.jpg</picture>
@@ -117312,7 +117311,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Adidas пропонує вам м'яч, що втілює справжній дух футболу та надихає грати з пристрастю й ентузіазмом. Обирайте &amp;lt;strong&amp;gt;Adidas Trionda Club&amp;lt;/strong&amp;gt; — і кожен матч стане яскравим!&amp;lt;/p&amp;gt;</description>
         <price>1409</price>
         <oldprice>1879</oldprice>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/perevirka/JD8029_1784365837.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/JD8029_1784365844.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/JD8029_1784365852.jpg</picture>
@@ -124238,7 +124237,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;М'яч постачається у здутому стані &amp;lt;strong&amp;gt;(deflated)&amp;lt;/strong&amp;gt;, що зручно для транспортування та зберігання. Це надійний вибір як для новачків, так і для досвідчених гравців, які цінують стиль та якість від Nike.&amp;lt;/p&amp;gt;</description>
         <price>1429</price>
         <oldprice>1906</oldprice>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>49</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.101.4262.910.07_1.png</picture>
         <vendor>Nike</vendor>
         <vendorCode>N.101.4262.910.07</vendorCode>
@@ -177171,7 +177170,7 @@ Hood Keeper
 </description>
         <price>749</price>
         <oldprice>937</oldprice>
-        <quantity_in_stock>21</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/148-38.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>148-38</vendorCode>
@@ -178663,7 +178662,7 @@ Hood Keeper
 </description>
         <price>979</price>
         <oldprice>1224</oldprice>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/156-11.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/156-11_1.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -190285,7 +190284,7 @@ Hood Keeper
 </description>
         <price>1859</price>
         <oldprice>2479</oldprice>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/137-02.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>137-02-31-32</vendorCode>
@@ -230275,7 +230274,7 @@ Hood Keeper
 </description>
         <price>549</price>
         <oldprice>687</oldprice>
-        <quantity_in_stock>24</quantity_in_stock>
+        <quantity_in_stock>23</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-26.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-26_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -285334,7 +285333,7 @@ Liquidskin
 &amp;lt;/div&amp;gt;</description>
         <price>859</price>
         <oldprice>1074</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/arena/010239-300.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/arena/010239-300_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/arena/010239-300_3.jpg</picture>
@@ -313743,7 +313742,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Окуляри Speedo FASTSKIN HYPER ELITE&amp;lt;/strong&amp;gt; — ідеальний вибір для професійних спортсменів та досвідчених плавців, які прагнуть максимальної швидкості й впевненості на старті.&amp;lt;/p&amp;gt;</description>
         <price>4689</price>
         <oldprice>6699</oldprice>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/glasses/8-12818F976.jpg</picture>
         <vendor>Speedo</vendor>
         <vendorCode>8-12818F976</vendorCode>
@@ -319172,7 +319171,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
         <param name="Колір">темно-синій</param>
         <param name="Розмір">M</param>
       </offer>
-      <offer id="2026090700291" available="true">
+      <offer id="2026090700291" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=112431</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -319196,8 +319195,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 &amp;lt;li&amp;gt;Вага: 110 г&amp;lt;/li&amp;gt;
 &amp;lt;/ul&amp;gt;</description>
         <price>1539</price>
-        <oldprice>2052</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/zoggs/6b66dc8b37-1_resize_1200x1200.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/zoggs/71bdf45f90-2_resize_1200x1200.jpg</picture>
         <vendor>Zoggs</vendor>
@@ -339181,7 +339179,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Спальний мішок Terra Incognita Asleep JR 200&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;p&amp;gt;Високоякісна серія універсальних спальних мішків конструкції типу &amp;quot;ковдра&amp;quot; з капюшоном, призначена для користувачів заввишки не більше 165 см.&amp;lt;br /&amp;gt; Завдяки розширеній нижній частині, ви завжди зможете ночувати зручно і комфортно. При необхідності розкладається в ковдру.&amp;lt;br /&amp;gt; Система, що перешкоджає затисканню блискавки, вдосконалена додатковим пластиковим елементом.&amp;lt;br /&amp;gt; Удосконалено систему з'єднання спальників (L + R) за рахунок додаткової блискавки.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Приємні дрібниці:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;li&amp;gt;блискавка з двома двосторонніми замками&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;фосфоруючий елемент на замку блискавки &amp;quot;GLOW ZIP PULL&amp;quot;&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;анатомічний капюшон&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;утеплювальний комір&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;утеплювальна планка під блискавкою із захистом від защемлення&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;внутрішня кишеня для документів&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;клапан для захисту блискавки від розстібання&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;компресійна упаковка&amp;lt;/li&amp;gt; &amp;lt;/ul&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Технічні характеристики:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;ul style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;li&amp;gt;Розмір: 155×30×70 см&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Зовнішній матеріал: 210T Polyester Rip Stop&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Внутрішній матеріал: T/C (Trevira/Cotton) Fleece&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Наповнювач: Наповнювач HollowCore&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Температура, min comfort max °C: -2 +8 +26&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Наповнювач: 2 × 100 г/м2&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Вага (min/max): 1,24 – 1,33 кг&amp;lt;/li&amp;gt; &amp;lt;li&amp;gt;Упаковка: ∅20 × 32 см&amp;lt;/li&amp;gt; &amp;lt;/ul&amp;gt; &amp;lt;/div&amp;gt;</description>
         <price>3509</price>
         <oldprice>5013</oldprice>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-1480.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/Asleep-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/Asleep-3.jpg</picture>
@@ -341752,7 +341750,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
 </description>
         <price>999</price>
         <oldprice>1249</oldprice>
-        <quantity_in_stock>193</quantity_in_stock>
+        <quantity_in_stock>192</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-615.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-614-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-614-3.jpg</picture>
