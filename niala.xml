@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-23 00:04">
+<yml_catalog date="2026-12-23 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -19783,40 +19783,6 @@
         <param name="Колір">чорний, червоний</param>
         <param name="Розмір">44</param>
         <param name="Футбол">Сороконіжки</param>
-      </offer>
-      <offer id="8445954851483" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=42618</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки Joma MAXIMA</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Футзалки Joma MAXIMA&amp;lt;/strong&amp;gt; — професійне взуття для гри у футзал, створене для дорослих гравців. Модель виготовлена з міцних матеріалів, що робить її ідеальним вибором для футболістів будь-якого рівня.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Верх взуття&amp;lt;/strong&amp;gt; виготовлено з високоякісного синтетичного та текстильного матеріалу з невеликими перфораціями в стратегічних точках, що забезпечує ефективну вентиляцію та відведення поту. Носок має додаткове підсилення для захисту від надмірного зношування, а також для більшої точності та потужності удару по м'ячу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Зона щиколотки та язичок&amp;lt;/strong&amp;gt; виготовлені з легкого й дихаючого текстилю, що гарантує підвищений комфорт та оптимальну посадку на нозі.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Підошва&amp;lt;/strong&amp;gt; виготовлена з високоякісної гуми &amp;lt;strong&amp;gt;DURABILITY&amp;lt;/strong&amp;gt;, стійкої до стирання та довговічної в експлуатації.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Серед ключових технологій моделі:&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Структура ROTATION&amp;lt;/strong&amp;gt; — полегшує повороти та швидку зміну напрямку руху;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Флексолінії&amp;lt;/strong&amp;gt; — забезпечують гнучкість підошви, гарантуючи природний рух стопи та комфортну гру.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Футзалки Joma MAXIMA — надійне поєднання комфорту, довговічності та функціональності для впевненої гри на майданчику.&amp;lt;/p&amp;gt;</description>
-        <price>2369</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>MAXW2431IN-43</vendorCode>
-        <barcode>8445954851483</barcode>
-        <param name="Колір">чорний, червоний</param>
-        <param name="Розмір">43</param>
-        <param name="Футбол">Футзалки</param>
       </offer>
       <offer id="8445954851506" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=42619</url>
@@ -48872,34 +48838,6 @@
         <param name="Розмір">XS (зріст 95-115 см)</param>
         <param name="Футбол">Щитки</param>
       </offer>
-      <offer id="4065452958527" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=43752</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Щитки Puma ULTRA Light Strap Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Високоміцні та легкі щитки &amp;lt;strong&amp;gt;ULTRA&amp;lt;/strong&amp;gt; Light Strap Shin Guards не підведуть вас. Завдяки двом регульованим ремінцям для ідеальної фіксації і гнучкому матеріалу, що поглинає удари, ви почуватиметеся захищеним і готовим до гри протягом всього матчу.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Технології: &amp;lt;strong&amp;gt;CMEVA&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Щитки: 100% поліпропілен.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підкладка: 100% &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Рукав: 70% поліестер, 25% поліамід, 5% гума Удароміцний жорсткий корпус із поліпропілену Перфорована основа з &amp;lt;strong&amp;gt;CMEVA&amp;lt;/strong&amp;gt; забезпечує чудову амортизацію та легкість Регульована конструкція з двома ремінцями для надійної фіксації Лого&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;тип PUMA Cat спереду Відповідно до стандарту EN 13061&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>749</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/accessories/030875-03.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/accessories/030875-03_2.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>030875-03-XXS</vendorCode>
-        <barcode>4065452958527</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">XXS (зріст до 95 см)</param>
-        <param name="Футбол">Щитки</param>
-      </offer>
       <offer id="4059504600557" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=43768</url>
         <currencyId>UAH</currencyId>
@@ -70921,61 +70859,6 @@ X-MESH – це новий поліестер, який виглядає як б
         <param name="Розмір">5 (15,6см)</param>
         <param name="Футбол">Рукавички воротарські</param>
       </offer>
-      <offer id="8445954715266" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=52262</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Щитки Joma SPARTAN</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
- &amp;lt;h1&amp;gt;Щитки Joma SPARTAN&amp;lt;/h1&amp;gt;
- &amp;lt;p&amp;gt;Щитки Joma SPARTAN — це високоякісні футбольні щитки, розроблені для надійного захисту гомілки під час гри, забезпечуючи комфорт та безпеку спортсмена.&amp;lt;/p&amp;gt;
-
- &amp;lt;h2&amp;gt;Основні характеристики:&amp;lt;/h2&amp;gt;
- &amp;lt;ul&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріали:&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
- &amp;lt;ul&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Зовнішній шар:&amp;lt;/strong&amp;gt; 100% поліпропілен — легкий матеріал з високою ударостійкістю, що забезпечує жорсткість та надійний захист від ударів.&amp;lt;/li&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Внутрішній шар:&amp;lt;/strong&amp;gt; 100% EVA FOAM товщиною 8 мм — легкий матеріал, який ефективно поглинає удари та забезпечує амортизацію.&amp;lt;/li&amp;gt;
- &amp;lt;/ul&amp;gt;
- &amp;lt;/ul&amp;gt;
-
- &amp;lt;h2&amp;gt;Дизайн та конструкція:&amp;lt;/h2&amp;gt;
- &amp;lt;ul&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Ергономічна форма:&amp;lt;/strong&amp;gt; Ідеально адаптується до анатомічної будови ноги, забезпечуючи зручну посадку та повну свободу рухів.&amp;lt;/li&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Жорсткий каркас:&amp;lt;/strong&amp;gt; Посилює захист під час інтенсивної гри, знижуючи ризик травм.&amp;lt;/li&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Дизайн:&amp;lt;/strong&amp;gt; Яскравий ергономічний дизайн з індивідуальним принтом у різних кольорах.&amp;lt;/li&amp;gt;
- &amp;lt;/ul&amp;gt;
-
- &amp;lt;h2&amp;gt;Розміри:&amp;lt;/h2&amp;gt;
- &amp;lt;ul&amp;gt;
- &amp;lt;li&amp;gt;Доступні в розмірах S (зріст 115-135 см), M (зріст 135-155 см) та L (зріст 155-175 см), що дозволяє обрати оптимальний варіант залежно від зросту та індивідуальних потреб гравця.&amp;lt;/li&amp;gt;
- &amp;lt;/ul&amp;gt;
-
- &amp;lt;h2&amp;gt;Переваги:&amp;lt;/h2&amp;gt;
- &amp;lt;ul&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Високий рівень захисту:&amp;lt;/strong&amp;gt; Поєднання жорсткого зовнішнього шару та амортизуючого внутрішнього забезпечує ефективний захист гомілки від ударів.&amp;lt;/li&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Комфорт:&amp;lt;/strong&amp;gt; Анатомічна форма та амортизаційна система сприяють зручній посадці та вентиляції.&amp;lt;/li&amp;gt;
- &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Надійна фіксація:&amp;lt;/strong&amp;gt; Еластичні компресійні шкарпетки утримують щитки на місці протягом усього матчу.&amp;lt;/li&amp;gt;
- &amp;lt;/ul&amp;gt;
-
- &amp;lt;h2&amp;gt;Рекомендації щодо догляду:&amp;lt;/h2&amp;gt;
- &amp;lt;ul&amp;gt;
- &amp;lt;li&amp;gt;Після кожного використання протирайте щитки вологою тканиною та дайте їм висохнути природним шляхом.&amp;lt;/li&amp;gt;
- &amp;lt;li&amp;gt;Уникайте впливу високих температур та прямих сонячних променів, щоб зберегти матеріали в належному стані.&amp;lt;/li&amp;gt;
- &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>1359</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/accessories/401489.305.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/accessories/401489.305_2.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>401489.305-M</vendorCode>
-        <barcode>8445954715266</barcode>
-        <param name="Колір">синій, рожевий</param>
-        <param name="Розмір">M (зріст 135-155 см)</param>
-        <param name="Футбол">Щитки</param>
-      </offer>
       <offer id="8051565044406" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=52265</url>
         <currencyId>UAH</currencyId>
@@ -73908,34 +73791,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Взуття">Борцівки</param>
         <param name="Колір">чорний</param>
         <param name="Розмір">34</param>
-      </offer>
-      <offer id="4550456781832" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=58622</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Борцівки дитячі для боротьби Asics Matflex 7 GS</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Борцівки Asics MATFLEX 7 GS&amp;lt;/strong&amp;gt; &amp;amp;mdash; легке і зручне взуття, спеціально розроблене для молодших спортсменів. Ця модель поєднує комфорт, підтримку і захист, адаптовані під особливості дитячої стопи, що забезпечує безпеку і впевненість під час тренувань і змагань.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Взуття має дихаючі сітчасті підкладки та підтримуючі накладки, що допомагають стабілізувати стопу під час різних рухів. Амортизаційна &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;-стелька знижує навантаження на ноги, а підошва забезпечує надійне зчеплення з поверхнею для максимальної стійкості.&amp;lt;/p&amp;gt; &amp;lt;p style=&amp;quot;margin-bottom: 0px;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Особливості моделі:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;ul&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;адаптована конструкція для дитячої стопи&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;дихаючі сітчасті підкладки для покращеної вентиляції&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;підтримуючі накладки для стабілізації стопи&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;амортизаційна &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;-стелька, що знижує навантаження&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;li&amp;gt;підошва з відмінним зчепленням для впевненості під час рухів&amp;lt;/li&amp;gt;&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;/ul&amp;gt;&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>3599</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/asics/1084A011-001.jpg</picture>
-        <vendor>Asics</vendor>
-        <vendorCode>1084A011-001-35</vendorCode>
-        <barcode>4550456781832</barcode>
-        <param name="Взуття">Борцівки</param>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">35</param>
       </offer>
       <offer id="3324921367309" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=58726</url>
@@ -82481,22 +82336,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">185 см</param>
         <param name="Футбол">Щитки</param>
       </offer>
-      <offer id="4059562567304" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=69525</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Щитки Jako Performance Basic </name>
-        <description>Легкий щиток на гомілку із застібкою-липучкою. Щитки JAKO Performance Basic &amp;amp;mdash; це правильний вибір для вас, якщо вам потрібен легкий щиток, який оптимально тримається на гомілці навіть без компресійного носка. Він складається з твердої оболонки ергономічної форми та фіксується на вашій нозі центральною застібкою-липучкою. Матеріал надзвичайно легкий, тому ваш досвід гри на полі не впливає, і ви можете безтурботно бити.</description>
-        <price>749</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/jako/2765-440.jpg</picture>
-        <vendor>Jako</vendor>
-        <vendorCode>2765-440-160</vendorCode>
-        <barcode>4059562567304</barcode>
-        <param name="Колір">синій</param>
-        <param name="Розмір">160 см</param>
-        <param name="Футбол">Щитки</param>
-      </offer>
       <offer id="4059562567342" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=69528</url>
         <currencyId>UAH</currencyId>
@@ -90994,7 +90833,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>Глибші гумові канали, побудовані для поліпшення зчеплення, в яке ви можете занурити кінчики пальців, доставляючи чіткі проходи та плавні постріли преміальна конструкція ядра забезпечує послідовний відскік і м&amp;amp;#39;яке відчуття кожної гри</description>
         <price>1199</price>
         <oldprice>1599</oldprice>
-        <quantity_in_stock>33</quantity_in_stock>
+        <quantity_in_stock>34</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WTB0917.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WTB0917</vendorCode>
@@ -93435,41 +93274,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">42 (8UK) 27 см</param>
         <param name="Футбол">Сороконіжки</param>
       </offer>
-      <offer id="4069156635685" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80338</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки Puma ATTACANTO II TT</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сороконіжки Puma ATTACANTO II TT&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Футбольні бутси ATTACANTO II створені для гравців, які цінують швидкість та точність. Завдяки м'якому синтетичному верху зі сміливим, динамічним графічним малюнком вони створені для того, щоб ти міг швидко пересуватися і контролювати кожен рух. Вступай у гру з впевненістю та стилем, ти вже готовий домінувати на майданчику.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ширина: стандартна&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип шкарпетки: закруглений&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Застібка: шнурки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Низькопрофільна гумова підошва з численними шипами та проміжна підошва з &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;.Тип підбору: плоский&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підкладка: Текстиль&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Покриття: трав'яне покриття&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Зміст перероблених матеріалів: верх виготовлено з переробленого матеріалу не менше ніж на 20% і втілює крок вперед, на краще майбутньому.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2599</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108494-03.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108494-03_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108494-03_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108494-03_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108494-03_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108494-03_6.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>108494-03-42,5</vendorCode>
-        <barcode>4069156635685</barcode>
-        <param name="Колір">чорний, синій</param>
-        <param name="Розмір">42,5 (8,5UK) 27,5 см</param>
-        <param name="Футбол">Сороконіжки</param>
-      </offer>
       <offer id="4069156635654" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80339</url>
         <currencyId>UAH</currencyId>
@@ -93833,41 +93637,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">34.5 (2UK) 21 см</param>
         <param name="Футбол">Сороконіжки дитячі</param>
       </offer>
-      <offer id="4069156633261" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80371</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Puma ATTACANTO II TT Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сороконіжки Puma ATTACANTO II TT Jr&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Футбольні бутси ATTACANTO II створені для гравців, які цінують швидкість та точність. Завдяки м'якому синтетичному верху зі сміливим, динамічним графічним малюнком вони створені для того, щоб ти міг швидко пересуватися і контролювати кожен рух. Вступай у гру з впевненістю та стилем, ти вже готовий домінувати на майданчику.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ширина: стандартна&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип шкарпетки: закруглений&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Застібка: шнурки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Низькопрофільна гумова підошва з численними шипами та проміжна підошва з &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt;.Тип підбору: плоский&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підкладка: Текстиль&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Покриття: трав'яне покриття&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;PUMA Youth: Рекомендовано для дітей старшого віку від 8 до 16 років&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Зміст перероблених матеріалів: верх виготовлено з переробленого матеріалу не менше ніж на 20% і втілює крок вперед, на краще майбутньому.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2159</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108497-03_5.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>108497-03-35</vendorCode>
-        <barcode>4069156633261</barcode>
-        <param name="Колір">чорний, синій</param>
-        <param name="Розмір">35 (2.5UK) 21.5 см</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
       <offer id="4069156633223" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80372</url>
         <currencyId>UAH</currencyId>
@@ -94167,44 +93936,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>4069156844537</barcode>
         <param name="Колір">чорний</param>
         <param name="Розмір">35 (2.5UK) 21.5 см</param>
-        <param name="Футбол">Футзалки</param>
-      </offer>
-      <offer id="4069156844490" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80425</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки дитячі Puma VITORIA II IT Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Футзалки Puma VITORIA II TT Jr&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Модель VITORIA II створена для гравців, які шукають поєднання сучасного та класичного дизайну. Ці бутси поєднують у собі комфорт та довговічність завдяки використанню м'яких, але високоміцних синтетичних матеріалів, доповнених декоративною прошивкою та друкованими деталями.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ширина: стандартна&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип шкарпетки: закруглений&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Застібка: шнурки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Легкий синтетичний верхній матеріал, що поєднує комфорт та довговічність&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип підбору: плоский&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підкладка: Текстиль&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Покриття: зал&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підошва: гума&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;PUMA Youth: рекомендовано для дітей старшого віку від 8 до 16 років&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Зміст перероблених матеріалів: верх виготовлено з переробленого матеріалу не менше ніж на 20% і втілює крок вперед, на краще майбутньому.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1949</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108505-01.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108505-01_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108505-01_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108505-01_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108505-01_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108505-01_6.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>108505-01-35.5</vendorCode>
-        <barcode>4069156844490</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">35.5 (3UK) 22 см</param>
         <param name="Футбол">Футзалки</param>
       </offer>
       <offer id="4069156844513" available="false">
@@ -99349,31 +99080,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">ONE SIZE</param>
         <param name="Футбол">Насос</param>
       </offer>
-      <offer id="045566301130" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84993</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сумка для падел тенісу Dunlop padel paletero intro</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Сумка для падел-тенісу Dunlop Padel Paletero Intro&amp;lt;/strong&amp;gt; — практичне та зручне рішення для транспортування спортивного інвентарю. Ідеальний вибір як для початківців, так і для досвідчених гравців, які цінують організованість та комфорт.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Модель має продуману конструкцію з &amp;lt;strong&amp;gt;двома окремими відділеннями&amp;lt;/strong&amp;gt;, що дозволяє тримати ракетку та особисті речі окремо одне від одного.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Відділення для ракетки&amp;lt;/strong&amp;gt; — надійно захищає падел-ракетку під час перенесення та зберігання.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Відділення для речей&amp;lt;/strong&amp;gt; — вмістить одяг, взуття, аксесуари та інші необхідні дрібниці.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Сумка Dunlop Padel Paletero Intro поєднує в собі функціональність, зручність та стильний дизайн, роблячи ваші тренування та матчі ще комфортнішими.&amp;lt;/p&amp;gt;</description>
-        <price>2169</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/dunlop/623854.jpg</picture>
-        <vendor>Dunlop</vendor>
-        <vendorCode>623854</vendorCode>
-        <barcode>045566301130</barcode>
-        <param name="Колір">Чорний - жовтий</param>
-        <param name="Розмір">one size</param>
-        <param name="Теніс">Сумка</param>
-      </offer>
       <offer id="4069161237140" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=85000</url>
         <currencyId>UAH</currencyId>
@@ -99532,38 +99238,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>4069161237133</barcode>
         <param name="Колір">жовтий, чорний</param>
         <param name="Розмір">38 (5UK) 24 см</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
-      <offer id="4069161237065" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=85007</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Puma CLASSICO TT Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сороконіжки дитячі Puma CLASSICO TT Jr&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Дитячі футбольні бутси CLASSICO TT Jr — це класичний дизайн у поєднанні з сучасними технологіями. М'який синтетичний верх забезпечує комфорт та контроль м'яча, а міцна гумова підошва з численними шипами гарантує чудове зчеплення на штучних покриттях. Ідеальний вибір для юних гравців, які роблять перші кроки у футболі.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ширина: стандартна&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип шкарпетки: закруглений&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Застібка: шнурки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Гумова підошва TT з численними шипами для штучних покриттів&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2159</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108844-06_6.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>108844-06-31</vendorCode>
-        <barcode>4069161237065</barcode>
-        <param name="Колір">чорний, червоний</param>
-        <param name="Розмір">31 (12UK) 18,5 см</param>
         <param name="Футбол">Сороконіжки дитячі</param>
       </offer>
       <offer id="4069161938016" available="false">
@@ -117714,39 +117388,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">5</param>
         <param name="Футбол">М'яч футбольний</param>
       </offer>
-      <offer id="4068806321114" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100842</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч футбольний Adidas Fifa World Cup 26 Trionda Competition Winter</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;М'яч футбольний Adidas FIFA World Cup 26™ Trionda Competition Winter&amp;lt;/strong&amp;gt; — професійний м'яч, створений для впевненої гри навіть у найскладніших зимових умовах. Коли гра розпалюється, він стає вашим надійним союзником на полі.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Яскравий базовий колір забезпечує чудову видимість під час гри на засніженому полі, а &amp;lt;strong&amp;gt;текстурована поверхня&amp;lt;/strong&amp;gt; гарантує стабільність польоту та точність, дозволяючи впевнено виконувати вирішальні передачі.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Термоскріплена безшовна конструкція&amp;lt;/strong&amp;gt; робить траєкторію польоту більш передбачуваною, покращує контакт із м'ячем та мінімізує водопоглинання, що суттєво підвищує довговічність виробу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Ключові переваги:&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Рейтинг FIFA Quality Pro&amp;lt;/strong&amp;gt; — м'яч пройшов суворі випробування на вагу, водопоглинання, збереження форми та розміру;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Яскравий базовий колір&amp;lt;/strong&amp;gt; для гри у сніжних умовах;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Текстурована поверхня&amp;lt;/strong&amp;gt; для стабільності польоту та точності передач;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Термоскріплена безшовна поверхня&amp;lt;/strong&amp;gt; для передбачуваної траєкторії, кращого дотику та зниженого водопоглинання;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Призначений для &amp;lt;strong&amp;gt;професійної та змагальної гри&amp;lt;/strong&amp;gt;.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Відчуйте справжній дух гри разом з adidas — цей м'яч підніме ваш футбольний досвід на новий рівень!&amp;lt;/p&amp;gt;</description>
-        <price>3469</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/perevirka/JV6223_1784365931.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/perevirka/JV6223_1784365945.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/perevirka/JV6223_1784365955.jpg</picture>
-        <vendor>Adidas</vendor>
-        <vendorCode>JV6223-4</vendorCode>
-        <barcode>4068806321114</barcode>
-        <param name="Колір">зелений</param>
-        <param name="Розмір">4</param>
-        <param name="Футбол">М'яч футбольний</param>
-      </offer>
       <offer id="4069994613555" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100849</url>
         <currencyId>UAH</currencyId>
@@ -119610,35 +119251,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Види спорту">Бокс</param>
         <param name="Колір">чорний</param>
         <param name="Розмір">42 (8.5US) 26.5 см</param>
-      </offer>
-      <offer id="197860509962" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100992</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Боксерки Nike Machomai</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Боксерки Nike Machomai 3&amp;lt;/strong&amp;gt; — легендарне взуття для боксу від Nike, яке обирають як початківці, так і олімпійські чемпіони. Мінімалістичний дизайн, максимальна швидкість і контроль на рингу.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Надзвичайно легкі&amp;lt;/strong&amp;gt; — всього 256 г для безперешкодних рухів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Суперміцна сітка&amp;lt;/strong&amp;gt; — забезпечує вентиляцію та комфорт протягом всього бою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Низький профіль підошви&amp;lt;/strong&amp;gt; — для максимальної чутливості та зчеплення з рингом&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Удосконалена система шнурівки&amp;lt;/strong&amp;gt; — люверси зменшують тиск на підйом ноги&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Гумова підошва з відмінним зчеплення&amp;lt;/strong&amp;gt; — стабільність у всіх умовах тренування та змаганнь&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>8119</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HF7333-001.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HF7333-001_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HF7333-001_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HF7333-001_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HF7333-001_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/nike/HF7333-001_6.jpg</picture>
-        <vendor>Nike</vendor>
-        <vendorCode>HF7333-001-42.5</vendorCode>
-        <barcode>197860509962</barcode>
-        <param name="Види спорту">Бокс</param>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">42.5 (9US) 27 см</param>
       </offer>
       <offer id="197860510395" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100997</url>
@@ -140553,30 +140165,6 @@ All Ages</description>
         <param name="Розмір">44 x 34 x 6 см</param>
         <param name="Рюкзаки">Рюкзак</param>
       </offer>
-      <offer id="4099685699759" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=79267</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Рюкзак Puma teamGOAL Gym Sack 16L</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Спортивна сумка мішок Puma Team Goal 090240-01 Чорний Проста, але функціональна та зручна модель. Рюкзак вмістить спортивне взуття або форму і стане незамінним аксесуаром для тренувального походу.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Матеріал: 100% поліестер&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Верх затягується шнурком Подвійний шнурок виконує роль плечових лямок Попереду фірмовий принт PUMA&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>539</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/090240-02.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/090240-02_2.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>090240-02</vendorCode>
-        <barcode>4099685699759</barcode>
-        <param name="Колір">синій, чорний</param>
-        <param name="Розмір">47 x 39 см</param>
-        <param name="Рюкзаки">Рюкзак</param>
-      </offer>
       <offer id="4069157805414" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=79272</url>
         <currencyId>UAH</currencyId>
@@ -151273,44 +150861,6 @@ All Ages</description>
         <vendorCode>091145-09</vendorCode>
         <barcode>4070032660806</barcode>
         <param name="Колір">рожевий</param>
-        <param name="Розмір">62 х 29 х  31</param>
-      </offer>
-      <offer id="4067984165749" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=108526</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Сумка Puma Challenger M Sports Bag 58L</name>
-        <description>&amp;lt;p&amp;gt;Спортивна сумка &amp;lt;strong&amp;gt;Puma Challenger M&amp;lt;/strong&amp;gt; — практичний вибір для тренувань, подорожей і повсякденного використання. Місткий об'єм 58 літрів дозволяє розмістити змінний одяг, кросівки та аксесуари для повноцінного тренування чи короткої поїздки.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Головне відділення закривається на &amp;lt;strong&amp;gt;двосторонню блискавку&amp;lt;/strong&amp;gt;, що забезпечує швидкий та зручний доступ до вмісту з широким розкриттям. Зверху розташована додаткова кишеня на блискавці для дрібних речей, які мають бути під рукою. Збоку — &amp;lt;strong&amp;gt;сітчаста кишеня&amp;lt;/strong&amp;gt; для пляшки з водою чи вологих речей, а також окрема бокова кишеня на блискавці для документів або гаманця.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Сумка оснащена &amp;lt;strong&amp;gt;подвійними текстильними ручками&amp;lt;/strong&amp;gt; для перенесення в руці та &amp;lt;strong&amp;gt;довгим плечовим ременем&amp;lt;/strong&amp;gt; з м'якою накладкою, який можна регулювати під потрібну довжину — це дозволяє носити сумку як через плече, так і навхрест. Знизу передбачена посилена пластикова вставка, що захищає дно від забруднень і зношування під час активного використання.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Об'єм &amp;lt;strong&amp;gt;58 літрів&amp;lt;/strong&amp;gt; — достатньо простору для тренувань, спортзалу чи короткої подорожі&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Головне відділення на &amp;lt;strong&amp;gt;двосторонній блискавці&amp;lt;/strong&amp;gt; з широким розкриттям&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Додаткова верхня кишеня на блискавці для дрібних речей&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Бокова &amp;lt;strong&amp;gt;сітчаста кишеня&amp;lt;/strong&amp;gt; для пляшки з водою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Бокова кишеня на блискавці для документів чи гаманця&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Регульований &amp;lt;strong&amp;gt;плечовий ремінь&amp;lt;/strong&amp;gt; із м'якою накладкою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Зручні текстильні ручки для перенесення в руці&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Посилене дно для захисту від забруднень та зношування&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Фірмовий логотип &amp;lt;strong&amp;gt;PUMA&amp;lt;/strong&amp;gt; на лицьовій частині&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Універсальний дизайн і продумана функціональність роблять цю сумку надійним супутником як для активних тренувань, так і для щоденних поїздок.&amp;lt;/p&amp;gt;</description>
-        <price>2379</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091145-01.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091145-01_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091145-01_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091145-01_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091145-01_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091145-01_6.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>091145-01</vendorCode>
-        <barcode>4067984165749</barcode>
-        <param name="Колір">чорний</param>
         <param name="Розмір">62 х 29 х  31</param>
       </offer>
       <offer id="4070032659985" available="true">
@@ -261384,26 +260934,6 @@ Hood Keeper
         <param name="Одяг для плавання">Купальник дитячий</param>
         <param name="Розмір">116</param>
       </offer>
-      <offer id="3468337497295" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=62779</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Плавки-сліпи для хлопчиків Arena DIM LIGHT SWIM BRIEFS</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Плавки дитячі Arena DIM LIGHT SWIM BRIEFS Окунитесь в наследие купальных костюмов arena с плавками Dim Light для парней. Этот классический стиль с большим логотипом, обведенным точечным контуром, придает смелый и яркий вид. Плавки выполнены из мягкой, эластичной ткани, что обеспечивает надежную посадку и комфорт как во время тренировок, так и во время игр, например, подводного захвата. Они удобны, стильны и тщательно разработаны - ведь каждый молодой пловец заслуживает выделяться. Ткань &amp;lt;strong&amp;gt;MaxFit Eco&amp;lt;/strong&amp;gt; изготовлена на 80% из переработанных материалов, обладает высокой эластичностью для отличного комфорта и гибкости в воде, устойчива к хлору и защищает кожу от ультрафиолетовых лучей.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1059</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008148-805.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008148-805_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/008148-805_3.jpg</picture>
-        <vendor>Arena</vendor>
-        <vendorCode>008148-805-152</vendorCode>
-        <barcode>3468337497295</barcode>
-        <param name="Колір">фіолетовий</param>
-        <param name="Одяг для плавання">Плавки-сліпи для хлопців</param>
-        <param name="Розмір">152</param>
-      </offer>
       <offer id="3468337497301" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=62780</url>
         <currencyId>UAH</currencyId>
@@ -261490,29 +261020,6 @@ Hood Keeper
         <param name="Колір">мультиколор</param>
         <param name="Одяг для плавання">Плавки-сліпи для хлопців</param>
         <param name="Розмір">128</param>
-      </offer>
-      <offer id="3468337509776" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=62791</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Плавки-сліпи для хлопчиків Arena WALLPAPER SWIM BRIEFS</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Плавки дитячі Arena WALLPAPER SWIM BRIEFS Плавки Wallpaper ідеально підійдуть хлопцям, які цінують переваги стилю Racer. З яскравим геометричним принтом та посадкою, яка забезпечує надійність під час виконання фліпів, пірнань та серфінгу, ці плавки підготують вашу дитину до будь-яких водних пригод. У цих плавках він виділятиметься як у басейні, так і в морі, і в будь-якому іншому місці. Матеріал &amp;lt;strong&amp;gt;MaxFit Eco&amp;lt;/strong&amp;gt; виготовлений із відповідальних джерел та складається на 80% з переробленого поліаміду. Цей тканинний матеріал має відмінну еластичність, забезпечуючи комфорт і гнучкість у воді. Він стійкий до хлору, захищає шкіру від UV-випромінювання та повністю задовольняє всі потреби.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1399</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/009096-750.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/009096-750_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/009096-750_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/009096-750_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/009096-750_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/009096-750_6.jpg</picture>
-        <vendor>Arena</vendor>
-        <vendorCode>009096-750-152</vendorCode>
-        <barcode>3468337509776</barcode>
-        <param name="Колір">мультиколор</param>
-        <param name="Одяг для плавання">Плавки-сліпи для хлопців</param>
-        <param name="Розмір">152</param>
       </offer>
       <offer id="3468337506430" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=62821</url>
@@ -333856,7 +333363,7 @@ OWEN – це модні шорти, виготовлені з водонепр�
         <description>&amp;lt;div style=&amp;quot;font-size: 20px; font-weight: bold; line-height: 20px; margin-bottom: 15px;&amp;quot;&amp;gt;Кружка для термоса Terra Incognita Bullet 750&amp;lt;/div&amp;gt; &amp;lt;div style=&amp;quot;font-size: 16px; line-height: 20px;&amp;quot;&amp;gt; &amp;lt;strong&amp;gt;Технічні характеристики:&amp;lt;/strong&amp;gt;&amp;lt;br /&amp;gt; Об'єм: 150 мл&amp;lt;br /&amp;gt; Вага: 74 г&amp;lt;br /&amp;gt; Матеріал: Харчова 100% нержавіюча сталь 18/8 &amp;lt;/div&amp;gt;</description>
         <price>289</price>
         <oldprice>340</oldprice>
-        <quantity_in_stock>77</quantity_in_stock>
+        <quantity_in_stock>76</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-522.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/turizm/ti-522-2.jpg</picture>
         <vendor>Terra Incognita</vendor>
