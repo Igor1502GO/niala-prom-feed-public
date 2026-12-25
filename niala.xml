@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-25 00:04">
+<yml_catalog date="2026-12-25 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -113402,35 +113402,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <vendor>Head</vendor>
         <vendorCode>232086</vendorCode>
         <barcode>198772135591</barcode>
-        <param name="Колір">помаранч</param>
-        <param name="Розмір">2</param>
-        <param name="Теніс">Ракетка</param>
-      </offer>
-      <offer id="198772135652" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=99083</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Ракетка Head Speed JR 25  SC 00</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Тенісна ракетка Head Speed JR 25 SC 00&amp;lt;/strong&amp;gt; — чудовий вибір для юних тенісистів, які прагнуть розвивати свою гру та відточувати техніку. Ця дитяча модель поєднує зручність, керованість і фірмову якість Head.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Ракетка розрахована на впевнене та комфортне володіння м'ячем, забезпечуючи молодим гравцям точний контроль над кожним ударом під час тренувань і матчів.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні характеристики:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-  &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Модель:&amp;lt;/strong&amp;gt; Head Speed JR 25 SC 00&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; дитяча (юніорська) тенісна ракетка&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Довжина:&amp;lt;/strong&amp;gt; 25 дюймів&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Комплектація:&amp;lt;/strong&amp;gt; ракетка постачається без струни та без чохла.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Head Speed JR 25 — надійний помічник у навчанні тенісу, який допоможе вашій дитині зробити перші впевнені кроки до великих спортивних досягнень.&amp;lt;/p&amp;gt;</description>
-        <price>6849</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/head/232096.jpg</picture>
-        <vendor>Head</vendor>
-        <vendorCode>232096</vendorCode>
-        <barcode>198772135652</barcode>
         <param name="Колір">помаранч</param>
         <param name="Розмір">2</param>
         <param name="Теніс">Ракетка</param>
