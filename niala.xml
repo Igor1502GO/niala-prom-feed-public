@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-26 08:04">
+<yml_catalog date="2026-12-26 16:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -5370,7 +5370,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>699</price>
         <oldprice>874</oldprice>
-        <quantity_in_stock>40</quantity_in_stock>
+        <quantity_in_stock>39</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003243.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003243_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003243_3.jpg</picture>
@@ -9619,7 +9619,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>4439</price>
         <oldprice>6342</oldprice>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003300.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003300_2.jpg</picture>
         <vendor>Everlast</vendor>
@@ -66566,7 +66566,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>2009</price>
         <oldprice>2870</oldprice>
-        <quantity_in_stock>131</quantity_in_stock>
+        <quantity_in_stock>130</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/nike/J.100.8253.051.07.jpg</picture>
         <vendor>Nike</vendor>
         <vendorCode>J.100.8253.051.07</vendorCode>
@@ -73468,7 +73468,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;/div&amp;gt;</description>
         <price>1179</price>
         <oldprice>1572</oldprice>
-        <quantity_in_stock>33</quantity_in_stock>
+        <quantity_in_stock>32</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.100.4371.015.05.png</picture>
         <vendor>Nike</vendor>
         <vendorCode>N.100.4371.015.05</vendorCode>
@@ -88191,7 +88191,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">чорний, помаранчевий</param>
         <param name="Розмір">7</param>
       </offer>
-      <offer id="3324922084298" available="true">
+      <offer id="3324922084298" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=73816</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -88206,8 +88206,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &lt;li&gt;&lt;strong&gt;Продумана конструкція:&lt;/strong&gt; спеціальне відділення для ракетки та організованих кишень для аксесуарів&lt;/li&gt;
 &lt;/ul&gt;</description>
         <price>2469</price>
-        <oldprice>3528</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/babolat/753109-209.jpg</picture>
         <vendor>Babolat</vendor>
         <vendorCode>753109-209</vendorCode>
@@ -101513,7 +101512,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;/div&amp;gt;</description>
         <price>2009</price>
         <oldprice>2870</oldprice>
-        <quantity_in_stock>21</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.100.4088.811.07.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.100.4088.811.07_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/N.100.4088.811.07_3.jpg</picture>
@@ -110256,7 +110255,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">35</param>
         <param name="Футбол">Футзалки дитячі</param>
       </offer>
-      <offer id="8447368537908" available="true">
+      <offer id="8447368537908" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=98865</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -110278,8 +110277,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;li&amp;gt;Універсальність, міцність і комфорт під час гри&amp;lt;/li&amp;gt;
 &amp;lt;/ul&amp;gt;</description>
         <price>1749</price>
-        <oldprice>2332</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE_3.jpg</picture>
@@ -127162,7 +127160,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Рукавички &amp;lt;strong&amp;gt;Adidas COPA GL CLB J&amp;lt;/strong&amp;gt; — оптимальне поєднання функціональності та стилю для тренувань і матчів на юнацькому рівні.&amp;lt;/p&amp;gt;</description>
         <price>979</price>
         <oldprice>1224</oldprice>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/adidas/KE9735.jpg</picture>
         <vendor>Adidas</vendor>
         <vendorCode>KE9735-6</vendorCode>
@@ -146559,7 +146557,7 @@ All Ages</description>
 &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Підніміть свої спортивні звершення на новий рівень&amp;lt;/strong&amp;gt; разом із функціональною та надійною сумкою Nike Brasilia M Duff X!&amp;lt;/p&amp;gt;</description>
         <price>3389</price>
         <oldprice>4842</oldprice>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IB4392-072.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IB4392-072_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/IB4392-072_3.jpg</picture>
@@ -178590,7 +178588,7 @@ Hood Keeper
 </description>
         <price>1199</price>
         <oldprice>1599</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/145-01.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothes/145-01.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -326721,7 +326719,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 &amp;lt;/ul&amp;gt;</description>
         <price>2049</price>
         <oldprice>2928</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/arena/006485-500_3.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006485-500_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006485-500.jpg</picture>
