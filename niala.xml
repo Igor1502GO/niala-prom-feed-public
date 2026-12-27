@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-27 00:04">
+<yml_catalog date="2026-12-27 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -175,39 +175,6 @@
         <param name="Види спорту">Бокс</param>
         <param name="Колір">чорний</param>
         <param name="Розмір">35-40</param>
-      </offer>
-      <offer id="885652022071" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=41920</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>30</categoryId>
-        <name>Обтяжена скакалка Adidas Weighted Skipping Rope</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Створена для стрибків найвищого рівня, скакалка Adidas Weighted Skipping Rope спеціально розроблена для надзвичайно плавних обертів. Оснащений вбудованим шарикопідшипником поворотного механізму на плечі кожної рукоятки, мотузка коливається відповідно до руху, який ви через неї застосовуєте. Виготовлені з міцного литого пластику з плавним прогресивним звуженням, матові ручки Rope природно лягають у ваші долоні для повного контролю під час тренування. Пропонуючи можливість прискорити тренування за допомогою двох циліндрів з вагою по 100 г, Rope може підвищити рівень вашої фізичної підготовки незалежно від ваших здібностей. У комплекті з двома варіантами змінних мотузок Weighted Rope містить плетений сталевий дріт 2,5 і 4,5 мм, що дозволяє вам досягти ще більшої інтенсивності, випробувавши свою основну силу та загальну витривалість.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Підходить для розвитку витривалості, часу та координації&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Формовані пластикові ручки мають гладкий конічний дизайн для більш міцного та зручного захоплення&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;У комплекті зі змінними мотузками 2,5 мм і 4,5 мм&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Покриті гумою плетені сталеві канати забезпечують оптимальну швидкість обертання та контроль шляху&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Знімні вставки Rope вагою 100 г можна додавати або видаляти, щоб підвищити інтенсивність занять&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Інтегрований поворотний кульковий підшипник забезпечує плавне обертання&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Довжина 300 см мотузки легко регулюється відповідно до вашого зросту за допомогою простого гвинта&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Наконечники з гумових мотузок створюють гладку обробку&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;У комплекті з переробленим мішком для транспортування з внутрішніми ваговими мішками для зручного зберігання та транспортування.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2169</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADRP-13511.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADRP-13511_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADRP-13511_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/ADRP-13511_4.jpg</picture>
-        <vendor>Adidas</vendor>
-        <vendorCode>ADRP-13511</vendorCode>
-        <barcode>885652022071</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">3 м</param>
-        <param name="Товари для фітнесу">Скакалка</param>
       </offer>
       <offer id="885652016339" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=41921</url>
@@ -19122,54 +19089,6 @@
         <param name="Розмір">45</param>
         <param name="Футбол">Бутси</param>
       </offer>
-      <offer id="8447150067354" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=42489</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Joma TOLEDO Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;h1&amp;gt;Сороконіжки дитячі Joma TOLEDO Jr&amp;lt;/h1&amp;gt;
-  &amp;lt;p&amp;gt;Футбольні сороконіжки Joma TOLEDO Jr створені для гри на газоні та синтетичних поверхнях. Це класична модель, яка ідеально підходить для хлопчиків і дівчаток, що роблять свої перші кроки у футболі, або для тренувань на будь-яких майданчиках.&amp;lt;/p&amp;gt;
-
-  &amp;lt;h2&amp;gt;Особливості:&amp;lt;/h2&amp;gt;
-  &amp;lt;ul&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріал верху:&amp;lt;/strong&amp;gt; Високоякісна синтетична шкіра, що забезпечує стійкість і чудовий контакт із м'ячем.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Підошва:&amp;lt;/strong&amp;gt; Цілісна міцна гума з високою стійкістю до стирання та відмінним зчепленням із поверхнею.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Технологія FLEXO:&amp;lt;/strong&amp;gt; Лінії гнучкості підошви для природного руху стопи.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Технологія ROTATION:&amp;lt;/strong&amp;gt; Геометричні структури для плавних перемикань передач і зменшення навантаження на протектор.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Шипи:&amp;lt;/strong&amp;gt; Розподілені для зменшення тиску на підошву та забезпечення стабільності.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-
-  &amp;lt;h2&amp;gt;Переваги:&amp;lt;/h2&amp;gt;
-  &amp;lt;ul&amp;gt;
-    &amp;lt;li&amp;gt;Ідеальні для гри на штучних поверхнях і газонах.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Легка та комфортна конструкція для тривалих тренувань.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Дизайн, натхненний класичними бутсами, зберігає традиційну якість Joma.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Персоналізоване тиснення &amp;quot;TOLEDO&amp;quot; додає унікальності.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-
-  &amp;lt;h2&amp;gt;Деталі продукту:&amp;lt;/h2&amp;gt;
-  &amp;lt;ul&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Покриття:&amp;lt;/strong&amp;gt; Газон, синтетичні корти&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріал верху:&amp;lt;/strong&amp;gt; Синтетична шкіра&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріал підошви:&amp;lt;/strong&amp;gt; Гума&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Технології:&amp;lt;/strong&amp;gt; FLEXO, ROTATION&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-
-  &amp;lt;p&amp;gt;Сороконіжки Joma TOLEDO Jr поєднують комфорт, функціональність і стиль, роблячи кожну гру незабутньою для юних футболістів.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>1619</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/TOJW2402TF.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>TOJW2402TF-35</vendorCode>
-        <barcode>8447150067354</barcode>
-        <param name="Колір">білий, синій</param>
-        <param name="Розмір">35</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
       <offer id="8447150067385" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=42491</url>
         <currencyId>UAH</currencyId>
@@ -19757,40 +19676,6 @@
         <barcode>8445954851506</barcode>
         <param name="Колір">чорний, червоний</param>
         <param name="Розмір">44</param>
-        <param name="Футбол">Футзалки</param>
-      </offer>
-      <offer id="8445954851520" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=42620</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки Joma MAXIMA</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Футзалки Joma MAXIMA&amp;lt;/strong&amp;gt; — професійне взуття для гри у футзал, створене для дорослих гравців. Модель виготовлена з міцних матеріалів, що робить її ідеальним вибором для футболістів будь-якого рівня.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Верх взуття&amp;lt;/strong&amp;gt; виготовлено з високоякісного синтетичного та текстильного матеріалу з невеликими перфораціями в стратегічних точках, що забезпечує ефективну вентиляцію та відведення поту. Носок має додаткове підсилення для захисту від надмірного зношування, а також для більшої точності та потужності удару по м'ячу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Зона щиколотки та язичок&amp;lt;/strong&amp;gt; виготовлені з легкого й дихаючого текстилю, що гарантує підвищений комфорт та оптимальну посадку на нозі.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Підошва&amp;lt;/strong&amp;gt; виготовлена з високоякісної гуми &amp;lt;strong&amp;gt;DURABILITY&amp;lt;/strong&amp;gt;, стійкої до стирання та довговічної в експлуатації.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Серед ключових технологій моделі:&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Структура ROTATION&amp;lt;/strong&amp;gt; — полегшує повороти та швидку зміну напрямку руху;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Флексолінії&amp;lt;/strong&amp;gt; — забезпечують гнучкість підошви, гарантуючи природний рух стопи та комфортну гру.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Футзалки Joma MAXIMA — надійне поєднання комфорту, довговічності та функціональності для впевненої гри на майданчику.&amp;lt;/p&amp;gt;</description>
-        <price>2369</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/MAXW2431IN_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>MAXW2431IN-45</vendorCode>
-        <barcode>8445954851520</barcode>
-        <param name="Колір">чорний, червоний</param>
-        <param name="Розмір">45</param>
         <param name="Футбол">Футзалки</param>
       </offer>
       <offer id="9995527145093" available="true">
@@ -87736,24 +87621,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">27,6 см</param>
         <param name="Футбол">Рукавички воротарські</param>
       </offer>
-      <offer id="8447150834802" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=70634</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Рукавички воротарські Joma HUNTER</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Рукавички воротарські &amp;lt;strong&amp;gt;Joma&amp;lt;/strong&amp;gt; HUNTER Воротарські рукавички для дорослих та хлопчиків/дівчаток. Створено також в розмірах для маленьких, щоб вони виросли та стали найкращими воротарями. Виготовлені з водонепроникного матеріалу з внутрішньою піною для додаткового комфорту. М&amp;amp;#39;яка долоня забезпечує гарне зчеплення та поглинає удари. Покриття 3 мм. З лайкрою, що забезпечує повну свободу рухів. Легко знімаються та надягаються завдяки еластичним і дихаючим манжетам. Індивідуальний дизайн із друкованим дизайном.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1619</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/401708.060.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>401708.060-13,6</vendorCode>
-        <barcode>8447150834802</barcode>
-        <param name="Колір">лимонний</param>
-        <param name="Розмір">13,6 см</param>
-        <param name="Футбол">Рукавички воротарські</param>
-      </offer>
       <offer id="8447150834833" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=70637</url>
         <currencyId>UAH</currencyId>
@@ -90756,22 +90623,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">43</param>
         <param name="Футбол">Футзалки</param>
       </offer>
-      <offer id="194979004593" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=77141</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч баскетбольний Wilson LEGEND COMP </name>
-        <description>Глибші гумові канали, побудовані для поліпшення зчеплення, в яке ви можете занурити кінчики пальців, доставляючи чіткі проходи та плавні постріли преміальна конструкція ядра забезпечує послідовний відскік і м&amp;amp;#39;яке відчуття кожної гри</description>
-        <price>1199</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WTB0915.jpg</picture>
-        <vendor>Wilson</vendor>
-        <vendorCode>WTB0915</vendorCode>
-        <barcode>194979004593</barcode>
-        <param name="Баскетбол">М'яч баскетбольний</param>
-        <param name="Колір">коричневий</param>
-        <param name="Розмір">5</param>
-      </offer>
       <offer id="194979004784" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=77143</url>
         <currencyId>UAH</currencyId>
@@ -93618,44 +93469,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">35.5 (3UK) 22 см</param>
         <param name="Футбол">Сороконіжки дитячі</param>
       </offer>
-      <offer id="4069156844957" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80378</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Puma VITORIA II TT Jr</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Сороконіжки Puma VITORIA II TT Jr&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Модель VITORIA II створена для гравців, які шукають поєднання сучасного та класичного дизайну. Ці бутси поєднують у собі комфорт та довговічність завдяки використанню м'яких, але високоміцних синтетичних матеріалів, доповнених декоративною прошивкою та друкованими деталями.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Вид спорту: Футбол&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Ширина: стандартна&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип шкарпетки: закруглений&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Застібка: шнурки&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Легкий синтетичний верхній матеріал, що поєднує комфорт та довговічність&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Тип підбору: плоский&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підкладка: Текстиль&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Покриття: трав'яне покриття&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підошва: гума&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;PUMA Youth: рекомендовано для дітей старшого віку від 8 до 16 років&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Зміст перероблених матеріалів: верх виготовлено з переробленого матеріалу не менше ніж на 20% і втілює крок вперед, на краще майбутньому.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1949</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108504-01.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108504-01_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108504-01_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108504-01_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108504-01_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/108504-01_6.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>108504-01-30</vendorCode>
-        <barcode>4069156844957</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">30 (11.5UK) 18 см</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
       <offer id="4069156845060" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80381</url>
         <currencyId>UAH</currencyId>
@@ -95079,34 +94892,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>8447368110569</barcode>
         <param name="Колір">білий, темно-синій</param>
         <param name="Розмір">30</param>
-        <param name="Футбол">Футзалки дитячі</param>
-      </offer>
-      <offer id="8447368109365" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=82200</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки дитячі Joma POWERFULL</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Футзалки дитячі &amp;lt;strong&amp;gt;Joma&amp;lt;/strong&amp;gt; &amp;lt;strong&amp;gt;POWERFULL&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Футбольні футзалки для хлопчиків та дівчаток, розроблені для оптимальної гри на газоні (синтетичні поверхні та килим).&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Верх виготовлений з матеріалу Fibertech, що забезпечує міцність та легкість у кожному русі та запобігає будь-якому дискомфорту, який може виникнути.&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Підошва виготовлена з високоякісної гуми DURABILITY з хорошою стійкістю до стирання та зчепленням з поверхнею. Має багатошипову структуру, яка зменшує тиск на протектор та забезпечує хорошу підтримку.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1929</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/POJW2501INV.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/POJW2501INV_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/POJW2501INV_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/POJW2501INV_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/POJW2501INV_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>POJW2501INV-24</vendorCode>
-        <barcode>8447368109365</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">24</param>
         <param name="Футбол">Футзалки дитячі</param>
       </offer>
       <offer id="8447368109396" available="true">
@@ -100867,34 +100652,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">білий - помаран</param>
         <param name="Розмір">40</param>
       </offer>
-      <offer id="4571633361678" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86608</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Кросівки Asics Blade FF 2</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Кросівки Asics Blade FF 2&amp;lt;/strong&amp;gt; — це легке та швидке взуття для занять у приміщенні, створене для тих, хто прагне рухатися динамічніше та впевненіше на будь-якому майданчику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Модель отримала оновлений, вищий перепад п'яти, який виводить вашу ногу у стартове положення для миттєвого прискорення та швидшого руху вперед.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги моделі:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Легка конструкція&amp;lt;/strong&amp;gt; — мінімальна вага для максимальної свободи рухів під час активних занять у приміщенні.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Вищий перепад п'яти&amp;lt;/strong&amp;gt; — забезпечує оптимальне стартове положення стопи для швидкого старту.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Підошва PRECISION SOLE™&amp;lt;/strong&amp;gt; — розроблена за допомогою 3D-моделювання, вона має новий малюнок зовнішньої підошви, що поєднує гнучкість, легкість та надійне зчеплення.&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Технологія X-GUIDANCE™&amp;lt;/strong&amp;gt; — гнучкі канавки забезпечують додаткову рухливість під час переміщень у різних напрямках.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Asics Blade FF 2 — ідеальний вибір для тренувань та ігор у залі, де важливі швидкість, зчеплення та впевнений контроль над кожним рухом.&amp;lt;/p&amp;gt;</description>
-        <price>6649</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/asics/1071A117-102.jpg</picture>
-        <vendor>Asics</vendor>
-        <vendorCode>1071A117-102-41,5</vendorCode>
-        <barcode>4571633361678</barcode>
-        <param name="Взуття">Кросівки</param>
-        <param name="Колір">білий - помаран</param>
-        <param name="Розмір">41,5</param>
-      </offer>
       <offer id="4571633338182" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86634</url>
         <currencyId>UAH</currencyId>
@@ -103884,29 +103641,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>4067984272331</barcode>
         <param name="Колір">чорний</param>
         <param name="Розмір">M (зріст 135-155 см)</param>
-        <param name="Футбол">Щитки</param>
-      </offer>
-      <offer id="4067984272317" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=89217</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Щитки Puma ULTRA Light Sleeve</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Puma Ultra Light Sleeve. Захист бренду Puma. Протектори адаптуються до ноги, зміцнюють кісточки та кісточки, забезпечують стійкість ніг, захищають від ударів. Асиметрична форма протекторів забезпечує гарну адаптацію до ікри. Захисники прикрашені логотипом Puma.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Особливості&amp;lt;/h3&amp;gt;
-  &amp;lt;ul class=&amp;quot;features&amp;quot;&amp;gt;
-    &amp;lt;li&amp;gt;Пол: Унісекс&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;Склад: 100% поліпропілен.&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>969</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/030989-03.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>030989-03-XS</vendorCode>
-        <barcode>4067984272317</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">XS (зріст 95-115 см)</param>
         <param name="Футбол">Щитки</param>
       </offer>
       <offer id="8447150720136" available="false">
@@ -106968,41 +106702,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>8447368106074</barcode>
         <param name="Колір">темно-синій</param>
         <param name="Розмір">33,5</param>
-        <param name="Футбол">Футзалки дитячі</param>
-      </offer>
-      <offer id="8447368106081" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=90834</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки дитячі Joma TOLEDO</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Футзалки дитячі Joma TOLEDO&amp;lt;/strong&amp;gt; — надійне взуття для критого футболу, створене для хлопчиків та дівчаток. Ця модель вирізняється універсальністю та відмінною міцністю, що робить її ідеальним вибором як для початківців у футзалі, так і для тих, хто прагне покращити свої результати на майданчику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Верх виготовлений із високоякісного синтетичного матеріалу, який забезпечує чудовий контакт із м'ячем для більшої точності з кожним дотиком. Продуманий дизайн гарантує максимальну продуктивність і комфорт упродовж усієї гри.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Гумова підошва &amp;lt;strong&amp;gt;DURABILITY&amp;lt;/strong&amp;gt; відзначається високою стійкістю до стирання та бездоганною якістю. Вона забезпечує надійне зчеплення з покриттям у приміщенні та не залишає слідів на майданчику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Призначення: гра у футзал (критий футбол) у приміщенні&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Для хлопчиків та дівчаток&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Верх із високоякісного синтетичного матеріалу&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Відмінний контакт із м'ячем та точність ударів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Гумова підошва DURABILITY з високою стійкістю до стирання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Надійне зчеплення з покриттям, не залишає слідів на майданчику&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальність, міцність і комфорт під час гри&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>1749</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503IN_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>TOJW2503IN-34</vendorCode>
-        <barcode>8447368106081</barcode>
-        <param name="Колір">темно-синій</param>
-        <param name="Розмір">34</param>
         <param name="Футбол">Футзалки дитячі</param>
       </offer>
       <offer id="8447368106098" available="false">
@@ -110361,41 +110060,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">31</param>
         <param name="Футбол">Футзалки дитячі</param>
       </offer>
-      <offer id="8447368537946" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=98869</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки дитячі Joma TOLEDO</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Футзалки дитячі Joma TOLEDO&amp;lt;/strong&amp;gt; — надійне взуття для критого футболу, створене для хлопчиків та дівчаток. Ця модель вирізняється універсальністю та відмінною міцністю, що робить її ідеальним вибором як для початківців у футзалі, так і для тих, хто прагне покращити свої результати на майданчику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Верх виготовлений із високоякісного синтетичного матеріалу, який забезпечує чудовий контакт із м'ячем для більшої точності з кожним дотиком. Продуманий дизайн гарантує максимальну продуктивність і комфорт упродовж усієї гри.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Гумова підошва &amp;lt;strong&amp;gt;DURABILITY&amp;lt;/strong&amp;gt; відзначається високою стійкістю до стирання та бездоганною якістю. Вона забезпечує надійне зчеплення з покриттям у приміщенні та не залишає слідів на майданчику.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Призначення: гра у футзал (критий футбол) у приміщенні&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Для хлопчиків та дівчаток&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Верх із високоякісного синтетичного матеріалу&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Відмінний контакт із м'ячем та точність ударів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Гумова підошва DURABILITY з високою стійкістю до стирання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Надійне зчеплення з покриттям, не залишає слідів на майданчику&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальність, міцність і комфорт під час гри&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>1749</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2503INVE_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>TOJW2503INVE-32</vendorCode>
-        <barcode>8447368537946</barcode>
-        <param name="Колір">темно-синій</param>
-        <param name="Розмір">32</param>
-        <param name="Футбол">Футзалки дитячі</param>
-      </offer>
       <offer id="8447368538165" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=98870</url>
         <currencyId>UAH</currencyId>
@@ -110535,40 +110199,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">темно-синій</param>
         <param name="Розмір">38</param>
         <param name="Футбол">Футзалки дитячі</param>
-      </offer>
-      <offer id="8447368028611" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=98875</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Футзалки Joma MAXIMA</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Футзалки Joma MAXIMA&amp;lt;/strong&amp;gt; — професійне взуття для гри у футзал, створене для дорослих гравців. Модель виготовлена з міцних матеріалів, що робить її ідеальним вибором для футболістів будь-якого рівня.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Верх взуття&amp;lt;/strong&amp;gt; виготовлено з високоякісного синтетичного та текстильного матеріалу з невеликими перфораціями в стратегічних точках, що забезпечує ефективну вентиляцію та відведення поту. Носок має додаткове підсилення для захисту від надмірного зношування, а також для більшої точності та потужності удару по м'ячу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Зона щиколотки та язичок&amp;lt;/strong&amp;gt; виготовлені з легкого й дихаючого текстилю, що гарантує підвищений комфорт та оптимальну посадку на нозі.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Підошва&amp;lt;/strong&amp;gt; виготовлена з високоякісної гуми &amp;lt;strong&amp;gt;DURABILITY&amp;lt;/strong&amp;gt;, стійкої до стирання та довговічної в експлуатації.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Серед ключових технологій моделі:&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Структура ROTATION&amp;lt;/strong&amp;gt; — полегшує повороти та швидку зміну напрямку руху;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Флексолінії&amp;lt;/strong&amp;gt; — забезпечують гнучкість підошви, гарантуючи природний рух стопи та комфортну гру.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Футзалки Joma MAXIMA — надійне поєднання комфорту, довговічності та функціональності для впевненої гри на майданчику.&amp;lt;/p&amp;gt;</description>
-        <price>2639</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/MAXW2528IN.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/MAXW2528IN_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/MAXW2528IN_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/MAXW2528IN_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/MAXW2528IN_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>MAXW2528IN-40</vendorCode>
-        <barcode>8447368028611</barcode>
-        <param name="Колір">лимонний</param>
-        <param name="Розмір">40</param>
-        <param name="Футбол">Футзалки</param>
       </offer>
       <offer id="8447368028628" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=98876</url>
@@ -117479,78 +117109,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <barcode>8447368104230</barcode>
         <param name="Колір">чорний</param>
         <param name="Розмір">31</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
-      <offer id="8447368104247" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100901</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Joma TOLEDO</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Дитячі сороконіжки Joma TOLEDO&amp;lt;/strong&amp;gt; — надійні футбольні бутси для хлопчиків та дівчаток, створені для гри на штучних та килимових покриттях. Модель вирізняється універсальністю й високою міцністю, тому чудово підійде як початківцям у футболі, так і юним гравцям, які прагнуть покращити свої результати на полі.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Верх&amp;lt;/strong&amp;gt; виготовлено з високоякісного синтетичного матеріалу, що забезпечує відмінний контакт із м'ячем і підвищену точність кожного дотику. Продуманий дизайн гарантує максимальну продуктивність та комфорт упродовж усієї гри.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Підошва&amp;lt;/strong&amp;gt; виконана з високоякісної гуми DURABILITY з чудовою стійкістю до стирання та надійним зчепленням із поверхнею. Багатошипна структура рівномірно розподіляє навантаження, зменшуючи тиск на стопу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Призначення: гра на трав'яному покритті — синтетичні поверхні та килимове покриття&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Верх із високоякісного синтетичного матеріалу для точного контакту з м'ячем&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Підошва з гуми DURABILITY: стійкість до стирання та надійне зчеплення&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Багатошипна структура для рівномірного розподілу навантаження та підтримки стопи&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальна й міцна модель — ідеальна для початківців та юних футболістів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Максимальний комфорт під час гри&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Сороконіжки Joma TOLEDO — впевнений вибір для юного гравця, який хоче почуватися комфортно й показувати найкращий результат на полі!&amp;lt;/p&amp;gt;</description>
-        <price>1749</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>TOJW2501TF-32</vendorCode>
-        <barcode>8447368104247</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">32</param>
-        <param name="Футбол">Сороконіжки дитячі</param>
-      </offer>
-      <offer id="8447368104254" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100902</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Сороконіжки дитячі Joma TOLEDO</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Дитячі сороконіжки Joma TOLEDO&amp;lt;/strong&amp;gt; — надійні футбольні бутси для хлопчиків та дівчаток, створені для гри на штучних та килимових покриттях. Модель вирізняється універсальністю й високою міцністю, тому чудово підійде як початківцям у футболі, так і юним гравцям, які прагнуть покращити свої результати на полі.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Верх&amp;lt;/strong&amp;gt; виготовлено з високоякісного синтетичного матеріалу, що забезпечує відмінний контакт із м'ячем і підвищену точність кожного дотику. Продуманий дизайн гарантує максимальну продуктивність та комфорт упродовж усієї гри.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Підошва&amp;lt;/strong&amp;gt; виконана з високоякісної гуми DURABILITY з чудовою стійкістю до стирання та надійним зчепленням із поверхнею. Багатошипна структура рівномірно розподіляє навантаження, зменшуючи тиск на стопу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Призначення: гра на трав'яному покритті — синтетичні поверхні та килимове покриття&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Верх із високоякісного синтетичного матеріалу для точного контакту з м'ячем&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Підошва з гуми DURABILITY: стійкість до стирання та надійне зчеплення&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Багатошипна структура для рівномірного розподілу навантаження та підтримки стопи&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальна й міцна модель — ідеальна для початківців та юних футболістів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Максимальний комфорт під час гри&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;Сороконіжки Joma TOLEDO — впевнений вибір для юного гравця, який хоче почуватися комфортно й показувати найкращий результат на полі!&amp;lt;/p&amp;gt;</description>
-        <price>1749</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/joma/TOJW2501TF_5.jpg</picture>
-        <vendor>Joma</vendor>
-        <vendorCode>TOJW2501TF-32,5</vendorCode>
-        <barcode>8447368104254</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">32,5</param>
         <param name="Футбол">Сороконіжки дитячі</param>
       </offer>
       <offer id="8447368104278" available="false">
@@ -143233,42 +142791,6 @@ All Ages</description>
         <param name="Розмір">23 см x 40 см</param>
         <param name="Футбол">Сумка</param>
       </offer>
-      <offer id="4068817081922" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84922</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Рюкзак Adidas LK BP 3BAR</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Рюкзак Adidas LK BP 3BAR&amp;lt;/strong&amp;gt; — стильний та практичний аксесуар, створений спеціально для дітей. Дозвольте своїй дитині з гордістю носити улюблений бренд adidas щодня!&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Цей рюкзак ідеально підходить як для першого дня в школі, так і для щоденних пригод. Компактний розмір робить його зручним у носінні, а продумана конструкція забезпечує комфорт навіть під час активного дня.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні переваги:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Розроблено спеціально для дітей&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Компактний розмір — легкий та зручний у носінні&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Регульовані ремені для комфортної посадки на спині&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальне використання: школа, прогулянки, повсякденні пригоди&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Фірмовий дизайн adidas&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Турбота про довкілля:&amp;lt;/strong&amp;gt; під час виготовлення цього виробу використано щонайменше 50% перероблених матеріалів. Повторне використання вже створених матеріалів допомагає зменшити кількість відходів, знизити залежність від обмежених ресурсів та скоротити вплив виробництва на природу.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Рюкзак Adidas LK BP 3BAR — це поєднання функціональності, комфорту та відповідального ставлення до планети. Чудовий вибір для вашої дитини!&amp;lt;/p&amp;gt;</description>
-        <price>1409</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE0412.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE0412_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE0412_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE0412_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE0412_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/adidas_reebok/KE0412_6.jpg</picture>
-        <vendor>Adidas</vendor>
-        <vendorCode>KE0412</vendorCode>
-        <barcode>4068817081922</barcode>
-        <param name="Колір">синій</param>
-        <param name="Розмір">11 x 25 x 34 см</param>
-        <param name="Рюкзаки">Рюкзак</param>
-      </offer>
       <offer id="4068817093727" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=84923</url>
         <currencyId>UAH</currencyId>
@@ -149333,44 +148855,6 @@ All Ages</description>
         <barcode>4099685894536</barcode>
         <param name="Колір">темно-синій</param>
         <param name="Розмір">12x30x42 см</param>
-      </offer>
-      <offer id="4067984165725" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=107247</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>50</categoryId>
-        <name>Сумка Puma CHALLENGER S Sports Bag 35L</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Сумка Puma Challenger S Sports Bag 35L&amp;lt;/strong&amp;gt; — компактна та функціональна спортивна сумка, яка стане ідеальним супутником для активного дня. Вона створена для спортсменів, які завжди в русі: організуйте своє спорядження зручно та досягайте спортивних цілей у фірмовому стилі PUMA.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Продумана конструкція з кількома кишенями, окремим відділенням для взуття та регульованими плечовими ременями забезпечує максимальний комфорт у перенесенні та зберіганні всього необхідного.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Основні характеристики:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Вид спорту:&amp;lt;/strong&amp;gt; лайфстайл&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Основне відділення:&amp;lt;/strong&amp;gt; двостороння застібка-блискавка&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Бічне відділення:&amp;lt;/strong&amp;gt; на блискавці з вкладишем для взуття&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Додаткові кишені:&amp;lt;/strong&amp;gt; одна плоска бічна кишеня на блискавці та одна бічна сітчаста кишеня&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Ремені:&amp;lt;/strong&amp;gt; регульовані плечові ремені&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Дизайн:&amp;lt;/strong&amp;gt; фірмове оформлення PUMA&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Розміри:&amp;lt;/strong&amp;gt; 28 × 25 × 51 см&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Об’єм:&amp;lt;/strong&amp;gt; 35 л&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Екологічність:&amp;lt;/strong&amp;gt; верх сумки виготовлено з переробленого матеріалу щонайменше на 50%, що втілює крок уперед до кращого майбутнього.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Puma Challenger S Sports Bag 35L&amp;lt;/strong&amp;gt; — стильне, місткe та практичне рішення для тренувань, подорожей і щоденних активностей!&amp;lt;/p&amp;gt;</description>
-        <price>1949</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091143-01.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091143-01_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091143-01_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091143-01_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091143-01_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/puma/091143-01_6.jpg</picture>
-        <vendor>Puma</vendor>
-        <vendorCode>091143-01</vendorCode>
-        <barcode>4067984165725</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Розмір">28 х 25 х 51 с</param>
       </offer>
       <offer id="4067984162502" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=107249</url>
@@ -185274,45 +184758,6 @@ Hood Keeper
         <param name="Взуття для плавання">Шльопанці</param>
         <param name="Колір">салатовий</param>
         <param name="Розмір">29</param>
-      </offer>
-      <offer id="5908217666208" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=34995</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Шльопанці Aqua Speed FLORIDA</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-&amp;lt;h1&amp;gt;Шльопанці Aqua Speed FLORIDA&amp;lt;/h1&amp;gt;
-
-&amp;lt;p&amp;gt;Шльопанці ​​FLORIDA відмінно підходять для того, щоб одягнути їх після тренувань з плавання, або на пляжі. Їхня рифлена внутрішня і зовнішня підошва забезпечує комфорт і зчеплення, а також розроблена таким чином, щоб ви не втратили рівновагу. Високоякісний матеріал EVA робить взуття для басейну Florida надзвичайно легким та міцним. Дренажні отвори в підошві дозволяють воді витікати з взуття щоб вашим ногам було комфортно.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Легкі, стильні та практичні шльопанці, що поєднують сучасний дизайн і функціональність для водних активностей.&amp;lt;/p&amp;gt;
-
-&amp;lt;h2&amp;gt;Основні переваги:&amp;lt;/h2&amp;gt;
-
-&amp;lt;ul&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Нековзка підошва&amp;lt;/strong&amp;gt; &amp;amp;ndash; надійне зчеплення на мокрих поверхнях біля басейну та на пляжі.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Комфортна посадка&amp;lt;/strong&amp;gt; &amp;amp;ndash; анатомічна форма підошви підтримує стопу під час носіння.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Легкі та швидкосохнучі&amp;lt;/strong&amp;gt; &amp;amp;ndash; не обтяжують ноги, швидко висихають після контакту з водою.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Міцні матеріали&amp;lt;/strong&amp;gt; &amp;amp;ndash; стійкі до впливу хлорованої та солоної води.&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Універсальність&amp;lt;/strong&amp;gt; &amp;amp;ndash; підходять для басейну, пляжу, сауни, спа та повсякденного використання.&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>769</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/464-06.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/464-06_1.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/464-06_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/464-06_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/464-06_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/464-06_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/464-06_6.jpg</picture>
-        <vendor>Aqua Speed</vendor>
-        <vendorCode>464-06-33</vendorCode>
-        <barcode>5908217666208</barcode>
-        <param name="Взуття для плавання">Шльопанці</param>
-        <param name="Колір">салатовий</param>
-        <param name="Розмір">33</param>
       </offer>
       <offer id="5908217664792" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=34998</url>
@@ -226438,36 +225883,6 @@ Hood Keeper
         <param name="Взуття для плавання">Шльопанці</param>
         <param name="Колір">блакитний, помаранчевий</param>
         <param name="Розмір">21,5</param>
-      </offer>
-      <offer id="5053744485713" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=36866</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Шльопанці Speedo LEARN TO SWIM SLIDE IU</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;h2&amp;gt;Дитячі шльопанці Speedo LEARN TO SWIM SLIDE IU&amp;lt;/h2&amp;gt;
-  &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Speedo LEARN TO SWIM SLIDE IU&amp;lt;/strong&amp;gt; — зручні та безпечні шльопанці для дітей, ідеальні для пляжу, басейну чи щоденного використання у вологих умовах.&amp;lt;/p&amp;gt;
-  &amp;lt;h3&amp;gt;Основні характеристики:&amp;lt;/h3&amp;gt;
-  &amp;lt;ul&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріали:&amp;lt;/strong&amp;gt; легкий, м’який та водостійкий EVA-полімер у поєднанні з гумовою підошвою&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Підошва:&amp;lt;/strong&amp;gt; не ковзає, забезпечує надійне зчеплення на вологих і слизьких поверхнях&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Устілка:&amp;lt;/strong&amp;gt; м’яка та амортизуюча — для додаткового комфорту під час ходьби&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Фіксація:&amp;lt;/strong&amp;gt; задній еластичний ремінець утримує стопу дитини та запобігає спадання взуття&amp;lt;/li&amp;gt;
-    &amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Дизайн:&amp;lt;/strong&amp;gt; боковий логотип Speedo, яскраве та привабливе оформлення&amp;lt;/li&amp;gt;
-  &amp;lt;/ul&amp;gt;
-  &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Ці шльопанці&amp;lt;/strong&amp;gt; — чудовий вибір для маленьких плавців, які пізнають світ води з комфортом та безпекою.&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>1469</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/8-11299D719.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/8-11299D719_1.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/footwear/8-11299D719_3.jpg</picture>
-        <vendor>Speedo</vendor>
-        <vendorCode>8-11299D719-23</vendorCode>
-        <barcode>5053744485713</barcode>
-        <param name="Взуття для плавання">Шльопанці</param>
-        <param name="Колір">блакитний, помаранчевий</param>
-        <param name="Розмір">23</param>
       </offer>
       <offer id="5053744486093" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=36868</url>
@@ -279508,7 +278923,7 @@ Liquidskin
 &amp;lt;/div&amp;gt;</description>
         <price>5629</price>
         <oldprice>8042</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010234-100.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010234-100_10.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010234-100_11.jpg</picture>
@@ -297072,32 +296487,6 @@ Liquidskin
         <param name="Колір">чорний</param>
         <param name="Одяг для плавання">Купальник жіночий</param>
         <param name="Розмір">46</param>
-      </offer>
-      <offer id="3468336971062" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86428</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>225</categoryId>
-        <name>Купальник закритий для жінок Arena MAY LOW R чорний Жін 50</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-  &amp;lt;p class=&amp;quot;intro&amp;quot;&amp;gt;Купальник жіночий MAY LOW R Елегантний, надзвичайно міцний і стійкий до впливу хлору жіночий купальник Arena May Low R з лінії Arena Performance ідеально підходить як для спортсменів, так і для звичайних плавців, що часто плавають у басейні. Високостійка до хлору тканина &amp;lt;strong&amp;gt;MaxLife Eco&amp;lt;/strong&amp;gt; з вбудованим захистом від ультрафіолету &amp;lt;strong&amp;gt;UPF 50+&amp;lt;/strong&amp;gt; надзвичайно швидко сохне і довговічна. Ця екологічно чиста версія тканини MaxLif містить щонайменше 50% переробленого поліестеру. Модель із широкими лямками, низьким вирізом стегна та ергономічною спинкою для надійної та зручної посадки. V-подібний виріз відкриває красиве декольте. Склад: 100% поліестер&amp;lt;/p&amp;gt;
-&amp;lt;/div&amp;gt;</description>
-        <price>2809</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_2.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_3.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_4.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_5.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_6.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_7.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_8.jpg</picture>
-        <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/006472-500_9.jpg</picture>
-        <vendor>Arena</vendor>
-        <vendorCode>006472-500-50</vendorCode>
-        <barcode>3468336971062</barcode>
-        <param name="Колір">чорний</param>
-        <param name="Одяг для плавання">Купальник жіночий</param>
-        <param name="Розмір">50</param>
       </offer>
       <offer id="3468336880128" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86432</url>
