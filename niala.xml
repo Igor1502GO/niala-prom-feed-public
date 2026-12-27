@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-27 08:04">
+<yml_catalog date="2026-12-27 16:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -5363,7 +5363,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>859</price>
         <oldprice>1074</oldprice>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003324.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003324_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003324_3.jpg</picture>
@@ -97064,7 +97064,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>Відмінний м&amp;amp;#39;яч для гри і тренувань з тривалим терміном служби.Технології Core HD і HD PRO Cloth полегшують гру на будь-яких поверхнях.</description>
         <price>469</price>
         <oldprice>552</oldprice>
-        <quantity_in_stock>464</quantity_in_stock>
+        <quantity_in_stock>463</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/dunlop/601601.jpg</picture>
         <vendor>Dunlop</vendor>
         <vendorCode>601601</vendorCode>
@@ -113300,7 +113300,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Everlast DOUBLE MOUTHGUARD — це впевненість у власному захисті та комфорт, який дозволяє повністю зосередитися на тренуванні.&amp;lt;/p&amp;gt;</description>
         <price>579</price>
         <oldprice>724</oldprice>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/perevirka/P00003636_1784023465.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/perevirka/P00003636_1784023472.jpg</picture>
         <vendor>Everlast</vendor>
@@ -134624,7 +134624,7 @@ All Ages</description>
         <param name="Розмір">29х48х18 см</param>
         <param name="Рюкзаки">Рюкзак</param>
       </offer>
-      <offer id="196886308627" available="true">
+      <offer id="196886308627" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=45142</url>
         <currencyId>UAH</currencyId>
         <categoryId>50</categoryId>
@@ -134652,8 +134652,7 @@ All Ages</description>
   &amp;lt;/ul&amp;gt;
 &amp;lt;/div&amp;gt;</description>
         <price>5409</price>
-        <oldprice>7728</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1372290-390.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1372290-390_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/1372290-390_3.jpg</picture>
@@ -152982,7 +152981,7 @@ AEROREADY
         <param name="Колір">чорний</param>
         <param name="Розмір">15 x 29 x 40 см</param>
       </offer>
-      <offer id="198634773688" available="true">
+      <offer id="198634773688" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=116047</url>
         <currencyId>UAH</currencyId>
         <categoryId>50</categoryId>
@@ -152998,8 +152997,7 @@ AEROREADY
 &lt;li&gt;Надійна синтетична конструкція витримує щоденне носіння&lt;/li&gt;
 &lt;/ul&gt;</description>
         <price>2699</price>
-        <oldprice>3856</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/6011329-016.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/6011329-016_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/under_armour/6011329-016_3.jpg</picture>
@@ -172909,7 +172907,7 @@ Hood Keeper
 &amp;lt;/ul&amp;gt;</description>
         <price>1499</price>
         <oldprice>1999</oldprice>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/mares/c3d511034c-1_resize_1200x1200.jpg</picture>
         <vendor>MARES</vendor>
         <vendorCode>415794.100MM</vendorCode>
@@ -177334,7 +177332,7 @@ Hood Keeper
 </description>
         <price>819</price>
         <oldprice>1024</oldprice>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-26.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-26_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -177404,7 +177402,7 @@ Hood Keeper
 </description>
         <price>549</price>
         <oldprice>687</oldprice>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/155-10.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/155-10_1.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -189861,7 +189859,7 @@ Hood Keeper
 </description>
         <price>2029</price>
         <oldprice>2899</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/137-02.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>137-02-39-40</vendorCode>
@@ -217226,7 +217224,7 @@ Hood Keeper
 </description>
         <price>449</price>
         <oldprice>529</oldprice>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/113-59.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>113-59</vendorCode>
@@ -220014,7 +220012,7 @@ Hood Keeper
 </description>
         <price>429</price>
         <oldprice>505</oldprice>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/111-02.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>111-02</vendorCode>
@@ -284097,7 +284095,7 @@ Liquidskin
 </description>
         <price>399</price>
         <oldprice>470</oldprice>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/705-01.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/705-01_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -287877,7 +287875,7 @@ Liquidskin
         <param name="Колір">чорний</param>
         <param name="Розмір">45</param>
       </offer>
-      <offer id="5905718601813" available="true">
+      <offer id="5905718601813" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=81681</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -287899,8 +287897,7 @@ Liquidskin
 
 &amp;lt;p&amp;gt;Шльопанці &amp;lt;strong&amp;gt;Aqua Speed OSLO&amp;lt;/strong&amp;gt; — оптимальний вибір для тих, хто цінує комфорт, надійність та практичність у повсякденному або спортивному використанні біля води.&amp;lt;/p&amp;gt;</description>
         <price>929</price>
-        <oldprice>1162</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/559-07.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/559-07_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/559-07_3.jpg</picture>
@@ -311400,7 +311397,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
         <param name="Колір">чорний, блак</param>
         <param name="Розмір">44</param>
       </offer>
-      <offer id="3468337519690" available="true">
+      <offer id="3468337519690" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=105396</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -311418,8 +311415,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 
 &amp;lt;p&amp;gt;Рушник Arena LOGOTYPE JACQUARD TOWEL стане надійним супутником у басейні, на пляжі чи під час подорожей.&amp;lt;/p&amp;gt;</description>
         <price>2439</price>
-        <oldprice>3485</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/009181-870.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/arena/009181-870_2.jpg</picture>
         <vendor>Arena</vendor>
