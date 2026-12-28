@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-28 00:04">
+<yml_catalog date="2026-12-28 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -17544,51 +17544,6 @@
         <param name="Колір">жовтий - синий - білий</param>
         <param name="Розмір">5</param>
       </offer>
-      <offer id="4907225810383" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=33998</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'яч баскетбольний Mikasa BMAX</name>
-        <description>&amp;lt;div class=&amp;quot;product-description&amp;quot;&amp;gt;
-&amp;lt;h1&amp;gt;М&amp;amp;#39;яч баскетбольний Mikasa BMAX&amp;lt;/h1&amp;gt;
-
-&amp;lt;p&amp;gt;М&amp;amp;#39;яч баскетбольний Mikasa BMAX забезпечує чудове зчеплення та контроль під час гри. Він виготовлений з високоякісних матеріалів, що забезпечують довговічність та стійкість до зносу.&amp;lt;/p&amp;gt;
-
-&amp;lt;h2&amp;gt;Основні характеристики:&amp;lt;/h2&amp;gt;
-
-&amp;lt;ul&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Матеріал:&amp;lt;/strong&amp;gt; Синтетична шкіра&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Розмір:&amp;lt;/strong&amp;gt; 6&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Призначення:&amp;lt;/strong&amp;gt; Для гри на відкритих та закритих майданчиках&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;h2&amp;gt;Особливості:&amp;lt;/h2&amp;gt;
-
-&amp;lt;ul&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Зчеплення:&amp;lt;/strong&amp;gt; Чудове зчеплення завдяки спеціальній текстурі поверхні&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Контроль:&amp;lt;/strong&amp;gt; Відмінний контроль м&amp;amp;#39;яча під час гри&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Камера:&amp;lt;/strong&amp;gt; Виготовлена з бутилу, армованого нейлоновою ниткою, для надійного утримання повітря&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;h2&amp;gt;Переваги:&amp;lt;/h2&amp;gt;
-
-&amp;lt;ul&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Комфорт:&amp;lt;/strong&amp;gt; Зручний для використання завдяки ергономічному дизайну&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Довговічність:&amp;lt;/strong&amp;gt; Високоякісні матеріали забезпечують тривалий термін служби&amp;lt;/li&amp;gt;
-	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Стиль:&amp;lt;/strong&amp;gt; Сучасний дизайн для активних гравців&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-&amp;lt;/div&amp;gt;
-</description>
-        <price>1729</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/vaa/mikasa/bmax-plus-c.png</picture>
-        <vendor>Mikasa</vendor>
-        <vendorCode>BMAX-PLUS-C</vendorCode>
-        <barcode>4907225810383</barcode>
-        <param name="Баскетбол">М'яч баскетбольний</param>
-        <param name="Колір">коричневий</param>
-        <param name="Розмір">6</param>
-      </offer>
       <offer id="4907225252602" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=34007</url>
         <currencyId>UAH</currencyId>
@@ -17622,7 +17577,7 @@
 </description>
         <price>519</price>
         <oldprice>649</oldprice>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/mikasa/V1.5W-1.png</picture>
         <vendor>Mikasa</vendor>
         <vendorCode>MKS-V1.5W</vendorCode>
@@ -57618,7 +57573,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>399</price>
         <oldprice>470</oldprice>
-        <quantity_in_stock>54</quantity_in_stock>
+        <quantity_in_stock>52</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/donic/703002.jpg</picture>
         <vendor>Donic</vendor>
         <vendorCode>703002</vendorCode>
@@ -70726,7 +70681,7 @@ X-MESH – це новий поліестер, який виглядає як б
         <param name="Колір">помаранчевий</param>
         <param name="Розмір">7</param>
       </offer>
-      <offer id="194979038482" available="true">
+      <offer id="194979038482" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=52469</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -70755,8 +70710,7 @@ X-MESH – це новий поліестер, який виглядає як б
 &amp;lt;/div&amp;gt;
 </description>
         <price>1239</price>
-        <oldprice>1652</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WTBA4000NBA.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WTBA4000NBA</vendorCode>
@@ -89288,42 +89242,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <vendor>Head</vendor>
         <vendorCode>235354</vendorCode>
         <barcode>724794898833</barcode>
-        <param name="Колір">різнокольоровий</param>
-        <param name="Розмір">one size</param>
-      </offer>
-      <offer id="724794898772" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=75000</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Ракетка Head MX Spark Elite Gr2</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Ракетка Head MX Spark Elite Gr2&amp;lt;/strong&amp;gt; — це модель для початківців і любителів, які шукають комфорт і легкість у грі. Ідеально підходить для тенісистів, які тільки починають або грають нерегулярно. Ракетка поєднує в собі потужність, міцність і стильний дизайн.&amp;lt;/p&amp;gt;
-
-&amp;lt;p style=&amp;quot;margin-bottom: 0;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Переваги моделі:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-  &amp;lt;li&amp;gt;вага 275 г і довжина 27 дюймів — оптимально для маневреності та легких ударів&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;схема струн 16x19 і площа 660 см² — баланс потужності та обертання&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;алюмінієвий композит — забезпечує міцність і комфорт&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;натягнута струна та чохол у комплекті — готова до гри одразу після покупки&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;динамічний дизайн у яскравих кольорах — додає мотивації на корті&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;
-
-&amp;lt;p style=&amp;quot;margin-bottom: 0;&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;Характеристики:&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-  &amp;lt;li&amp;gt;Вага: 275 г (без струн)&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;Довжина: 27 дюймів (68.5 см)&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;Баланс: 330 мм&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;Розмір поверхні: 660 см² (102 кв. дюймів)&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;Схема струн: 16x19&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;Матеріал: Алюмінієвий композит&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;Кордаж: Фабричний (Synthetic Gut)&amp;lt;/li&amp;gt;
-  &amp;lt;li&amp;gt;Грип: Gr2 (4 1/4 дюйма)&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>3909</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/vaa/head/235344.jpg</picture>
-        <vendor>Head</vendor>
-        <vendorCode>235344</vendorCode>
-        <barcode>724794898772</barcode>
         <param name="Колір">різнокольоровий</param>
         <param name="Розмір">one size</param>
       </offer>
@@ -118816,34 +118734,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <vendor>Adidas</vendor>
         <vendorCode>KL2619</vendorCode>
         <barcode>8435739405918</barcode>
-        <param name="Колір">білий - чорний</param>
-        <param name="Розмір">доросл.</param>
-      </offer>
-      <offer id="8435739405802" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=101052</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Ракетка падел Adidas Metalbone Ale Galan</name>
-        <description>&amp;lt;p&amp;gt;Ракетка падел &amp;lt;strong&amp;gt;Adidas Metalbone Ale Galan&amp;lt;/strong&amp;gt; — вибір тих, хто цінує потужність удару та контроль на корті. Грушоподібна форма ракетки з перфорованою поверхнею (великі круглі отвори) забезпечує оптимальний баланс між потужністю та маневреністю, що дозволяє впевнено виконувати як атакуючі, так і захисні удари.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Поверхня ракетки виконана з &amp;lt;strong&amp;gt;карбонового покриття&amp;lt;/strong&amp;gt; з характерною текстурованою фактурою, що покращує зчеплення м'яча з рамою та додає обертання при ударі. Контрастне лого Adidas по центру ігрової зони підкреслює приналежність до преміальної лінійки бренду.&amp;lt;/p&amp;gt;
-
-&amp;lt;p&amp;gt;Особливу увагу приділено ручці ракетки — вона оснащена &amp;lt;strong&amp;gt;перфорованою грип-стрічкою&amp;lt;/strong&amp;gt; для надійного утримання навіть під час інтенсивної гри та зручним шнурком-страхувальником на зап'ясток, що запобігає випадковому випусканню ракетки з рук.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Грушоподібна форма рами&amp;lt;/strong&amp;gt; — баланс потужності та контролю&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Перфорована ігрова поверхня&amp;lt;/strong&amp;gt; з карбоновим покриттям&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Текстурована фактура для кращого зчеплення з м'ячем&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Ергономічна ручка з перфорованою грип-стрічкою&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Шнурок-страхувальник на зап'ясток у комплекті&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Фірмове лого &amp;lt;strong&amp;gt;Adidas&amp;lt;/strong&amp;gt; на ігровій поверхні&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>25519</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/head/KL2612.jpg</picture>
-        <vendor>Head</vendor>
-        <vendorCode>KL2612</vendorCode>
-        <barcode>8435739405802</barcode>
         <param name="Колір">білий - чорний</param>
         <param name="Розмір">доросл.</param>
       </offer>
