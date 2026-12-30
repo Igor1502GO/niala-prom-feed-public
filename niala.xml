@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-30 00:04">
+<yml_catalog date="2026-12-30 08:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -185989,7 +185989,7 @@ Hood Keeper
 </description>
         <price>919</price>
         <oldprice>1149</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/464-07.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/464-07_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aqua_speed/464-07_3.jpg</picture>
@@ -219339,7 +219339,7 @@ Hood Keeper
 </description>
         <price>429</price>
         <oldprice>505</oldprice>
-        <quantity_in_stock>39</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/237-07.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>237-07</vendorCode>
@@ -219589,7 +219589,7 @@ Hood Keeper
 </description>
         <price>429</price>
         <oldprice>505</oldprice>
-        <quantity_in_stock>14</quantity_in_stock>
+        <quantity_in_stock>13</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/237-31.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>237-31</vendorCode>
@@ -249959,7 +249959,7 @@ Hood Keeper
         <param name="Одяг для плавання">Плавки-шорти для чоловіків</param>
         <param name="Розмір">M</param>
       </offer>
-      <offer id="5908217633675" available="true">
+      <offer id="5908217633675" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=53678</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -249990,8 +249990,7 @@ Hood Keeper
 &amp;lt;/div&amp;gt;
 </description>
         <price>1469</price>
-        <oldprice>1959</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/clothes/381-16.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothes/381-16_2.jpg</picture>
         <vendor>Aqua Speed</vendor>
