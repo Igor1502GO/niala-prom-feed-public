@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-30 08:04">
+<yml_catalog date="2026-12-30 18:44">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -5339,7 +5339,7 @@
 &amp;lt;/div&amp;gt;</description>
         <price>859</price>
         <oldprice>1074</oldprice>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003324.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003324_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/everlast/P00003324_3.jpg</picture>
@@ -65117,7 +65117,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>459</price>
         <oldprice>540</oldprice>
-        <quantity_in_stock>139</quantity_in_stock>
+        <quantity_in_stock>138</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/788460-2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/donic/788460.png</picture>
         <vendor>Donic</vendor>
@@ -75274,7 +75274,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>Підніміть свою гру на новий рівень з нашим передовим металевим футбольним м&amp;amp;#39;ячем NFL Team Premiere, ретельно виготовленим для забезпечення неперевершеної продуктивності та стилю. Розроблений з точністю та створений для чемпіонів, цей футбольний м&amp;amp;#39;яч втілює ідеальне поєднання інновацій та елегантності.</description>
         <price>1979</price>
         <oldprice>2639</oldprice>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/WF4015801XBOF.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WF4015801XBOF</vendorCode>
@@ -106037,7 +106037,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Wilson Soft Play&amp;lt;/strong&amp;gt; — це поєднання довговічності, приємного дотику та ефектного вигляду. Ідеальний варіант для тих, хто цінує якість і хоче отримувати задоволення від кожної гри.&amp;lt;/p&amp;gt;</description>
         <price>1469</price>
         <oldprice>1959</oldprice>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/wilson/WV4008805XBOF.jpg</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WV4008805XBOF</vendorCode>
@@ -110566,7 +110566,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Розмір">52 х 35 х 19</param>
         <param name="Теніс">Рюкзак</param>
       </offer>
-      <offer id="198772102012" available="true">
+      <offer id="198772102012" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=99014</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -110588,8 +110588,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 
 &amp;lt;p&amp;gt;Оберіть &amp;lt;strong&amp;gt;Head Tour Backpack 25L&amp;lt;/strong&amp;gt; — практичне поєднання функціональності, комфорту та стилю!&amp;lt;/p&amp;gt;</description>
         <price>4069</price>
-        <oldprice>5813</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/260436.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>260436</vendorCode>
@@ -116774,7 +116773,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">чорний, білий</param>
         <param name="Розмір">45 (11US) 29 см</param>
       </offer>
-      <offer id="198726027460" available="true">
+      <offer id="198726027460" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=100962</url>
         <currencyId>UAH</currencyId>
         <categoryId>20</categoryId>
@@ -116794,8 +116793,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;li&amp;gt;Уніфіковане взуття, розроблене спеціально для тренувань та боїв з боксу&amp;lt;/li&amp;gt;
 &amp;lt;/ul&amp;gt;</description>
         <price>13429</price>
-        <oldprice>19185</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-001.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-001_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/nike/HV6696-001_3.jpg</picture>
@@ -123609,7 +123607,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Рукавички Joma CALCIO — оптимальне поєднання функціональності, комфорту та стилю для воротарів будь-якого рівня підготовки, від юнацьких команд до аматорських матчів.&amp;lt;/p&amp;gt;</description>
         <price>1109</price>
         <oldprice>1479</oldprice>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/joma/401950.021.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/joma/401950.021_2.jpg</picture>
         <vendor>Joma</vendor>
@@ -126913,7 +126911,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;/ul&amp;gt;</description>
         <price>659</price>
         <oldprice>824</oldprice>
-        <quantity_in_stock>219</quantity_in_stock>
+        <quantity_in_stock>218</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/donic/724402.jpg</picture>
         <vendor>Donic</vendor>
         <vendorCode>724402</vendorCode>
@@ -213536,7 +213534,7 @@ Hood Keeper
 </description>
         <price>369</price>
         <oldprice>435</oldprice>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/092-01.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>092-01</vendorCode>
@@ -219589,7 +219587,7 @@ Hood Keeper
 </description>
         <price>429</price>
         <oldprice>505</oldprice>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/237-31.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>237-31</vendorCode>
@@ -233605,7 +233603,7 @@ Hood Keeper
 </description>
         <price>1859</price>
         <oldprice>2479</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/137-82.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/137-82_1.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/137-82_2.jpg</picture>
@@ -237232,7 +237230,7 @@ Hood Keeper
 &amp;lt;/ul&amp;gt;</description>
         <price>1729</price>
         <oldprice>2306</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/005465-200.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/005465-200_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/clothing_footwear/005465-200_3.jpg</picture>
@@ -258133,7 +258131,7 @@ Hood Keeper
 &amp;lt;/ul&amp;gt;</description>
         <price>1399</price>
         <oldprice>1866</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/009054-990.jpg</picture>
         <vendor>Arena</vendor>
         <vendorCode>009054-990</vendorCode>
@@ -265160,7 +265158,7 @@ Hood Keeper
 &amp;lt;/div&amp;gt;</description>
         <price>1399</price>
         <oldprice>1866</oldprice>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/aquafitness/004409-100.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aquafitness/004409-100_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/aquafitness/004409-100_3.jpg</picture>
@@ -274017,7 +274015,7 @@ Liquidskin
         <param name="Колір">білий</param>
         <param name="Розмір">OFSM</param>
       </offer>
-      <offer id="5905718611157" available="true">
+      <offer id="5905718611157" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=78983</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -274041,8 +274039,7 @@ Liquidskin
 &amp;lt;/div&amp;gt;
 </description>
         <price>1769</price>
-        <oldprice>2359</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/goggles_masks/281-38.jpg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>281-38</vendorCode>
@@ -278076,7 +278073,7 @@ Liquidskin
 &amp;lt;/div&amp;gt;</description>
         <price>929</price>
         <oldprice>1162</oldprice>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010240-100.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010240-100_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/bags_and_backpacks/010240-100_3.jpg</picture>
@@ -278381,7 +278378,7 @@ Liquidskin
         <param name="Колір">рожевий</param>
         <param name="Розмір">30-60 кг</param>
       </offer>
-      <offer id="5908217673305" available="true">
+      <offer id="5908217673305" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80131</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -278405,8 +278402,7 @@ Liquidskin
 &amp;lt;/div&amp;gt;
 </description>
         <price>549</price>
-        <oldprice>687</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-27.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/accessories/157-27_1.jpg</picture>
         <vendor>Aqua Speed</vendor>
@@ -310508,7 +310504,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
         <param name="Колір">помаранчевий</param>
         <param name="Розмір">OSFM</param>
       </offer>
-      <offer id="5059937275574" available="true">
+      <offer id="5059937275574" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=107409</url>
         <currencyId>UAH</currencyId>
         <categoryId>225</categoryId>
@@ -310527,8 +310523,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 
 &amp;lt;p&amp;gt;Окуляри Speedo BIOFUSE 2.0 — це той самий улюблений комфорт і посадка, тільки ще кращі. Оберіть надійного партнера для тренувань та активного відпочинку у воді!&amp;lt;/p&amp;gt;</description>
         <price>1959</price>
-        <oldprice>2612</oldprice>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/glasses/8-00233214515.jpg</picture>
         <vendor>Speedo</vendor>
         <vendorCode>8-00233214515</vendorCode>
@@ -318221,7 +318216,7 @@ MaxLife Eco Fabric - це тканина найвищої якості для з
 &lt;/ul&gt;</description>
         <price>879</price>
         <oldprice>1099</oldprice>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/speedo/8-00381206098.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/speedo/8-00381206098_2.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/speedo/8-00381206098_3.jpg</picture>
