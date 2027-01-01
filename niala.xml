@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-31 18:44">
+<yml_catalog date="2027-01-01 00:04">
   <shop>
     <name>Niala</name>
     <company>Niala</company>
@@ -57863,7 +57863,7 @@ X-MESH – це новий поліестер, який виглядає як б
 </description>
         <price>299</price>
         <oldprice>352</oldprice>
-        <quantity_in_stock>354</quantity_in_stock>
+        <quantity_in_stock>353</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/donic/608507.jpg</picture>
         <vendor>Donic</vendor>
         <vendorCode>608507</vendorCode>
@@ -77196,7 +77196,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 </description>
         <price>1789</price>
         <oldprice>2386</oldprice>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/mikasa/V360W(2).png</picture>
         <vendor>Mikasa</vendor>
         <vendorCode>V360W</vendorCode>
@@ -90188,7 +90188,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <description>М&amp;amp;#39;ячі виготовлені з гуми та високоякісної повсті. Мають низьку компресію та на 25% повільніші за звичайні тенісні м&amp;amp;#39;ячі. Картонна упаковка, 3 м&amp;amp;#39;яча.</description>
         <price>469</price>
         <oldprice>552</oldprice>
-        <quantity_in_stock>82</quantity_in_stock>
+        <quantity_in_stock>81</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/babolat/501106-113.jpg</picture>
         <vendor>Babolat</vendor>
         <vendorCode>501106-113</vendorCode>
@@ -91783,29 +91783,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">Чорний</param>
         <param name="Розмір">one size</param>
         <param name="Теніс">Чохол</param>
-      </offer>
-      <offer id="812753016944" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80111</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>М'ячі для тенісу Solinco Tour 4 Balls Can</name>
-        <description>&amp;lt;p&amp;gt;Тенісні м'ячі &amp;lt;strong&amp;gt;Solinco Tour&amp;lt;/strong&amp;gt; у фірмовій тубі — профінчий вибір для гри на всіх типах покриття. Щільний фетр екстра-класу (Extra Duty Felt) забезпечує стійкість до зносу та стабільний відскок протягом усього матчу.&amp;lt;/p&amp;gt;
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Extra Duty Felt&amp;lt;/strong&amp;gt; — підвищена зносостійкість покриття&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Призначені для використання на &amp;lt;strong&amp;gt;всіх типах кортів&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Офіційне схвалення &amp;lt;strong&amp;gt;ITF Approved&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Комплектація — &amp;lt;strong&amp;gt;4 м'ячі&amp;lt;/strong&amp;gt; у герметичній тубі&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Розроблено та сконструйовано в Лос-Анджелесі, США&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>359</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/vaa/wilson/1920560.jpg</picture>
-        <vendor>Wilson</vendor>
-        <vendorCode>1920560</vendorCode>
-        <barcode>812753016944</barcode>
-        <param name="Колір">жовтий</param>
-        <param name="Розмір">one size</param>
-        <param name="Теніс">М'ячі для тенісу</param>
       </offer>
       <offer id="8447150911527" available="true">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=80264</url>
@@ -99465,30 +99442,6 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
         <param name="Колір">Блакитний</param>
         <param name="Розмір">39,5</param>
       </offer>
-      <offer id="4571633380396" available="false">
-        <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86570</url>
-        <currencyId>UAH</currencyId>
-        <categoryId>20</categoryId>
-        <name>Кросівки сквош жін. Asics Rocket 12</name>
-        <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Жіночі кросівки Asics Gel-Rocket 12&amp;lt;/strong&amp;gt; — це ідеальний вибір для сквошу та інших видів спорту в приміщенні. Технологія &amp;lt;strong&amp;gt;GEL™&amp;lt;/strong&amp;gt; у п'ятці амортизує удари при різких рухах, а сітчастий верх з синтетичними накладками забезпечує надійну фіксацію та вентиляцію.&amp;lt;/p&amp;gt;
-
-&amp;lt;ul&amp;gt;
-&amp;lt;li&amp;gt;Амортизація &amp;lt;strong&amp;gt;GEL™&amp;lt;/strong&amp;gt; у п'ятковій зоні для комфорту при приземленнях&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Проміжна підошва з &amp;lt;strong&amp;gt;EVA&amp;lt;/strong&amp;gt; для ефективного поглинання ударів&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Сітчастий верх з синтетичними накладками для стійкості та дихання&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Покращена конструкція для надійної фіксації ноги&amp;lt;/li&amp;gt;
-&amp;lt;li&amp;gt;Універсальні для волейболу, бадмінтону, гандболу та сквошу&amp;lt;/li&amp;gt;
-&amp;lt;/ul&amp;gt;</description>
-        <price>4159</price>
-        <quantity_in_stock>0</quantity_in_stock>
-        <picture>https://niala.com.ua/image/catalog/prod/ditek/1072A119-700.jpg</picture>
-        <vendor>Asics</vendor>
-        <vendorCode>1072A119-700-40,5</vendorCode>
-        <barcode>4571633380396</barcode>
-        <param name="Взуття">Кросівки</param>
-        <param name="Колір">Блакитний</param>
-        <param name="Розмір">40,5</param>
-      </offer>
       <offer id="4571633371202" available="false">
         <url>https://niala.com.ua/index.php?route=product/product&amp;product_id=86587</url>
         <currencyId>UAH</currencyId>
@@ -106759,7 +106712,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Обирайте &amp;lt;strong&amp;gt;Wilson US Open&amp;lt;/strong&amp;gt; — м'ячі, яким довіряють професіонали та аматори по всьому світу!&amp;lt;/p&amp;gt;</description>
         <price>659</price>
         <oldprice>824</oldprice>
-        <quantity_in_stock>100</quantity_in_stock>
+        <quantity_in_stock>81</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/wilson/WRT116200.png</picture>
         <vendor>Wilson</vendor>
         <vendorCode>WRT116200</vendorCode>
@@ -110816,7 +110769,7 @@ GINOCCHIERA VOLLEY PRO – незамінні спортивні волейбо�
 &amp;lt;p&amp;gt;Сумка &amp;lt;strong&amp;gt;Head Tour Racquet Bag S&amp;lt;/strong&amp;gt; стане незамінним помічником як для аматорів, так і для професійних гравців, що цінують зручність та функціональність.&amp;lt;/p&amp;gt;</description>
         <price>3389</price>
         <oldprice>4842</oldprice>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/head/260626.jpg</picture>
         <vendor>Head</vendor>
         <vendorCode>260626</vendorCode>
@@ -186999,7 +186952,7 @@ Hood Keeper
 </description>
         <price>769</price>
         <oldprice>962</oldprice>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/520-18.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/520-18_1.jpg</picture>
         <picture>https://niala.com.ua/image/catalog/prod/flippers/520-18_2.jpg</picture>
@@ -219294,7 +219247,7 @@ Hood Keeper
 </description>
         <price>399</price>
         <oldprice>470</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <picture>https://niala.com.ua/image/catalog/prod/vaa/AquaSpeed/103-07.jpeg</picture>
         <vendor>Aqua Speed</vendor>
         <vendorCode>103-07</vendorCode>
